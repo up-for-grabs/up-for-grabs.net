@@ -4,7 +4,7 @@ desc: 'Open-source multi-AI group chat: you and several AIs sit at one table, ho
 site: https://github.com/Garyxie-ing/chattable
 tags:
 - typescript
-- react
+- reactjs
 - vite
 - ai
 - llm

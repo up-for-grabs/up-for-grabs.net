@@ -1,0 +1,12 @@
+name: Soro-Boro
+desc: Calibrated tool router for AI agents. Small models pick a tool in one pass, ask a clarifying question, or abstain.
+site: https://github.com/nisaral/Soro-Boro
+tags:
+  - python
+  - llm
+  - ai-agents
+  - tool-calling
+  - machine-learning
+upforgrabs:
+  name: good first issue
+  link: https://github.com/nisaral/Soro-Boro/labels/good%20first%20issue

@@ -1,0 +1,10 @@
+name: agent-ops-mini
+desc: Tiny observability toolkit for coding agents - track LLM cost, version prompts, trace tool calls. No server, no API key, no GPU.
+site: https://github.com/Xylos-Labs/agent-ops-mini
+tags:
+  - python
+  - cli
+  - agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Xylos-Labs/agent-ops-mini/labels/good%20first%20issue

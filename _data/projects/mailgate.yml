@@ -1,14 +1,14 @@
 ---
 name: MailGate
-desc: Self-hosted disposable email inbox, OTP extraction API, and MCP server on Cloudflare Workers for AI agents and E2E testing.
+desc: 'Self-hosted disposable email inbox, OTP extraction API, and MCP server on Cloudflare Workers for AI agents and E2E testing.'
 site: https://github.com/Dicka18/mailgate
 tags:
-  - typescript
-  - cloudflare
-  - mcp
-  - email
-  - testing
-  - playwright
+- typescript
+- cloudflare
+- mcp
+- email
+- testing
+- playwright
 upforgrabs:
   name: good first issue
   link: https://github.com/Dicka18/mailgate/labels/good%20first%20issue

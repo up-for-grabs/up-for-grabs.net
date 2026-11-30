@@ -1,0 +1,15 @@
+---
+name: Loophole
+desc: Zero-dependency static security scanner with 71 rules and taint tracking for JavaScript/TypeScript, Python, Go, PHP and Ruby, with SARIF output and a GitHub Action.
+site: https://frinjo.me/loophole
+tags:
+- python
+- security
+- static-analysis
+- scanner
+- cli
+- taint-tracking
+- github-actions
+upforgrabs:
+  name: help wanted
+  link: https://github.com/rootsiemen/loophole/labels/help%20wanted

@@ -1,0 +1,14 @@
+---
+name: ChatTable
+desc: 'Open-source multi-AI group chat: you and several AIs sit at one table, hold a meeting and leave with results. React + Vite + TypeScript; demo mode needs no API key.'
+site: https://github.com/Garyxie-ing/chattable
+tags:
+- typescript
+- reactjs
+- vite
+- ai
+- llm
+- chat
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Garyxie-ing/chattable/labels/good%20first%20issue

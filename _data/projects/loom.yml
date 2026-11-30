@@ -13,6 +13,6 @@ upforgrabs:
   link: >-
     https://github.com/ClickHouse/loom/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr
 stats:
-  issue-count: 2
-  last-updated: '2026-11-26T17:10:26Z'
-  fork-count: 39
+  issue-count: 1
+  last-updated: '2026-11-23T09:54:03Z'
+  fork-count: 41

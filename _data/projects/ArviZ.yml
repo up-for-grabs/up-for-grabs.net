@@ -14,6 +14,5 @@ upforgrabs:
   name: Beginner
   link: https://github.com/arviz-devs/arviz/labels/Beginner
 stats:
-  issue-count: 1
-  last-updated: '2026-11-27T11:41:00Z'
-  fork-count: 516
+  issue-count: 0
+  fork-count: 517

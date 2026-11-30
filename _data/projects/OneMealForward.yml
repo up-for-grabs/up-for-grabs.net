@@ -1,0 +1,21 @@
+---
+name: One Meal Forward
+desc: >-
+  An open-source initiative building accessible technology to support food security, community volunteering,
+  and collaboration.
+site: https://gsel001.github.io/one-meal-forward/
+tags:
+- javascript
+- html
+- css
+- accessibility
+- food-security
+- volunteering
+- open-source
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gsel001/one-meal-forward/labels/good%20first%20issue
+stats:
+  issue-count: 26
+  last-updated: '2026-11-30T06:59:04Z'
+  fork-count: 2

@@ -1,0 +1,12 @@
+name: DIO
+desc: Drop-in OpenAI- and Ollama-compatible LLM gateway that learns each backend's latency online and routes across vLLM, SGLang, TGI and Ollama. No engine patches.
+site: https://github.com/nisaral/DIO
+tags:
+  - python
+  - llm
+  - vllm
+  - load-balancer
+  - machine-learning
+upforgrabs:
+  name: good first issue
+  link: https://github.com/nisaral/DIO/labels/good%20first%20issue

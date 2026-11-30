@@ -1,0 +1,18 @@
+---
+name: Zelo
+desc: >-
+  Multi-tenant SaaS foundation built with TypeScript, NestJS and React, with pluggable business modules.
+site: https://github.com/JinPen-G/Zelo
+tags:
+- typescript
+- nestjs
+- reactjs
+- saas
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/JinPen-G/Zelo/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-11-30T10:24:50Z'
+  fork-count: 10

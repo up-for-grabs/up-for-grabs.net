@@ -4,7 +4,7 @@ desc: Hooks that stop coding agents (Claude Code, Codex, Gemini CLI and others) 
 site: https://github.com/dooly6276/claude-bulkhead
 tags:
 - javascript
-- nodejs
+- node.js
 - cli
 - ai-agents
 - claude-code

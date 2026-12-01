@@ -1,0 +1,17 @@
+---
+name: OfacMatch
+desc: >-
+  Free, open-source OFAC sanctions name screening that explains why each name
+  matched. A .NET library, an MCP server, a REST API, a Python client and a browser tool.
+site: https://github.com/krunalsolanki/ofac-match
+tags:
+- ".net"
+- c#
+- python
+- sanctions
+- compliance
+- fintech
+- name-matching
+upforgrabs:
+  name: good first issue
+  link: https://github.com/krunalsolanki/ofac-match/labels/good%20first%20issue

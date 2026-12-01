@@ -1,0 +1,13 @@
+name: qikly
+desc: Open-source Python tool that shows what your tests miss, asks what the code should do, and tests it against your answers. Starter tasks include test input catalogs, parser comparisons and tooling.
+site: https://github.com/gal-a/qikly
+tags:
+  - python
+  - testing
+  - pytest
+  - mutation-testing
+  - ai
+  - developer-tools
+upforgrabs:
+  name: help wanted
+  link: https://github.com/gal-a/qikly/labels/help%20wanted

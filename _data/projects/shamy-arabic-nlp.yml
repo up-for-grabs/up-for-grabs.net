@@ -1,5 +1,5 @@
 name: shamy-arabic-nlp
-desc: Dependency-free Arabic text tools for Python: normalization, Arabizi to Arabic, dialect classifier baseline.
+desc: "Dependency-free Arabic text tools for Python: normalization, Arabizi to Arabic, dialect classifier baseline."
 site: https://github.com/omarelshamy25x/shamy-arabic-nlp
 tags:
   - python

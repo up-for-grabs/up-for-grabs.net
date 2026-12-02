@@ -3,7 +3,7 @@ desc: Zero-dependency drift-free .env and secret contract CLI and typed runtime 
 site: https://github.com/musbabaff/dotpact
 tags:
   - typescript
-  - nodejs
+  - node.js
   - dotenv
   - cli
   - devtools

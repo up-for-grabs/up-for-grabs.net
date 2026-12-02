@@ -3,7 +3,7 @@ desc: Deterministic record-and-replay cassettes for LLM APIs (OpenAI, Anthropic,
 site: https://github.com/musbabaff/tokentape
 tags:
   - typescript
-  - nodejs
+  - node.js
   - llm
   - mcp
   - testing

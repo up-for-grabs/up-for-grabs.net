@@ -3,7 +3,7 @@ desc: Zero-dependency local webhook studio, spec-accurate cryptographic signatur
 site: https://github.com/musbabaff/hooktape
 tags:
   - typescript
-  - nodejs
+  - node.js
   - webhooks
   - cli
   - devtools

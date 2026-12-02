@@ -3,7 +3,7 @@ desc: Zero-dependency supply-chain capability diff and package permission audito
 site: https://github.com/musbabaff/depfence
 tags:
   - typescript
-  - nodejs
+  - node.js
   - security
   - npm
   - cli

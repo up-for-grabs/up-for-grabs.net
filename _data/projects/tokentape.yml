@@ -1,0 +1,12 @@
+name: tokentape
+desc: Deterministic record-and-replay cassettes for LLM APIs (OpenAI, Anthropic, Gemini) and MCP JSON-RPC servers with instant SSE streaming replay.
+site: https://github.com/musbabaff/tokentape
+tags:
+  - typescript
+  - nodejs
+  - llm
+  - mcp
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/musbabaff/tokentape/labels/good%20first%20issue

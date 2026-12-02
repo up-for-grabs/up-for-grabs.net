@@ -1,0 +1,13 @@
+---
+name: Immich
+desc: Self-hosted photo and video management solution.
+site: https://immich.app
+tags:
+  - typescript
+  - web
+  - mobile
+  - photos
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/immich-app/immich/labels/good%20first%20issue

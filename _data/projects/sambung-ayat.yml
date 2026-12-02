@@ -1,5 +1,8 @@
+---
 name: Sambung Ayat
-desc: 'Free Quran memorization quiz (web, PWA and Android) with 12 interface languages. Astro, React, TypeScript; good first issues include UI translation reviews.'
+desc: >-
+  Free Quran memorization quiz (web, PWA and Android) with 12 interface languages. Astro, React, TypeScript;
+  good first issues include UI translation reviews.
 site: https://github.com/afdaliable/sambungayat
 tags:
 - typescript
@@ -12,3 +15,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/afdaliable/sambungayat/labels/good%20first%20issue
+stats:
+  issue-count: 16
+  last-updated: '2026-11-29T18:10:00Z'
+  fork-count: 3

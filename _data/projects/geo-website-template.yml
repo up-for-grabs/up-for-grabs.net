@@ -1,6 +1,8 @@
 ---
 name: geo-website-template
-desc: 'A brand website template built for AI search (GEO): fork it, edit one config file, deploy a brand site optimized for AI search engines.'
+desc: >-
+  A brand website template built for AI search (GEO): fork it, edit one config file, deploy a brand site
+  optimized for AI search engines.
 site: https://github.com/Garyxie-ing/geo-website-template
 tags:
 - nextjs
@@ -13,5 +15,5 @@ upforgrabs:
   link: https://github.com/Garyxie-ing/geo-website-template/labels/good%20first%20issue
 stats:
   issue-count: 3
-  last-updated: '2026-11-30T03:21:00Z'
+  last-updated: '2026-11-27T04:33:04Z'
   fork-count: 0

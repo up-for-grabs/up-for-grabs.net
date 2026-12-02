@@ -1,3 +1,4 @@
+---
 name: Ultimate-AI-Resources
 desc: A collection of AI tools, guides, interview preparation and learning resources.
 site: https://github.com/DhanushNehru/Ultimate-AI-Resources
@@ -6,3 +7,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/DhanushNehru/Ultimate-AI-Resources/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2025-11-06T17:35:26Z'
+  fork-count: 24

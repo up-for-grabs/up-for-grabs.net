@@ -1,0 +1,16 @@
+---
+name: PlumbCheck
+desc: >-
+  Unit tests for what AI agents do with tools: replay tool calls from fixtures, block forbidden or
+  unapproved actions, attack the agent with prompt injection and compare models. Node.js and Python.
+site: https://github.com/stepan4002/plumbcheck
+tags:
+- javascript
+- python
+- testing
+- ai
+- llm
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/stepan4002/plumbcheck/labels/good%20first%20issue

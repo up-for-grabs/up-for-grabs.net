@@ -19,6 +19,6 @@ upforgrabs:
   name: up-for-grabs
   link: https://github.com/dmitriy-iliyov/spring-transactional-outbox/labels/up-for-grabs
 stats:
-  issue-count: 11
-  last-updated: '2026-12-02T12:15:08Z'
-  fork-count: 14
+  issue-count: 13
+  last-updated: '2026-12-04T11:55:47Z'
+  fork-count: 18

@@ -1,0 +1,15 @@
+---
+name: Shramko Goggles Link
+desc: Mirror a PC screen into DJI Goggles 3 over USB to fly FPV simulators in the goggles, with head tracking. Newcomer tasks include unit tests, docs, translations and research.
+site: https://github.com/AndriiShramko/shramko-goggles-link
+tags:
+- python
+- fpv
+- drones
+- usb
+- ffmpeg
+- macos
+- windows
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AndriiShramko/shramko-goggles-link/labels/good%20first%20issue

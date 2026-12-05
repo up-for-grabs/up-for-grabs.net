@@ -1,0 +1,15 @@
+name: Freeorbit
+desc: A free desktop app for leaving big platforms one job at a time. It moves your Gmail to a new provider, guides you through every service tied to the old address, and writes GDPR data requests.
+site: https://github.com/freeorbit/freeorbit
+tags:
+  - rust
+  - typescript
+  - react
+  - tauri
+  - privacy
+  - gdpr
+  - desktop
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/freeorbit/freeorbit/labels/good%20first%20issue

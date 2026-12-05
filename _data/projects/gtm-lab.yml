@@ -1,0 +1,15 @@
+---
+name: GTM Lab
+desc: Open-source go-to-market decision workbench. Validate claims, size the market, price deals and decide go / no-go on real NYC building data (Local Law 97).
+site: https://github.com/leonardosor/GTM_lab
+tags:
+  - typescript
+  - nextjs
+  - react
+  - convex
+  - open-data
+  - energy-efficiency
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/leonardosor/GTM_lab/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: Nolvi
+desc: Open-source, self-hosted app for agencies and freelancers: CRM, proposals with e-signature, projects, time tracking and Factur-X invoicing.
+site: https://github.com/Nolvihq/nolvi
+tags:
+  - typescript
+  - react
+  - nestjs
+  - python
+  - self-hosted
+  - invoicing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Nolvihq/nolvi/labels/good%20first%20issue

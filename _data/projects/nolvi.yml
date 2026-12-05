@@ -3,7 +3,7 @@ desc: "Open-source, self-hosted app for agencies and freelancers: CRM, proposals
 site: https://github.com/Nolvihq/nolvi
 tags:
   - typescript
-  - react
+  - reactjs
   - nestjs
   - python
   - self-hosted

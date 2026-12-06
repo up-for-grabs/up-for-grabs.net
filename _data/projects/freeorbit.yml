@@ -4,7 +4,7 @@ site: https://github.com/freeorbit/freeorbit
 tags:
   - rust
   - typescript
-  - react
+  - reactjs
   - tauri
   - privacy
   - gdpr

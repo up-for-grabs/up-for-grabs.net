@@ -1,5 +1,5 @@
 name: TwilightMC Launcher and Modded Client
-desc: A Minecraft Launcher and Modded Client that is FOSS, lightweight, and blind/deaf friendly (Rust + Tauri + Svelte 5)
+desc: A Minecraft Launcher and Modded Client that is FOSS, lightweight, and blind/deaf friendly (Rust + Tauri 2 + Svelte 5)
 site: https://github.com/BlackCatOfficialytb/TwilightMC-OSS
 tags:
   - cleanroom

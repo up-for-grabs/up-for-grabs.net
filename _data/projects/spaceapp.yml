@@ -3,8 +3,8 @@ desc: Self-hosted workspace that runs many AI coding agents (Claude Code, Codex,
 site: https://github.com/oll4com/spaceapp
 tags:
   - typescript
-  - nodejs
-  - react
+  - node.js
+  - reactjs
   - self-hosted
   - ai
   - developer-tools

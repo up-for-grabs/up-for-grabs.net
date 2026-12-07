@@ -29,6 +29,10 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{github.event.workflow_run.id}}
 
+      - name: 'List downloaded artifacts'
+        run: |
+          ls -la "${{ runner.temp }}/artifacts"
+          
       - name: 'Get issue number from file'
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         id: get-number
@@ -38,7 +42,7 @@ jobs:
             const fs = require('fs');
             const path = require('path');
             const temp = '${{ runner.temp }}/artifacts';
-            const issue_number = Number(fs.readFileSync(path.join(temp, 'review-pr-number/number.txt')));
+            const issue_number = Number(fs.readFileSync(path.join(temp, 'number.txt')));
             return issue_number;
 
       - name: 'Write issue number as output'

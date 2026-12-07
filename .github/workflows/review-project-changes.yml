@@ -20,15 +20,11 @@ jobs:
           run-id: ${{ github.event.workflow_run.id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           
-
       - name: 'List downloaded artifacts'
-        run: ls -la "${{ runner.temp }}/artifacts"
-
-      - name: 'Unzip artifacts'
         run: |
-          cd "${{ runner.temp }}/artifacts"
-          unzip review-pr-number.zip -d "${{ runner.temp }}/artifacts"
-          unzip review-comment.zip -d "${{ runner.temp }}/artifacts"
+          ls -la "${{ runner.temp }}/artifacts"
+          ls -la "${{ runner.temp }}/artifacts/review-comment"
+          ls -la "${{ runner.temp }}/artifacts/review-pr-number"
 
       - name: 'Comment on pull request'
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88

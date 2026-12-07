@@ -3,7 +3,7 @@ name: HEMA
 desc: Real-time open-source community blood donor finder built with React 19 and Vite 7.
 site: https://github.com/TheVicky1/Hema
 tags:
-  - react
+  - reactjs
   - javascript
   - vite
   - css

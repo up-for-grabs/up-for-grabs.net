@@ -23,32 +23,47 @@ jobs:
             let prArtifact = allArtifacts.data.artifacts.filter((artifact) => {
               return artifact.name == "pr_number"
             })[0];
+            console.log('downloading pull request id: $' + prArtifact.id);
             let commentArtifact = allArtifacts.data.artifacts.filter((artifact) => {
               return artifact.name == "comment"
             })[0];
+            console.log('downloading comment id: $' + commentArtifact.id);
             let downloadPullRequest = await github.rest.actions.downloadArtifact({
                owner: context.repo.owner,
                repo: context.repo.repo,
                artifact_id: prArtifact.id,
+               archive_format: 'zip'
             });
             let downloadComment = await github.rest.actions.downloadArtifact({
                owner: context.repo.owner,
                repo: context.repo.repo,
                artifact_id: commentArtifact.id,
+               archive_format: 'zip'
             });
+            console.log('downloaded comment: $' + downloadComment.data)
+            console.log('downloaded pull request: $' + downloadPullRequest.data)
             const fs = require('fs');
             const path = require('path');
             const temp = '${{ runner.temp }}/artifacts';
             if (!fs.existsSync(temp)){
               fs.mkdirSync(temp, { recursive: true });
             }
-            fs.writeFileSync(path.join(temp, 'comment.md'), Buffer.from(downloadComment.data));
-            fs.writeFileSync(path.join(temp, 'pr_number.txt'), Buffer.from(downloadPullRequest.data));
-      
-      - uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88
+            fs.writeFileSync(path.join(temp, 'comment.zip'), Buffer.from(downloadComment.data));
+            console.log('wrote comment to disk')
+            fs.writeFileSync(path.join(temp, 'pr_number.zip'), Buffer.from(downloadPullRequest.data));
+            console.log('wrote pull request to disk')
+
+      - name: 'Unzip artifact'
+        run: |
+          cd "${{ runner.temp }}/artifacts"
+          unzip pr_number.zip -d "${{ runner.temp }}/artifacts"
+          unzip comment.zip -d "${{ runner.temp }}/artifacts"
+
+      - name: 'Comment on pull request'
+        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88
         with:
-          path: ${{ runner.temp }}/artifacts/comment.md
-          number: ${{ runner.temp }}/artifacts/pr_number.txt
+          path: ${{ runner.temp }}/artifacts/comment/comment.md
+          number: ${{ runner.temp }}/artifacts/pr_number/pr_number.txt
           GITHUB_TOKEN: ${{ secrets.SHIFTBOT_TOKEN }}
           
 

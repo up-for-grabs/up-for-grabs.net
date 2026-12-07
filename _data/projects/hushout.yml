@@ -1,0 +1,15 @@
+name: hushout
+desc: >-
+  Claude Code plugin and hook that redacts secrets (exact .env values and known token formats) from
+  AI coding-agent tool output before the model sees it. TypeScript, zero runtime dependencies.
+site: https://github.com/Nivethan1/hushout
+tags:
+- typescript
+- nodejs
+- security
+- secrets
+- cli
+- claude-code
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Nivethan1/hushout/labels/good%20first%20issue

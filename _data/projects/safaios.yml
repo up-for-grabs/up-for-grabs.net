@@ -1,0 +1,17 @@
+---
+name: SafaiOS
+desc: AI-powered municipal waste detection, incident lifecycle management, and cleanup verification platform built with YOLOv8, FastAPI, Supabase, and React.
+site: https://github.com/TheVicky1/Safai_OS
+tags:
+- python
+- fastapi
+- react
+- typescript
+- ai
+- computer-vision
+- civic-tech
+- supabase
+- up-for-grabs
+upforgrabs:
+  name: up-for-grabs
+  link: https://github.com/TheVicky1/Safai_OS/labels/up-for-grabs

@@ -22,19 +22,19 @@ jobs:
           
 
       - name: 'List downloaded artifacts'
-        run: ls -la "${{ steps.download_artifact.outputs.path }}"
+        run: ls -la "${{ runner.temp }}/artifacts"
 
       - name: 'Unzip artifacts'
         run: |
-          cd "${{ steps.download_artifact.outputs.path }}"
-          unzip review-pr-number.zip -d "${{ steps.download_artifact.outputs.path }}"
-          unzip review-comment.zip -d "${{ steps.download_artifact.outputs.path }}"
+          cd "${{ runner.temp }}/artifacts"
+          unzip review-pr-number.zip -d "${{ runner.temp }}/artifacts"
+          unzip review-comment.zip -d "${{ runner.temp }}/artifacts"
 
       - name: 'Comment on pull request'
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88
         with:
-          path: ${{ steps.download_artifact.outputs.path }}/review-comment/comment.md
-          number: ${{ steps.download_artifact.outputs.path }}/review-pr-number/number.txt
+          path: ${{ runner.temp }}/artifacts/review-comment/comment.md
+          number: ${{ runner.temp }}/artifacts/review-pr-number/number.txt
           GITHUB_TOKEN: ${{ secrets.SHIFTBOT_TOKEN }}
           
 

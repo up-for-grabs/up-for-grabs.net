@@ -1,0 +1,20 @@
+---
+name: telegram-guard
+desc: >-
+  Open-source anti-spam and safety bot for Telegram groups. Join verification, raid and flood protection,
+  link and file scanning with VirusTotal, and a learning spam filter. Python.
+site: https://github.com/devharborhq/telegram-guard
+tags:
+- python
+- telegram
+- bot
+- anti-spam
+- security
+- moderation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/devharborhq/telegram-guard/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-11-26T13:48:16Z'
+  fork-count: 0

@@ -25,12 +25,30 @@ jobs:
           ls -la "${{ runner.temp }}/artifacts"
           ls -la "${{ runner.temp }}/artifacts/review-comment"
           ls -la "${{ runner.temp }}/artifacts/review-pr-number"
+   
+      - name: 'Get issue number from file'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        id: get-number
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const temp = '${{ runner.temp }}/artifacts';
+            const issue_number = Number(fs.readFileSync(path.join(temp, 'review-pr-number/number.txt')));
+            return issue_number;
+      
+      - name: 'Write issue number as output'
+        env:
+            ISSUE_NUMBER: ${{ steps.get-number.outputs.result }}
+        run: |
+          echo "got issue number $ISSUE_NUMBER"
 
       - name: 'Comment on pull request'
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88
         with:
           path: ${{ runner.temp }}/artifacts/review-comment/comment.md
-          number: ${{ runner.temp }}/artifacts/review-pr-number/number.txt
+          number: ${{ steps.get-number.outputs.result }}
           GITHUB_TOKEN: ${{ secrets.SHIFTBOT_TOKEN }}
           
 

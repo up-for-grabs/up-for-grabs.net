@@ -1,38 +1,55 @@
 on:
-  pull_request:
-    types: [opened, synchronize]
+  workflow_run:
+    workflows: ["Continuous Integration"]
+    types: [completed]
 
-name: Review
+name: Handle review comments
 jobs:
-  reviewProjectChanges:
-    name: Project Changes
+  on-success:
+    name: Comment on pull request (if present)
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
-      - name: Checkout base branch
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 'Download comment artifact'
+        id: download_artifact
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
-          ref: gh-pages
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
-        with:
-          bundler-cache: true
-
-      - name: Run script to review changed projects
-        id: run_script
-        run: |
-          MESSAGE=$(bundle exec ruby scripts/review_changes.rb --skip-exit-code)
-          echo "message: '$MESSAGE'"
-          echo 'message<<EOF' >> "$GITHUB_OUTPUT"
-          echo "$MESSAGE" >> "$GITHUB_OUTPUT"
-          echo 'EOF' >> "$GITHUB_OUTPUT"
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-          GIT_REMOTE_URL: ${{ github.event.pull_request.head.repo.clone_url }}
-          GITHUB_TOKEN: ${{ secrets.SHIFTBOT_TOKEN }}
-
+          script: |
+            let allArtifacts = await github.rest.actions.listWorkflowRunArtifacts({
+               owner: context.repo.owner,
+               repo: context.repo.repo,
+               run_id: context.payload.workflow_run.id,
+            });
+            let prArtifact = allArtifacts.data.artifacts.filter((artifact) => {
+              return artifact.name == "pr_number"
+            })[0];
+            let commentArtifact = allArtifacts.data.artifacts.filter((artifact) => {
+              return artifact.name == "comment"
+            })[0];
+            let downloadPullRequest = await github.rest.actions.downloadArtifact({
+               owner: context.repo.owner,
+               repo: context.repo.repo,
+               artifact_id: prArtifact.id,
+            });
+            let downloadComment = await github.rest.actions.downloadArtifact({
+               owner: context.repo.owner,
+               repo: context.repo.repo,
+               artifact_id: commentArtifact.id,
+            });
+            const fs = require('fs');
+            const path = require('path');
+            const temp = '${{ runner.temp }}/artifacts';
+            if (!fs.existsSync(temp)){
+              fs.mkdirSync(temp, { recursive: true });
+            }
+            fs.writeFileSync(path.join(temp, 'comment.md'), Buffer.from(downloadComment.data));
+            fs.writeFileSync(path.join(temp, 'pr_number.txt'), Buffer.from(downloadPullRequest.data));
+      
       - uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88
         with:
-          message: ${{ steps.run_script.outputs.message }}
+          path: ${{ runner.temp }}/artifacts/comment.md
+          number: ${{ runner.temp }}/artifacts/pr_number.txt
           GITHUB_TOKEN: ${{ secrets.SHIFTBOT_TOKEN }}
+          
+
+

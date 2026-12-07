@@ -70,6 +70,8 @@ jobs:
       - name: Run script to review changed projects
         id: run_script
         run: |
+          git fetch origin ${{ github.event.pull_request.head.sha }}
+          git fetch origin ${{ github.event.pull_request.base.sha }}
           echo $(bundle exec ruby scripts/review_changes.rb --skip-exit-code) > comment.md
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}

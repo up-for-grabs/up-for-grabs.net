@@ -81,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         name: Upload comment artifact for pull request
         with:
-          name: comment
+          name: review-comment
           path: comment.md
 
   upload:
@@ -92,9 +92,9 @@ jobs:
         env:
           PR_NUMBER: ${{ github.event.number }}
         run: |
-          mkdir -p ./pr
-          echo $PR_NUMBER > ./pr/pr_number.txt
+          mkdir -p ./artifacts/pr_number
+          echo $PR_NUMBER > ./artifacts/pr_number/number.txt
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: pr_number
-          path: pr/pr_number.txt
+          name: review-pr-number
+          path: artifacts/pr_number/number.txt

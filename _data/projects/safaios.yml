@@ -4,7 +4,6 @@ desc: AI-powered municipal waste detection, incident lifecycle management, and c
 site: https://github.com/TheVicky1/Safai_OS
 tags:
 - beginner-friendly
-- good first issues
 - python
 - fastapi
 - reactjs

@@ -4,7 +4,7 @@ desc: Generate React admin UIs and MCP tools from an OpenAPI document.
 site: https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL
 tags:
 - typescript
-- react
+- reactjs
 - mcp
 - openapi
 - admin-ui

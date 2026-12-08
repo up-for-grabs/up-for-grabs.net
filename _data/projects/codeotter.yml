@@ -1,6 +1,6 @@
 ---
 name: CodeOtter
-desc: Autonomous, self-hosted AI code reviews, calibrated scoring gauges, and merge gates from any open model.
+desc: Autonomous, self-hosted AI code reviews, six 0–100 scores, and merge gates from any open model.
 site: https://codeotter.io
 tags:
 - typescript

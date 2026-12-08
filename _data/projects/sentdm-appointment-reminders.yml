@@ -7,7 +7,7 @@ site: https://github.com/sentdm-examples/appointment-reminders
 tags:
 - typescript
 - next.js
-- react
+- reactjs
 - sms
 - scheduling
 - messaging

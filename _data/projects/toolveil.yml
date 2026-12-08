@@ -1,0 +1,12 @@
+name: toolveil
+desc: Zero-dependency local AI prompt, output, and tool-call firewall (TypeScript and Python) with checksum-validated PII/secret redaction and reversible vault.
+site: https://github.com/musbabaff/toolveil
+tags:
+  - typescript
+  - python
+  - security
+  - llm
+  - privacy
+upforgrabs:
+  name: good first issue
+  link: https://github.com/musbabaff/toolveil/labels/good%20first%20issue

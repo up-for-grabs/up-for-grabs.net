@@ -320,10 +320,9 @@ markdown_body, success = generate_review_comment(dir, files)
 
 if output_file
   File.write(output_file, markdown_body)
-else 
+else
   puts markdown_body
 end
-
 
 if success || SKIP_EXIT_CODE
   exit 0

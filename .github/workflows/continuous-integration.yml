@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Ruby
-        uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1.343.0
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
       - name: Build and test Jekyll site
         run: |
           bundle install
@@ -55,6 +55,36 @@ jobs:
           skip: '**/*.ai,Gemfile*,package-lock.json,**/*.css'
           ignore_words_list: gnerate,allready,hass,noice,dota,paket,testng,radis,Lins,afterAll
 
+  review-changes:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - name: Checkout base branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: gh-pages
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
+        with:
+          bundler-cache: true
+      - name: Run script to review changed projects
+        id: run_script
+        run: |
+          git fetch origin ${{ github.event.pull_request.head.sha }}
+          git fetch origin ${{ github.event.pull_request.base.sha }}
+          bundle exec ruby scripts/review_changes.rb --skip-exit-code
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GIT_REMOTE_URL: ${{ github.event.pull_request.head.repo.clone_url }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_FILE: comment.md
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        name: Upload comment artifact for pull request
+        with:
+          name: review-comment
+          path: comment.md
+
   upload:
     runs-on: ubuntu-latest
     if: github.event_name == 'pull_request'
@@ -63,9 +93,9 @@ jobs:
         env:
           PR_NUMBER: ${{ github.event.number }}
         run: |
-          mkdir -p ./pr
-          echo $PR_NUMBER > ./pr/pr_number
+          mkdir -p ./artifacts/pr_number
+          echo $PR_NUMBER > ./artifacts/pr_number/number.txt
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: pr_number
-          path: pr/
+          name: review-pr-number
+          path: artifacts/pr_number/number.txt

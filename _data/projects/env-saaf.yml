@@ -1,6 +1,8 @@
 ---
 name: env-saaf
-desc: 'Zero-dependency .env validator for Node.js: typed values, all errors at once, code-vs-.env.example diff CLI, secret masking.'
+desc: >-
+  Zero-dependency .env validator for Node.js: typed values, all errors at once, code-vs-.env.example diff
+  CLI, secret masking.
 site: https://github.com/abhi478jeetur-rgb/env-saaf
 tags:
 - javascript
@@ -11,3 +13,6 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/abhi478jeetur-rgb/env-saaf/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 46

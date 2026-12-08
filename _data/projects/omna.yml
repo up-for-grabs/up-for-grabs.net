@@ -1,0 +1,13 @@
+name: Omna
+desc: Local proxy that masks secrets and PII before your prompt leaves your machine, for Claude Code, aider, Codex CLI and the Anthropic/OpenAI SDKs.
+site: https://github.com/gaurjin/omna-plugin
+tags:
+- python
+- privacy
+- pii
+- ai
+- security
+- proxy
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gaurjin/omna-plugin/labels/good%20first%20issue

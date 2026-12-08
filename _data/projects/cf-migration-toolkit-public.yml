@@ -1,0 +1,13 @@
+---
+name: Cloudflare Migration Toolkit
+desc: CLI that compares a source site with a Cloudflare target, normalizes headers, and writes parity reports.
+site: https://github.com/AIKitLLC/cf-migration-toolkit-public
+tags:
+- typescript
+- cloudflare
+- cli
+- http
+- migration
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/cf-migration-toolkit-public/labels/good%20first%20issue

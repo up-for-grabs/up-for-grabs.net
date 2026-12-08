@@ -1,11 +1,18 @@
+---
 name: xylos-llm-apps
-desc: Curated local-first LLM apps - every app runs free with Ollama, no paid API key needed, and every app is tested in CI.
+desc: >-
+  Curated local-first LLM apps - every app runs free with Ollama, no paid API key needed, and every app
+  is tested in CI.
 site: https://github.com/Xylos-Labs/xylos-llm-apps
 tags:
-  - python
-  - llm
-  - ollama
-  - streamlit
+- python
+- llm
+- ollama
+- streamlit
 upforgrabs:
   name: good first issue
   link: https://github.com/Xylos-Labs/xylos-llm-apps/labels/good%20first%20issue
+stats:
+  issue-count: 23
+  last-updated: '2026-12-04T11:43:23Z'
+  fork-count: 3

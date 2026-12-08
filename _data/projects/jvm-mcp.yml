@@ -1,0 +1,17 @@
+---
+name: JVM-MCP
+desc: >-
+  Native Java 21 Model Context Protocol (MCP) server for live JVM and Spring Boot
+  diagnostics via the JDK Attach API and JMX.
+site: https://github.com/oscarbol09/jvm-mcp
+tags:
+  - java
+  - spring-boot
+  - jvm
+  - mcp
+  - cli
+  - diagnostics
+  - maven
+upforgrabs:
+  name: good first issue
+  link: https://github.com/oscarbol09/jvm-mcp/labels/good%20first%20issue

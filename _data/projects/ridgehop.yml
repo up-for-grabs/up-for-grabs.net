@@ -1,0 +1,13 @@
+name: ridgehop
+desc: MCP server that tells AI agents whether a LoRa / Meshtastic radio link will reach over real terrain (ITM model, Copernicus GLO-30), and where to put a repeater.
+site: https://github.com/Joaquincuevas/ridgehop
+tags:
+  - python
+  - mcp
+  - lora
+  - meshtastic
+  - radio
+  - gis
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Joaquincuevas/ridgehop/labels/good%20first%20issue

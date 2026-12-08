@@ -1,0 +1,12 @@
+name: pithio
+desc: Local context compression for AI coding agents. Shortens terminal output, logs, JSON and tool results before the model reads them, and keeps every original on your machine.
+site: https://github.com/allenjoseph05/pithio
+tags:
+  - rust
+  - cli
+  - ai
+  - llm
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/allenjoseph05/pithio/labels/good%20first%20issue

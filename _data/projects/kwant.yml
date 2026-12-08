@@ -1,0 +1,28 @@
+name: kwant
+desc: Self-hosted team of AI bots in one Rust binary, with spaces, handoffs between bots, scheduled routines and approvals. Open-source alternative to Grok Bot, Claude Duet and OpenAI Dots.
+site: https://github.com/alexsergivan/kwant
+tags:
+  - rust
+  - typescript
+  - react
+  - ai
+  - agents
+  - llm
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/alexsergivan/kwant/labels/good%20first%20issue
+
+
+
+
+
+
+
+
+
+
+
+
+
+

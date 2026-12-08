@@ -247,6 +247,7 @@ head_sha = ENV.fetch('HEAD_SHA', nil)
 base_sha = ENV.fetch('BASE_SHA', nil)
 git_remote_url = ENV.fetch('GIT_REMOTE_URL', nil)
 dir = ENV.fetch('GITHUB_WORKSPACE', nil)
+output_file = ENV.fetch('OUTPUT_FILE', nil)
 
 range = "#{base_sha}...#{head_sha}"
 
@@ -317,7 +318,11 @@ end
 
 markdown_body, success = generate_review_comment(dir, files)
 
-puts markdown_body
+if output_file
+  File.write(output_file, markdown_body)
+else
+  puts markdown_body
+end
 
 if success || SKIP_EXIT_CODE
   exit 0

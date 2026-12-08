@@ -1,0 +1,13 @@
+---
+name: Cloudflare Admin Template
+desc: Service admin template built with Payload CMS v3, Next.js, D1, and R2 storage.
+site: https://github.com/AIKitLLC/cloudflare-admin-template
+tags:
+- typescript
+- cloudflare
+- nextjs
+- payload-cms
+- template
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/cloudflare-admin-template/labels/good%20first%20issue

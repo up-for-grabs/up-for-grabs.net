@@ -1,0 +1,19 @@
+---
+name: fillprompt
+desc: >-
+  Free, open-source library of 17,800+ AI prompts for image, video and text models, with catalogs of MCP
+  servers, Claude Code plugins, hooks and settings, and its own MCP server. Built with Astro on Cloudflare
+  Workers.
+site: https://github.com/haritel97/fillprompt
+tags:
+- javascript
+- typescript
+- astro
+- ai
+- mcp
+- claude
+- prompts
+- accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/haritel97/fillprompt/labels/good%20first%20issue

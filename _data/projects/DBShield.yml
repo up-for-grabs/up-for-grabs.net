@@ -1,0 +1,14 @@
+---
+name: DBShield
+desc: >-
+  High-performance enterprise database proxy with real-time SQL injection defense, granular RBAC, query auditing, and zero-trust dynamic data masking.
+site: https://ritualdev.in/dbshield
+tags:
+- security
+- database
+- sql
+- typescript
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/RitualDev-Lab/DBShield/labels/good%20first%20issue

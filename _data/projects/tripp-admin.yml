@@ -1,0 +1,13 @@
+---
+name: tripp-admin
+desc: Tarot and chat service admin portal built with Payload CMS v3, D1, and R2.
+site: https://github.com/AIKitLLC/tripp-admin
+tags:
+- typescript
+- cloudflare
+- nextjs
+- payload-cms
+- d1
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/tripp-admin/labels/good%20first%20issue

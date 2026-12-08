@@ -1,0 +1,13 @@
+---
+name: OffRadarJob
+desc: Asynchronous agent pipeline for gathering jobs from micro-companies on Cloudflare.
+site: https://github.com/AIKitLLC/OffRadarJob
+tags:
+- typescript
+- cloudflare
+- ai-agents
+- job-search
+- d1
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/OffRadarJob/labels/good%20first%20issue

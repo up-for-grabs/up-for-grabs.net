@@ -1,0 +1,11 @@
+name: shamy-tashih
+desc: "Repair common Arabic typing mistakes: wrong keyboard layout, lookalike letters and spacing. Pure Python, no dependencies, MIT."
+site: https://github.com/omarelshamy25x/shamy-tashih
+tags:
+  - python
+  - arabic
+  - text-cleaning
+  - typos
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-tashih/labels/good%20first%20issue

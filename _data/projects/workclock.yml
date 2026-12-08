@@ -1,0 +1,14 @@
+---
+name: workclock
+desc: Business-time arithmetic (working hours, SLAs, business days, time zones) with a Rust core and Python and JavaScript bindings
+site: https://github.com/Karthik-beta/workclock
+tags:
+- rust
+- python
+- javascript
+- webassembly
+- datetime
+- testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Karthik-beta/workclock/labels/good%20first%20issue

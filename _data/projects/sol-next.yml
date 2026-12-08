@@ -1,0 +1,12 @@
+name: Sol Next
+desc: Pocket productivity agent for Android 10-17 running up to 4 isolated 1080p background virtual phones for cross-app workflows and mobile games.
+site: https://github.com/chongyangzhang92-hub/Sol-Next
+tags:
+  - android
+  - ai-agent
+  - mobile
+  - automation
+  - localization
+upforgrabs:
+  name: good first issue
+  link: https://github.com/chongyangzhang92-hub/Sol-Next/labels/good%20first%20issue

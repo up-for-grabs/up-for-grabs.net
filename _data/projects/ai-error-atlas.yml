@@ -1,0 +1,13 @@
+name: AI Error Atlas
+desc: Open-source troubleshooting reference for AI, ML, LLM and RAG developers.
+site: https://github.com/Linpaws7/AI-Error-Atlas
+tags:
+  - python
+  - javascript
+  - ai
+  - machine-learning
+  - llm
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Linpaws7/AI-Error-Atlas/labels/good%20first%20issue

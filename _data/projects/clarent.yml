@@ -1,0 +1,12 @@
+name: Clarent
+desc: Classic decision and engineering methods (CIA's ACH, Kepner-Tregoe, TRIZ, control charts) as deterministic Python tools for developers and AI agents.
+site: https://github.com/Joaquincuevas/clarent
+tags:
+  - python
+  - cli
+  - ai
+  - debugging
+  - decision-making
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Joaquincuevas/clarent/labels/good%20first%20issue

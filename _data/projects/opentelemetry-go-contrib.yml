@@ -23,6 +23,6 @@ upforgrabs:
   name: help wanted
   link: https://github.com/open-telemetry/opentelemetry-go-contrib/labels/help%20wanted
 stats:
-  issue-count: 2
-  last-updated: '2025-10-30T08:43:40Z'
-  fork-count: 829
+  issue-count: 33
+  last-updated: '2026-12-05T16:18:14Z'
+  fork-count: 898

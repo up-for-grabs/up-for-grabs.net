@@ -1,0 +1,20 @@
+---
+name: SEO Agent Tools
+desc: >-
+  Open-source SEO toolkit with 14 SEO checker tools, 8 agent skills and BotView, an AI-visibility auditor,
+  written in TypeScript and Python.
+site: https://rootsiemen.github.io/seo-agent-tools/
+tags:
+- typescript
+- python
+- seo
+- ai
+- nextjs
+- tools
+upforgrabs:
+  name: help wanted
+  link: https://github.com/loophalt/seo-agent-tools/labels/help%20wanted
+stats:
+  issue-count: 13
+  last-updated: '2026-12-05T11:59:15Z'
+  fork-count: 43

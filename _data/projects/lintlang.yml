@@ -1,0 +1,18 @@
+name: LintLang
+desc: >-
+  Static analysis for AI agent configs, tool descriptions and system prompts. Catches vague tool
+  descriptions, missing stop conditions and schema gaps before runtime, with deterministic,
+  zero-LLM checks built for CI.
+site: https://github.com/hermes-labs-ai/lintlang
+tags:
+- python
+- linter
+- static-analysis
+- ai-agents
+- llm
+- prompt-engineering
+- cli
+- github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/hermes-labs-ai/lintlang/labels/good%20first%20issue

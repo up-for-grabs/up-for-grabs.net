@@ -1,0 +1,16 @@
+---
+name: missed-call-text-back
+desc: >-
+  Texts callers back automatically when a business misses their call, with business hours and a
+  daily text cap. Next.js route handlers and the Sent voice and messaging APIs.
+site: https://github.com/sentdm-examples/missed-call-text-back
+tags:
+- typescript
+- next.js
+- node.js
+- sms
+- voice
+- messaging
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/missed-call-text-back/labels/help%20wanted

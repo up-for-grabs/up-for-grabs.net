@@ -4,7 +4,7 @@ desc: Autonomous, self-hosted AI code reviews, calibrated scoring gauges, and me
 site: https://codeotter.io
 tags:
 - typescript
-- nodejs
+- node.js
 - code-review
 - ai
 - llm

@@ -1,0 +1,14 @@
+---
+name: moddedMC-rust
+desc: A Minecraft server project in Rust with native mod ports and a stable modding ABI.
+site: https://github.com/devmogged/moddedMC-rust
+tags:
+  - rust
+  - minecraft
+  - gamedev
+  - modding
+  - networking
+  - performance
+upforgrabs:
+  name: good first issue
+  link: https://github.com/devmogged/moddedMC-rust/labels/good%20first%20issue

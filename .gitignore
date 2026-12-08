@@ -33,3 +33,6 @@ pnpm-debug.log*
 
 
 public/
+
+# TS build info cache
+*.tsbuildinfo

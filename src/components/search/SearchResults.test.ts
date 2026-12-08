@@ -50,22 +50,25 @@ const searchResults: Array<WebsiteProject> = [
   },
 ];
 
-// Start server before all tests
-beforeAll(() => server.listen({ onUnhandledRequest: 'error' }));
-
-// Close server after all tests
-afterAll(() => server.close());
-
-// Reset handlers after each test for test isolation
-afterEach(() => server.resetHandlers());
-
 const restHandlers = [
   http.get('/data.json', () => {
     return HttpResponse.json(searchResults);
   }),
 ];
 
-const server = setupServer(...restHandlers);
+
+async function enableMocking() {
+  if (import.meta.env.DEV) {
+    const { network } = await import('virtual:msw')
+
+    network.configure({ handlers: restHandlers, onUnhandledFrame: 'error' })
+    await network.enable()
+  }
+}
+
+beforeAll(async () => {
+  await enableMocking();
+});
 
 test('SearchResults displays count of initial projects when first rendered', async () => {
   const wrapper = mount(SearchResults, {

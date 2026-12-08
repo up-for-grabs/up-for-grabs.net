@@ -2,6 +2,8 @@
   "extends": "astro/tsconfigs/strict",
   "include": [
     ".astro/types.d.ts",
+    "javascripts/env.d.ts",
+    "javascripts/@types/vue/vue.d.ts",
     "src"
   ],
   "exclude": [

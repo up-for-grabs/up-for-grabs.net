@@ -29,6 +29,7 @@ jobs:
           npm run lint
           npm run lint-new
           npm run prettier
+          npm run check
           npm test
         env:
           CI: true

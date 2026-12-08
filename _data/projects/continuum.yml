@@ -1,0 +1,13 @@
+name: CONTINUUM
+desc: Verifiable semantic recovery for long-running AI agents with semantic checkpoints, an idempotent action ledger, and a tamper-evident event log exposed as a deny-by-default MCP server.
+site: https://github.com/Under-Research-Labs/CONTINUUM
+tags:
+  - python
+  - ai-agents
+  - mcp
+  - llm
+  - durable-execution
+  - fault-tolerance
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Under-Research-Labs/CONTINUUM/labels/good%20first%20issue

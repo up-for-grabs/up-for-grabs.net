@@ -1,10 +1,17 @@
+---
 name: agent-memory-mini
-desc: Tiny file-based session memory for coding agents - remember, recall, list, summarise. No server, no API key, no embeddings.
+desc: >-
+  Tiny file-based session memory for coding agents - remember, recall, list, summarise. No server, no
+  API key, no embeddings.
 site: https://github.com/Xylos-Labs/agent-memory-mini
 tags:
-  - python
-  - cli
-  - agents
+- python
+- cli
+- agents
 upforgrabs:
   name: good first issue
   link: https://github.com/Xylos-Labs/agent-memory-mini/labels/good%20first%20issue
+stats:
+  issue-count: 7
+  last-updated: '2026-12-06T07:29:40Z'
+  fork-count: 18

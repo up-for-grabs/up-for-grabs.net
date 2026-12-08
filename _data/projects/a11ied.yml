@@ -1,13 +1,20 @@
+---
 name: a11ied
-desc: Accessibility testing CLI, test API, and MCP server. WCAG and ARIA lookup, axe scans, and VoiceOver, NVDA, and TalkBack automation.
+desc: >-
+  Accessibility testing CLI, test API, and MCP server. WCAG and ARIA lookup, axe scans, and VoiceOver,
+  NVDA, and TalkBack automation.
 site: https://github.com/hypothesi/a11ied
 tags:
-  - typescript
-  - accessibility
-  - wcag
-  - testing
-  - cli
-  - mcp
+- typescript
+- accessibility
+- wcag
+- testing
+- cli
+- mcp
 upforgrabs:
   name: good first issue
   link: https://github.com/hypothesi/a11ied/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-11-28T20:50:29Z'
+  fork-count: 0

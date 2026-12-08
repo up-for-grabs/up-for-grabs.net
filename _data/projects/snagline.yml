@@ -1,0 +1,13 @@
+name: SNAGLINE
+desc: Lightweight, dependency-free companion library that watches any AI agent's execution stream and flags loops and error cascades in real time.
+site: https://github.com/Under-Research-Labs/SNAGLINE
+tags:
+  - python
+  - ai-agents
+  - llm
+  - observability
+  - mcp
+  - agent-safety
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Under-Research-Labs/SNAGLINE/labels/good%20first%20issue

@@ -1,15 +1,22 @@
 ---
 name: Fusion Superproject
-desc: The umbrella superproject unifying Transformers-Fusion, a C++20 quantization engine, and CodeFusion, its Windows launcher and workspace.
+desc: >-
+  The umbrella superproject unifying Transformers-Fusion, a C++20 quantization engine, and CodeFusion,
+  its Windows launcher and workspace.
 site: https://github.com/origin-labs-ai/fusion
 tags:
-  - c++
-  - cpp
-  - deep-learning
-  - inference
-  - llm
-  - machine-learning
-  - quantization
+- c++
+- cpp
+- deep-learning
+- inference
+- llm
+- machine-learning
+- quantization
 upforgrabs:
   name: good first issue
-  link: https://github.com/origin-labs-ai/fusion/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+  link: >-
+    https://github.com/origin-labs-ai/fusion/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+stats:
+  issue-count: 26
+  last-updated: '2026-11-28T15:15:32Z'
+  fork-count: 2

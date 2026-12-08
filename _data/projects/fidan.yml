@@ -1,0 +1,13 @@
+name: Fidan
+desc: An AI-native programming language and compiler toolchain written in Rust.
+site: https://github.com/fidan-lang/fidan
+tags:
+  - rust
+  - compiler
+  - programming-language
+  - ai
+  - mcp
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/fidan-lang/fidan/labels/good%20first%20issue

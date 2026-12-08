@@ -1,0 +1,10 @@
+name: Open Dev Toolkit
+desc: Dependency-free Python CLI tools for formatting JSON, converting CSV to JSON, hashing files, and counting text.
+site: https://github.com/gohanlee/open-dev-toolkit
+tags:
+  - python
+  - cli
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gohanlee/open-dev-toolkit/labels/good%20first%20issue

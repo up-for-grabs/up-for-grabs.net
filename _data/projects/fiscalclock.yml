@@ -1,0 +1,14 @@
+---
+name: fiscalclock
+desc: Fiscal calendar engine in Rust with Python and JavaScript bindings. Calendars are JSON definitions, checked against cited company filings.
+site: https://github.com/Karthik-beta/fiscalclock
+tags:
+- rust
+- python
+- javascript
+- wasm
+- finance
+- calendar
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Karthik-beta/fiscalclock/labels/good%20first%20issue

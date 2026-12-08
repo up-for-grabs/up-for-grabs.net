@@ -1,0 +1,18 @@
+name: everyday-claude
+desc: >-
+  Plain-English guides to Claude and Claude Code for people who don't code, plus tested skills for
+  everyday tasks (letters, emails, CVs, documents). Most tasks need no coding: translations,
+  country-specific notes, glossary terms and proofreading.
+site: https://github.com/Potatohh/everyday-claude
+tags:
+- documentation
+- translation
+- markdown
+- ai
+- claude
+- beginner-friendly
+- no-code
+upforgrabs:
+  name: good first issue
+  link: >-
+    https://github.com/Potatohh/everyday-claude/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22

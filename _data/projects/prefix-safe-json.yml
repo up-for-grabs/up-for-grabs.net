@@ -1,0 +1,18 @@
+name: prefix-safe-json
+desc: >-
+  Fail-closed execution integrity for streamed LLM tool calls: rejects truncated or unconfirmed
+  tool arguments before they cause side effects. Adapters for the Vercel AI SDK, OpenAI, Anthropic,
+  Gemini, OpenRouter, TanStack AI and LangChain. TypeScript, with a Python companion.
+site: https://github.com/canblmz1/prefix-safe-json
+tags:
+- typescript
+- javascript
+- python
+- llm
+- ai-agents
+- json
+- streaming
+- testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/canblmz1/prefix-safe-json/labels/good%20first%20issue

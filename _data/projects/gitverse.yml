@@ -1,0 +1,18 @@
+---
+name: GitVerse
+desc: Free, open-source GitHub achievements tracker and Go CLI showing badge tiers, unlock history, and progress toward next milestones.
+site: https://github.com/TheVicky1/GitVerse
+tags:
+  - go
+  - cli
+  - web
+  - github
+  - achievements
+  - good-first-issues
+  - beginner-friendly
+  - open-source
+  - developer-tools
+  - hacktoberfest
+upforgrabs:
+  name: good first issue
+  link: https://github.com/TheVicky1/GitVerse/labels/good%20first%20issue

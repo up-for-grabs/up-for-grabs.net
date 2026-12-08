@@ -1,0 +1,14 @@
+---
+name: mcp-builder-kit
+desc: >-
+  Rapid OpenAPI-to-MCP scaffolding and production toolkit for Model Context Protocol (MCP) servers with built-in auth, schema validation, and transport adapters.
+site: https://ritualdev.in/mcp-builder/
+tags:
+- mcp
+- openapi
+- typescript
+- cli
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/RitualDev-Lab/mcp-builder-kit/labels/good%20first%20issue

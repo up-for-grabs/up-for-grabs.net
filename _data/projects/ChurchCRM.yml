@@ -1,0 +1,12 @@
+name: ChurchCRM
+desc: Free, open-source church management software built by churches and volunteers
+site: https://github.com/ChurchCRM/CRM
+tags:
+- php
+- mysql
+- javascript
+- crm
+- church
+upforgrabs:
+  name: help wanted
+  link: https://github.com/ChurchCRM/CRM/labels/help%20wanted

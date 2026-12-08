@@ -1,0 +1,14 @@
+name: The Screamer Experience
+desc: Preserves the 1995 racing game Screamer on a modern C++17 / Direct3D 12 engine with ray tracing and DLSS; all game content is generated locally from your own copy, many tasks need no copy at all. Source-available (PolyForm Noncommercial 1.0.0).
+site: https://github.com/danmigdev/the-screamer-experience
+tags:
+- c++
+- d3d12
+- directx
+- python
+- game
+- racing
+- game-preservation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/danmigdev/the-screamer-experience/labels/good%20first%20issue

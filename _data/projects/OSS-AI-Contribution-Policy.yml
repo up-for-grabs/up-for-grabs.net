@@ -1,0 +1,16 @@
+---
+name: OSS AI Contribution Policy
+desc: >-
+  A verified catalogue of open-source projects' published policies on AI-assisted contributions,
+  and a draft machine-readable schema. Tasks are single-file catalogue entries of about 15 minutes,
+  quoted from each project's own source.
+site: https://github.com/ecogetaway/oss-ai-contribution-policy
+tags:
+- documentation
+- research
+- ai
+- policy
+- oss
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ecogetaway/oss-ai-contribution-policy/labels/good%20first%20issue

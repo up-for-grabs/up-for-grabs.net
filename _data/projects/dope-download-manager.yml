@@ -1,0 +1,16 @@
+---
+name: DOPE Download Manager
+desc: Free, open-source C++20/Qt 6 desktop download manager for Windows (64-bit) and Linux with multi-connection downloads, browser video capture, and built-in BitTorrent.
+site: https://github.com/Dopevibe/dope
+tags:
+- c++
+- qt
+- desktop
+- windows
+- linux
+- download-manager
+- bittorrent
+- browser-extension
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Dopevibe/dope/labels/good%20first%20issue

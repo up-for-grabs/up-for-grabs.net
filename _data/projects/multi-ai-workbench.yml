@@ -1,6 +1,8 @@
 ---
 name: multi-ai-workbench
-desc: 'A single-user multi-AI workbench for Windows: task board, one-click AI launcher, prompt library, resource center and quota ledger — no backend, no API cost.'
+desc: >-
+  A single-user multi-AI workbench for Windows: task board, one-click AI launcher, prompt library, resource
+  center and quota ledger — no backend, no API cost.
 site: https://github.com/Garyxie-ing/multi-ai-workbench
 tags:
 - windows
@@ -13,5 +15,5 @@ upforgrabs:
   link: https://github.com/Garyxie-ing/multi-ai-workbench/labels/good%20first%20issue
 stats:
   issue-count: 3
-  last-updated: '2026-11-30T03:22:00Z'
+  last-updated: '2026-11-27T04:36:18Z'
   fork-count: 0

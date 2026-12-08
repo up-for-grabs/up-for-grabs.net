@@ -1,0 +1,13 @@
+name: MemDream
+desc: Long-term memory for AI agents in Python. It decides whether each new fact is added, merged, supersedes an older one, or is ignored, and finds patterns across memories.
+site: https://github.com/Mamlesh18/MemDream
+tags:
+  - python
+  - ai
+  - llm
+  - agents
+  - memory
+  - rag
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Mamlesh18/MemDream/labels/good%20first%20issue

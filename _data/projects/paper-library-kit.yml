@@ -1,0 +1,16 @@
+---
+name: paper-library-kit
+desc: >-
+  Git-native, anti-hallucination literature knowledge graph & verifiable paper library toolkit
+  (CLI, MCP server, and PDF-to-Markdown pipeline) for AI coding agents.
+site: https://github.com/Debiddo0506/paper-library-kit
+tags:
+- python
+- mcp
+- research
+- knowledge-graph
+- cli
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Debiddo0506/paper-library-kit/labels/good%20first%20issue

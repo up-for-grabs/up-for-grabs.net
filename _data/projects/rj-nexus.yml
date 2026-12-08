@@ -1,0 +1,13 @@
+name: RJ Nexus
+desc: Modern self-hosted CMS built on Laravel with a visual page builder, AI tools and multilingual support
+site: https://github.com/rj-nexus/rj-nexus
+tags:
+  - php
+  - laravel
+  - cms
+  - i18n
+  - translation
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rj-nexus/rj-nexus/labels/good%20first%20issue

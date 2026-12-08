@@ -3,7 +3,7 @@ desc: SQL workbench that runs entirely in the browser on DuckDB-Wasm. Opens CSV,
 site: https://github.com/Karthik-beta/Blinkql
 tags:
   - typescript
-  - react
+  - reactjs
   - sql
   - duckdb
   - webassembly

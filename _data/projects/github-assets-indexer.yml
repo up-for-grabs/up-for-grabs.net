@@ -1,0 +1,13 @@
+---
+name: github-assets-indexer
+desc: Index GitHub issues, pull requests, and reviews into a local SQLite FTS5 database for offline search.
+site: https://github.com/AIKitLLC/github-assets-indexer
+tags:
+- rust
+- cli
+- github
+- sqlite
+- search
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/github-assets-indexer/labels/good%20first%20issue

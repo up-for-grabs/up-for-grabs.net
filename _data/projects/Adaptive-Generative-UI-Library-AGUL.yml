@@ -1,0 +1,13 @@
+---
+name: Adaptive Generative UI Library
+desc: Generate React admin UIs and MCP tools from an OpenAPI document.
+site: https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL
+tags:
+- typescript
+- reactjs
+- mcp
+- openapi
+- admin-ui
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/Adaptive-Generative-UI-Library-AGUL/labels/good%20first%20issue

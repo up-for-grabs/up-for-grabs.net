@@ -1,0 +1,18 @@
+---
+name: OfficeAgent.NET
+desc: >-
+  A .NET library and MCP server that lets apps and AI agents edit existing Word, PowerPoint and
+  Excel files through validated plans, with tracked changes, templates, tables and charts
+site: https://github.com/ilia-sokolov/OfficeAgent.NET
+tags:
+- ".net"
+- c#
+- mcp
+- openxml
+- docx
+- pptx
+- xlsx
+- ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ilia-sokolov/OfficeAgent.NET/labels/good%20first%20issue

@@ -1,3 +1,4 @@
+---
 name: CustomCodeEditor
 desc: A web-based editor for writing, testing and executing code in multiple languages.
 site: https://github.com/DhanushNehru/CustomCodeEditor
@@ -6,3 +7,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/DhanushNehru/CustomCodeEditor/labels/good%20first%20issue
+stats:
+  issue-count: 7
+  last-updated: '2026-11-04T16:09:00Z'
+  fork-count: 68

@@ -1,0 +1,13 @@
+name: wirepulse
+desc: Zero-dependency Diagram-as-Code compiler and live browser studio for pure zero-JS animated architecture SVGs built for GitHub READMEs.
+site: https://github.com/Rynia/wirepulse
+tags:
+  - typescript
+  - node.js
+  - svg
+  - cli
+  - devtools
+  - diagram-as-code
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Rynia/wirepulse/labels/good%20first%20issue

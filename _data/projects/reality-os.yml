@@ -1,0 +1,12 @@
+name: REALITY OS
+desc: Inspects AI agent skills (Claude Code, Codex, Gemini CLI) before you install them. Reads the code, never runs it, and gives one clear verdict.
+site: https://github.com/UKDean/reality-os
+tags:
+  - python
+  - security
+  - ai
+  - agents
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/UKDean/reality-os/labels/good%20first%20issue

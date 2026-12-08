@@ -1,0 +1,11 @@
+name: shamy-arabic-nlp
+desc: "Dependency-free Arabic text tools for Python: normalization, Arabizi to Arabic, dialect classifier baseline."
+site: https://github.com/omarelshamy25x/shamy-arabic-nlp
+tags:
+  - python
+  - arabic
+  - nlp
+  - arabizi
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-arabic-nlp/labels/good%20first%20issue

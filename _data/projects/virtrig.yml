@@ -1,0 +1,17 @@
+name: VirtRig
+desc: Open-source headless hardware simulation and integration testing platform (Modbus TCP/RTU, MT-SICS scales, POSIX PTY virtual serial, Linux SocketCAN) with deterministic fault injection.
+site: https://github.com/WIKKIwk/VirtRig
+tags:
+  - python
+  - asyncio
+  - testing
+  - pytest
+  - modbus
+  - serial
+  - socketcan
+  - hardware-simulation
+  - industrial-automation
+  - fault-injection
+upforgrabs:
+  name: good first issue
+  link: https://github.com/WIKKIwk/VirtRig/labels/good%20first%20issue

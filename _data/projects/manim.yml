@@ -1,0 +1,13 @@
+---
+name: Manim Community
+desc: A community-maintained Python framework for creating mathematical animations.
+site: https://www.manim.community
+tags:
+- python
+- animation
+- math
+- visualization
+- education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ManimCommunity/manim/labels/good%20first%20issue

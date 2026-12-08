@@ -1,0 +1,13 @@
+---
+name: nhtsa-edge-api
+desc: Offline NHTSA vPIC VIN decoder that runs at the edge, verified against NHTSA's own SQL.
+site: https://github.com/AIKitLLC/nhtsa-edge-api
+tags:
+- typescript
+- cloudflare
+- hono
+- vin
+- open-data
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/nhtsa-edge-api/labels/good%20first%20issue

@@ -72,12 +72,13 @@ jobs:
         run: |
           git fetch origin ${{ github.event.pull_request.head.sha }}
           git fetch origin ${{ github.event.pull_request.base.sha }}
-          echo $(bundle exec ruby scripts/review_changes.rb --skip-exit-code) > comment.md
+          bundle exec ruby scripts/review_changes.rb --skip-exit-code
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           GIT_REMOTE_URL: ${{ github.event.pull_request.head.repo.clone_url }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_FILE: comment.md
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         name: Upload comment artifact for pull request
         with:

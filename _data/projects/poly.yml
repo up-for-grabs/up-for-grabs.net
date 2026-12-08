@@ -1,0 +1,14 @@
+---
+name: poly
+desc: >-
+  Blazing-fast, zero-overhead polyglot monorepo build system and task runner with remote cloud caching, graph parallelism, and automated dependency hashing.
+site: https://poly.ritualdev.in
+tags:
+- monorepo
+- build-tool
+- cli
+- typescript
+- rust
+upforgrabs:
+  name: good first issue
+  link: https://github.com/RitualDev-Lab/poly/labels/good%20first%20issue

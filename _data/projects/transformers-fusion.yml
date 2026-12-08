@@ -1,6 +1,8 @@
 ---
 name: Transformers-Fusion
-desc: The C++20 quantization engine in the Fusion superproject, focused on language-model training, fine-tuning, quantization, and inference.
+desc: >-
+  The C++20 quantization engine in the Fusion superproject, focused on language-model training, fine-tuning,
+  quantization, and inference.
 site: https://github.com/origin-labs-ai/transformers
 tags:
 - c++
@@ -13,8 +15,9 @@ tags:
 - training
 upforgrabs:
   name: good first issue
-  link: https://github.com/origin-labs-ai/transformers/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+  link: >-
+    https://github.com/origin-labs-ai/transformers/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 stats:
-  issue-count: 5
+  issue-count: 4
   last-updated: '2026-11-28T14:59:51Z'
-  fork-count: 1
+  fork-count: 2

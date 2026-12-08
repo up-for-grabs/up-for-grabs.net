@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitest/config';
+import { msw } from 'msw/vite';
 
 import vue from '@vitejs/plugin-vue';
 
@@ -15,5 +16,5 @@ export default defineConfig({
     },
     setupFiles: ['vitest-localstorage-mock', 'tests/setupVitest.ts'],
   },
-  plugins: [vue()],
+  plugins: [vue(), msw()],
 });

@@ -3,7 +3,7 @@ desc: Zero-dependency Diagram-as-Code compiler and live browser studio for pure 
 site: https://github.com/Rynia/wirepulse
 tags:
   - typescript
-  - nodejs
+  - node.js
   - svg
   - cli
   - devtools

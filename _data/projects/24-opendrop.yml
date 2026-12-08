@@ -1,3 +1,4 @@
+---
 name: OpenDrop
 desc: Transfer files across a local network using WebRTC.
 site: https://github.com/DhanushNehru/OpenDrop
@@ -6,3 +7,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/DhanushNehru/OpenDrop/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-03-12T13:06:03Z'
+  fork-count: 14

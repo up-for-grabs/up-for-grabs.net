@@ -1,0 +1,14 @@
+---
+name: Jarvis-AI-Agent
+desc: 'A small Python voice assistant that listens, matches commands, and answers by voice. Beginner friendly, tests need no microphone.'
+site: https://github.com/Hadikashif456/Jarvis-AI-Agent
+tags:
+- python
+- voice-assistant
+- speech-recognition
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Hadikashif456/Jarvis-AI-Agent/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  fork-count: 0

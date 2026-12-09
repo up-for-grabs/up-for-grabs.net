@@ -1,0 +1,17 @@
+---
+name: Herdr-Jev
+desc: >-
+  A TypeScript CLI that triages coding tasks and routes them across Claude Code, Codex, Antigravity,
+  Kimi and OpenCode in Herdr panes, with quota failover, a statusline and a live agent dashboard.
+site: https://github.com/flaviomartil/herdr-jev
+tags:
+- typescript
+- bun
+- cli
+- ai
+- ai-agents
+- claude-code
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/flaviomartil/herdr-jev/labels/good%20first%20issue

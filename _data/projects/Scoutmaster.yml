@@ -1,0 +1,7 @@
+name: Scoutmaster
+desc: Scoutmaster is a First Tech Challenge scouting tool, it allows teams to scout competitions much more effectively, and with better accuracy than paper scouting.
+site: https://www.scoutmaster.ca
+tags:
+upforgrabs:
+  name: not claimed 🙁
+  link: https://github.com/16423-Storm/Scoutmaster-React/issues?q=state%3Aopen%20label%3A%22not%20claimed%20%F0%9F%99%81%22

@@ -1,0 +1,15 @@
+name: OQIM AI
+desc: Deep-reinforcement-learning (DQN) traffic signal control, simulated on real Tashkent streets from OpenStreetMap. FastAPI backend, React + MapLibre dashboard.
+site: https://github.com/Behruzbek007/uztraffic
+tags:
+- python
+- fastapi
+- reactjs
+- typescript
+- reinforcement-learning
+- machine-learning
+- openstreetmap
+- simulation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Behruzbek007/uztraffic/labels/good%20first%20issue

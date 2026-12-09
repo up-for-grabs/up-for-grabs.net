@@ -1,0 +1,12 @@
+name: slopbouncer
+desc: GitHub Action that flags low-effort pull requests and issues (empty descriptions, no tests, bug reports without repro steps) and leaves a polite comment, so maintainers don't have to triage them by hand.
+site: https://github.com/Yogeshwarans007/slopbouncer
+tags:
+  - python
+  - github-actions
+  - automation
+  - open-source
+  - maintainers
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Yogeshwarans007/slopbouncer/labels/good%20first%20issue

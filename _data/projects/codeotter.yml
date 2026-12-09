@@ -1,0 +1,16 @@
+---
+name: CodeOtter
+desc: Autonomous, self-hosted AI code reviews, six 0–100 scores, and merge gates from any open model.
+site: https://codeotter.io
+tags:
+- typescript
+- node.js
+- code-review
+- ai
+- llm
+- mcp
+- self-hosted
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/dharmeshgurnani/codeotter/labels/good%20first%20issue

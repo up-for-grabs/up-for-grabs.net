@@ -1,0 +1,16 @@
+---
+name: AudioAura
+desc: 'Real-time microphone noise suppression in the browser with the Web Audio API. Plain JavaScript, no build step.'
+site: https://github.com/Hadikashif456/Audio-Aura
+tags:
+- javascript
+- web-audio
+- audio
+- accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Hadikashif456/Audio-Aura/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-09T19:05:00Z'
+  fork-count: 0

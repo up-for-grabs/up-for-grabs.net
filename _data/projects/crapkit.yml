@@ -1,11 +1,13 @@
 ---
 name: crapkit
 desc: >-
-  Per-function CRAP scores (complexity times uncovered risk) for Python and JavaScript repos, with a CLI,
-  a GitHub Action and an MCP server.
+  Scores every function with CRAP, complexity times uncovered risk, and gates the
+  commits and pull requests that push a function over its ceiling. CLI, GitHub
+  Action, and MCP server (12 tools, 15 languages).
 site: https://github.com/JeanFrancoisGagne/crapkit
 tags:
 - python
+- typescript
 - javascript
 - testing
 - code-quality

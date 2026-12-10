@@ -1,0 +1,16 @@
+---
+name: webhook-receivers
+desc: >-
+  Signature-verifying webhook receiver starters in Express, FastAPI and Gin that store each event
+  once, with a Next.js dashboard. Built for the Sent messaging API.
+site: https://github.com/sentdm-examples/webhook-receivers
+tags:
+- typescript
+- express
+- python
+- fastapi
+- go
+- webhooks
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/webhook-receivers/labels/help%20wanted

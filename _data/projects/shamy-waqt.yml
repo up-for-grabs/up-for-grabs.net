@@ -1,0 +1,11 @@
+name: shamy-waqt
+desc: "Relative time in Egyptian Arabic, both ways. Pure Python, no dependencies, MIT."
+site: https://github.com/omarelshamy25x/shamy-waqt
+tags:
+  - python
+  - arabic
+  - datetime
+  - i18n
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-waqt/labels/good%20first%20issue

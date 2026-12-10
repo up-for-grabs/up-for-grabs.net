@@ -1,0 +1,14 @@
+name: virtx
+desc: The microVM sandbox for AI agents. Runs microVMs on Linux, macOS and Windows with no Docker or daemon, with SDKs for Python, Node.js and Rust.
+site: https://virtx.sh
+tags:
+  - rust
+  - python
+  - node.js
+  - microvm
+  - sandbox
+  - virtualization
+  - ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/brekkylab/virtx/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22

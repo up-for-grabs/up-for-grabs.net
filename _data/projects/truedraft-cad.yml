@@ -1,0 +1,13 @@
+name: TrueDraft CAD
+desc: Open-source browser-based 2D and 3D architectural floor plan CAD studio with DXF, vector PDF, OBJ, and 3D-print STL export
+site: https://www.truedraftcad.com
+tags:
+  - typescript
+  - sveltekit
+  - cad
+  - threejs
+  - architecture
+  - 3d-printing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/truedraftcad/truedraft-cad/labels/good%20first%20issue

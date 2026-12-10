@@ -1,0 +1,11 @@
+name: shamy-arqam
+desc: "Arabic digits and separators, number parsing, and numbers written out in Egyptian Arabic. Pure Python, no dependencies, MIT."
+site: https://github.com/omarelshamy25x/shamy-arqam
+tags:
+  - python
+  - arabic
+  - numbers
+  - i18n
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-arqam/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: Issuerd
+desc: Fast, Keycloak-compatible IAM with DPoP and CIBA, written in Rust
+site: https://issuerd.org
+tags:
+  - rust
+  - iam
+  - oauth2
+  - oidc
+  - keycloak
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/issuerd/issuerd/labels/good%20first%20issue

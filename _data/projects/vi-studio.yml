@@ -1,0 +1,14 @@
+---
+name: Vi
+desc: Beginner-friendly language and IDE for building mobile apps; compiles to React Native (Expo) and runs in the browser, on Windows and on a phone.
+site: https://github.com/victor-folorunso/vi-studio
+tags:
+- typescript
+- react-native
+- svelte
+- compiler
+- education
+- mobile
+upforgrabs:
+  name: good first issue
+  link: https://github.com/victor-folorunso/vi-studio/labels/good%20first%20issue

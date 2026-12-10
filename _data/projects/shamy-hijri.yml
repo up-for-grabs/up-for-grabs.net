@@ -1,0 +1,11 @@
+name: shamy-hijri
+desc: Dependency-free Hijri (Umm al-Qura) date library for Python, with Arabic and English month names.
+site: https://github.com/omarelshamy25x/shamy-hijri
+tags:
+  - python
+  - arabic
+  - hijri
+  - dates
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-hijri/labels/good%20first%20issue

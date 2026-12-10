@@ -1,0 +1,12 @@
+name: hooktape
+desc: Zero-dependency local webhook studio, spec-accurate cryptographic signature generator, inspector, and replay CLI for 12 providers.
+site: https://github.com/musbabaff/hooktape
+tags:
+  - typescript
+  - node.js
+  - webhooks
+  - cli
+  - devtools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/musbabaff/hooktape/labels/good%20first%20issue

@@ -1,0 +1,12 @@
+name: depfence
+desc: Zero-dependency supply-chain capability diff and package permission auditor for npm and pnpm with SARIF 2.1.0 and GitHub Action support.
+site: https://github.com/musbabaff/depfence
+tags:
+  - typescript
+  - node.js
+  - security
+  - npm
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/musbabaff/depfence/labels/good%20first%20issue

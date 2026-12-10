@@ -1,0 +1,12 @@
+name: OSS Issue Radar
+desc: A GitHub Action that finds new, unclaimed issues in open-source projects and shows how each project wants you to contribute (claim method, AI policy). Written in Python with no dependencies; good first issues include new watchlists and small Python features.
+site: https://github.com/BakaryGibba/oss-issue-radar
+tags:
+- python
+- github-actions
+- automation
+- open-source
+- json
+upforgrabs:
+  name: good first issue
+  link: https://github.com/BakaryGibba/oss-issue-radar/labels/good%20first%20issue

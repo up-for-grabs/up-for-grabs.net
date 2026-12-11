@@ -44,7 +44,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "^2.6.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "date-fns": "^4.4.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",

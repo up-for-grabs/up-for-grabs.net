@@ -1,0 +1,14 @@
+name: AgentLint
+desc: Zero-dependency security, schema, drift & token-budget linter, GitHub Action, MCP server, and browser playground for AI coding agent configs (CLAUDE.md, AGENTS.md, SKILL.md, Cursor, Copilot, Gemini CLI, MCP).
+site: https://shivakumar777-web.github.io/agent-lint/
+tags:
+  - javascript
+  - nodejs
+  - cli
+  - linter
+  - security
+  - ai
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/shivakumar777-web/agent-lint/labels/good%20first%20issue

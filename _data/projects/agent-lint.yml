@@ -3,7 +3,7 @@ desc: Zero-dependency security, schema, drift & token-budget linter, GitHub Acti
 site: https://shivakumar777-web.github.io/agent-lint/
 tags:
   - javascript
-  - nodejs
+  - node.js
   - cli
   - linter
   - security

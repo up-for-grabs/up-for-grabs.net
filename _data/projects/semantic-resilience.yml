@@ -1,0 +1,11 @@
+name: Semantic Resilience
+desc: A Spring WebFlux starter that detects downstream failures hidden in HTTP 200 response bodies.
+site: https://github.com/Vicente-MD/jev-resilience
+tags:
+  - java
+  - spring-boot
+  - webflux
+  - resilience
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Vicente-MD/jev-resilience/labels/good%20first%20issue

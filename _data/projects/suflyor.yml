@@ -1,0 +1,15 @@
+name: Suflyor
+desc: Voice-following teleprompter for Android that runs over the camera, Instagram and TikTok, with on-device speech recognition in 14 languages. Many first tasks are interface translations that need no Android Studio, plus small Kotlin and accessibility fixes.
+site: https://github.com/olerast67/voice-teleprompter-android
+tags:
+  - android
+  - kotlin
+  - jetpack-compose
+  - speech-recognition
+  - teleprompter
+  - accessibility
+  - i18n
+  - translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/olerast67/voice-teleprompter-android/labels/good%20first%20issue

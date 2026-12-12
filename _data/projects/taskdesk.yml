@@ -3,9 +3,9 @@ desc: Self-hosted background AI agents with your tools, logins and connectors. T
 site: https://github.com/taskdeskdev/taskdesk
 tags:
 - typescript
-- react
+- reactjs
 - electron
-- nodejs
+- node.js
 - ai
 - agents
 - self-hosted

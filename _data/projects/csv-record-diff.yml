@@ -1,0 +1,11 @@
+name: CSV Record Diff
+desc: Compare CSV snapshots by key and report added, removed, and changed records.
+site: https://github.com/Foxy9795/csv-record-diff
+tags:
+  - csv
+  - data-quality
+  - python
+  - command-line
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Foxy9795/csv-record-diff/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+name: Rajat Finance (sphpnp)
+desc: Free, open-source research site for Indian stocks (NSE/BSE stock pages, screener, IPOs, F&O data, FII/DII flows) built with React, TypeScript and self-hosted Supabase.
+site: https://github.com/AdityaRajGoel/sphpnp
+tags:
+  - typescript
+  - react
+  - supabase
+  - deno
+  - finance
+  - india
+  - web
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AdityaRajGoel/sphpnp/labels/good%20first%20issue

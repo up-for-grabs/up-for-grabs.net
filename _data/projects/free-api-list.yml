@@ -1,0 +1,13 @@
+name: Free API List
+desc: A community catalog of free public APIs, with a validated JSON dataset, an MCP server for AI agents and a React web app. Adding an API is one JSON file in one PR.
+site: https://github.com/Curtis-Thomas/free-api-list
+tags:
+- typescript
+- react
+- json
+- api
+- mcp
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Curtis-Thomas/free-api-list/labels/good%20first%20issue

@@ -1,0 +1,11 @@
+name: CSV First Aid
+desc: Inspect and repair delimited text in the browser without uploading your data.
+site: https://github.com/Foxy9795/csv-first-aid
+tags:
+  - csv
+  - data-cleaning
+  - javascript
+  - offline-first
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Foxy9795/csv-first-aid/labels/good%20first%20issue

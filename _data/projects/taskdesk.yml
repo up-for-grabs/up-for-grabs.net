@@ -1,0 +1,14 @@
+name: Taskdesk
+desc: Self-hosted background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Web, desktop and phone apps.
+site: https://github.com/taskdeskdev/taskdesk
+tags:
+- typescript
+- reactjs
+- electron
+- node.js
+- ai
+- agents
+- self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/taskdeskdev/taskdesk/labels/good%20first%20issue

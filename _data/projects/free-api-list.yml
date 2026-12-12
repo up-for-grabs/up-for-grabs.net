@@ -3,7 +3,7 @@ desc: A community catalog of free public APIs, with a validated JSON dataset, an
 site: https://github.com/Curtis-Thomas/free-api-list
 tags:
 - typescript
-- react
+- reactjs
 - json
 - api
 - mcp

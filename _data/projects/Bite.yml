@@ -1,0 +1,13 @@
+---
+name: Bite
+desc: Checks whether commits that say "fixed" are guarded by a test, by taking each fix back out and rerunning your tests.
+site: https://github.com/connabyss/bite
+tags:
+- python
+- testing
+- cli
+- mcp
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/connabyss/bite/labels/good%20first%20issue

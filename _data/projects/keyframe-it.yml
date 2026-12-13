@@ -1,0 +1,14 @@
+name: Keyframe.it Studio
+desc: Browser tools for 2D skeletal animation, sprite sheets, pixel art and 3D characters for games.
+site: https://www.keyframe.it.com/contribute
+tags:
+  - typescript
+  - javascript
+  - react
+  - animation
+  - game-development
+  - accessibility
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/kendall8388/Keyframe-it/labels/good%20first%20issue

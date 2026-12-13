@@ -3,7 +3,7 @@ desc: Free, open-source research site for Indian stocks (NSE/BSE stock pages, sc
 site: https://github.com/AdityaRajGoel/sphpnp
 tags:
   - typescript
-  - react
+  - reactjs
   - supabase
   - deno
   - finance

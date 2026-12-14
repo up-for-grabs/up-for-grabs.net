@@ -6,7 +6,7 @@ desc: >-
 site: https://github.com/flaviomartil/personal-pin
 tags:
 - javascript
-- nodejs
+- node.js
 - cli
 - ai
 - claude-code

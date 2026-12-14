@@ -1,0 +1,10 @@
+name: PrePost Aula
+desc: A bilingual tool for pairing pre- and post-test survey records and summarizing follow-up in education research.
+site: https://github.com/phoenixgeorgeofficial-creator/prepost-aula
+tags:
+  - python
+  - javascript
+  - education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/phoenixgeorgeofficial-creator/prepost-aula/labels/good%20first%20issue

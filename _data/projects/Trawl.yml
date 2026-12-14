@@ -1,0 +1,13 @@
+---
+name: Trawl
+desc: A small language for hunting integer sequences and new OEIS terms, with a native compiler through C.
+site: https://github.com/connabyss/trawl
+tags:
+- python
+- programming-language
+- compiler
+- math
+- c
+upforgrabs:
+  name: good first issue
+  link: https://github.com/connabyss/trawl/labels/good%20first%20issue

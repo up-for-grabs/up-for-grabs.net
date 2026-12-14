@@ -1,0 +1,12 @@
+---
+name: Past Forever
+desc: A tiny language that finishes infinite loops and proves each answer it prints. Try it in your browser.
+site: https://github.com/connabyss/past-forever
+tags:
+- javascript
+- programming-language
+- math
+- esolang
+upforgrabs:
+  name: good first issue
+  link: https://github.com/connabyss/past-forever/labels/good%20first%20issue

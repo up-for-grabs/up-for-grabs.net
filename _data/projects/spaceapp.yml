@@ -1,13 +1,20 @@
+---
 name: SpaceApp
-desc: Self-hosted workspace that runs many AI coding agents (Claude Code, Codex, Gemini CLI) side by side in browser terminal panes
+desc: >-
+  Self-hosted workspace that runs many AI coding agents (Claude Code, Codex, Gemini CLI) side by side
+  in browser terminal panes
 site: https://github.com/oll4com/spaceapp
 tags:
-  - typescript
-  - node.js
-  - reactjs
-  - self-hosted
-  - ai
-  - developer-tools
+- typescript
+- node.js
+- reactjs
+- self-hosted
+- ai
+- developer-tools
 upforgrabs:
   name: good first issue
   link: https://github.com/oll4com/spaceapp/labels/good%20first%20issue
+stats:
+  issue-count: 17
+  last-updated: '2026-12-12T07:34:25Z'
+  fork-count: 164

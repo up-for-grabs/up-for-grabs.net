@@ -1,13 +1,20 @@
+---
 name: MotorAssistEnv
-desc: OpenEnv and Gymnasium reinforcement-learning benchmark for adaptive closed-loop Deep Brain Stimulation in Parkinson's disease (research simulator)
+desc: >-
+  OpenEnv and Gymnasium reinforcement-learning benchmark for adaptive closed-loop Deep Brain Stimulation
+  in Parkinson's disease (research simulator)
 site: https://virushacks.github.io/parkinson-disease/
 tags:
-  - python
-  - reinforcement-learning
-  - gymnasium
-  - neuroscience
-  - machine-learning
-  - openenv
+- python
+- reinforcement-learning
+- gymnasium
+- neuroscience
+- machine-learning
+- openenv
 upforgrabs:
   name: good first issue
   link: https://github.com/VirusHacks/parkinson-disease/labels/good%20first%20issue
+stats:
+  issue-count: 67
+  last-updated: '2026-12-14T10:37:15Z'
+  fork-count: 26

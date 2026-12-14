@@ -1,8 +1,8 @@
 ---
 name: ai-voice-receptionist
 desc: >-
-  AI phone receptionist for small businesses: answers calls on a Sent voice number, offers real free
-  slots, books one and texts a confirmation. Python, FastAPI and Sent voice agents.
+  AI phone receptionist for small businesses: answers calls on a Sent voice number, offers real free slots,
+  books one and texts a confirmation. Python, FastAPI and Sent voice agents.
 site: https://github.com/sentdm-examples/ai-voice-receptionist
 tags:
 - python
@@ -14,3 +14,7 @@ tags:
 upforgrabs:
   name: help wanted
   link: https://github.com/sentdm-examples/ai-voice-receptionist/labels/help%20wanted
+stats:
+  issue-count: 8
+  last-updated: '2026-12-09T17:56:33Z'
+  fork-count: 6

@@ -1,0 +1,12 @@
+name: LibreSign
+desc: Free and open-source electronic and digital signatures for PDFs and documents.
+site: https://github.com/LibreSign/libresign
+tags:
+  - php
+  - javascript
+  - vue
+  - pdf
+  - signature
+upforgrabs:
+  name: good first issue
+  link: https://github.com/LibreSign/libresign/issues?q=is%3Aissue+state%3Aopen+label%3A%22good+first+issue%22

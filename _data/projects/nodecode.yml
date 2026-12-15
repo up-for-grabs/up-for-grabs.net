@@ -1,0 +1,16 @@
+name: Nodecode
+desc: A living agent organism written in Lisp that remembers a project between sessions, with Cyber v1, an abliterated LLM API hosted in Europe with zero data retention.
+site: https://nodecode.ai
+tags:
+- lisp
+- ai
+- agent
+- llm
+- common-lisp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/nodecode-ai/nodecode/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-15T14:11:19Z'
+  fork-count: 46

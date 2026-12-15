@@ -1,12 +1,19 @@
+---
 name: dotpact
-desc: Zero-dependency drift-free .env and secret contract CLI and typed runtime validator syncing code, .env.example, Docker Compose, and GitHub Actions.
+desc: >-
+  Zero-dependency drift-free .env and secret contract CLI and typed runtime validator syncing code, .env.example,
+  Docker Compose, and GitHub Actions.
 site: https://github.com/musbabaff/dotpact
 tags:
-  - typescript
-  - node.js
-  - dotenv
-  - cli
-  - devtools
+- typescript
+- node.js
+- dotenv
+- cli
+- devtools
 upforgrabs:
   name: good first issue
   link: https://github.com/musbabaff/dotpact/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-02T00:36:52Z'
+  fork-count: 1

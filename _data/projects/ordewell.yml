@@ -1,12 +1,19 @@
+---
 name: Ordewell
-desc: Open-source tool that turns one goal into an ordered plan of coding-agent tasks, then runs and verifies them
+desc: >-
+  Open-source tool that turns one goal into an ordered plan of coding-agent tasks, then runs and verifies
+  them
 site: https://github.com/ordewell/ordewell
 tags:
-  - typescript
-  - node.js
-  - cli
-  - developer-tools
-  - ai-agents
+- typescript
+- node.js
+- cli
+- developer-tools
+- ai-agents
 upforgrabs:
   name: good first issue
   link: https://github.com/ordewell/ordewell/labels/good%20first%20issue
+stats:
+  issue-count: 9
+  last-updated: '2026-12-14T13:23:16Z'
+  fork-count: 29

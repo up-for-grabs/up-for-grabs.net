@@ -14,3 +14,6 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/dharmeshgurnani/codeotter/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 16

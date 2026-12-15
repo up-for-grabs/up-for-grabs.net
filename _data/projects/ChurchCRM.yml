@@ -1,3 +1,4 @@
+---
 name: ChurchCRM
 desc: Free, open-source church management software built by churches and volunteers
 site: https://github.com/ChurchCRM/CRM
@@ -10,3 +11,7 @@ tags:
 upforgrabs:
   name: help wanted
   link: https://github.com/ChurchCRM/CRM/labels/help%20wanted
+stats:
+  issue-count: 65
+  last-updated: '2026-12-14T08:35:29Z'
+  fork-count: 669

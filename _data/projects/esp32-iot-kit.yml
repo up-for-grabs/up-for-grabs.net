@@ -1,13 +1,20 @@
+---
 name: esp32-iot-kit
-desc: Secure-by-default ESP32 IoT template - DHT22 telemetry over MQTT into InfluxDB and Grafana with one docker compose command; builds and tests without hardware.
+desc: >-
+  Secure-by-default ESP32 IoT template - DHT22 telemetry over MQTT into InfluxDB and Grafana with one
+  docker compose command; builds and tests without hardware.
 site: https://github.com/Joaquincuevas/esp32-iot-kit
 tags:
-  - esp32
-  - iot
-  - mqtt
-  - cpp
-  - python
-  - grafana
+- esp32
+- iot
+- mqtt
+- cpp
+- python
+- grafana
 upforgrabs:
   name: good first issue
   link: https://github.com/Joaquincuevas/esp32-iot-kit/labels/good%20first%20issue
+stats:
+  issue-count: 13
+  last-updated: '2026-12-04T22:45:44Z'
+  fork-count: 2

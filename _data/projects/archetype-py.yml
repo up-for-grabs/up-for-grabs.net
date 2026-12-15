@@ -1,12 +1,19 @@
+---
 name: archetype-py
-desc: Architecture tests for Python. Write rules like "the API layer must not import the database" in plain Python and fail CI when someone breaks them.
+desc: >-
+  Architecture tests for Python. Write rules like "the API layer must not import the database" in plain
+  Python and fail CI when someone breaks them.
 site: https://github.com/MossabArektout/archetype-py
 tags:
-  - python
-  - testing
-  - static-analysis
-  - ci
-  - architecture
+- python
+- testing
+- static-analysis
+- ci
+- architecture
 upforgrabs:
   name: good first issue
   link: https://github.com/MossabArektout/archetype-py/labels/good%20first%20issue
+stats:
+  issue-count: 7
+  last-updated: '2026-12-14T11:50:14Z'
+  fork-count: 19

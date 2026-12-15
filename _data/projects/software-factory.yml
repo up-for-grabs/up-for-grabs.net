@@ -1,0 +1,15 @@
+---
+name: Software Factory
+desc: >-
+  Local-first orchestration for AI coding agents, with sandboxed runs, offline
+  verification gates, and human approvals tied to an exact commit.
+site: https://github.com/agentrail-co/software-factory
+tags:
+- typescript
+- cli
+- ai
+- security
+- devops
+upforgrabs:
+  name: good first issue
+  link: https://github.com/agentrail-co/software-factory/labels/good%20first%20issue

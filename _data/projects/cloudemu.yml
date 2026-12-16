@@ -4,7 +4,6 @@ desc: Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs. Run one Docke
 site: https://github.com/stackshy/cloudemu
 tags:
 - go
-- golang
 - aws
 - azure
 - gcp

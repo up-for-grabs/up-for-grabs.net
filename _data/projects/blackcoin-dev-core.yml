@@ -1,0 +1,11 @@
+name: Blackcoin-Dev Core
+desc: A C++ node and wallet with Python regtests for UTXO migration and ML-DSA signatures.
+site: https://github.com/Blackcoin-Dev/Blackcoin
+tags:
+  - c++
+  - python
+  - cryptography
+  - blockchain
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Blackcoin-Dev/Blackcoin/labels/good%20first%20issue

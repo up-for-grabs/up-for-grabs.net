@@ -1,0 +1,13 @@
+name: AI Crawler & robots.txt Audit CLI
+desc: Zero-dependency Python 3 CLI and free browser checker that audits robots.txt rules across 22 AI search and training crawlers plus /llms.txt reachability. Good first tasks include CSV output and robots.txt wildcard unit tests.
+site: https://maxgrowth.ai/en/research/ai-crawler-checker.html
+tags:
+  - python
+  - cli
+  - seo
+  - ai
+  - robots-txt
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Pocketaigc/ai-crawler-robots-audit/labels/good%20first%20issue

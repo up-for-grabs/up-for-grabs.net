@@ -4,7 +4,7 @@ site: https://github.com/sharjeelfaiq/superbstring
 tags:
   - javascript
   - typescript
-  - nodejs
+  - node.js
   - ai
   - llm
   - text-processing

@@ -62,7 +62,9 @@ describe('fetchJiraIssueCount', () => {
     });
 
     await expect(
-      fetchJiraIssueCount('https://igniterealtime.atlassian.net/issues/?filter=10004')
+      fetchJiraIssueCount(
+        'https://igniterealtime.atlassian.net/issues/?filter=10004'
+      )
     ).rejects.toThrow('Could not get issue count from JIRA: 404 Not Found');
   });
 
@@ -73,7 +75,9 @@ describe('fetchJiraIssueCount', () => {
     });
 
     await expect(
-      fetchJiraIssueCount('https://igniterealtime.atlassian.net/issues/?filter=10004')
+      fetchJiraIssueCount(
+        'https://igniterealtime.atlassian.net/issues/?filter=10004'
+      )
     ).rejects.toThrow('response did not include a total');
   });
 

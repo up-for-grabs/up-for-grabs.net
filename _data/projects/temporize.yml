@@ -1,0 +1,13 @@
+---
+name: temporize
+desc: Promise-aware TypeScript debounce, throttle, batching, retries, timeouts and concurrency limits, with React and Vue adapters. Zero dependencies.
+site: https://github.com/nyvexis1/temporize
+tags:
+- typescript
+- javascript
+- nodejs
+- react
+- vue
+upforgrabs:
+  name: good first issue
+  link: https://github.com/nyvexis1/temporize/labels/good%20first%20issue

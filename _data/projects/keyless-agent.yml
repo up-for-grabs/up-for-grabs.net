@@ -1,0 +1,12 @@
+name: keyless-agent
+desc: TypeScript CLI that lets coding agents use API keys without holding them, through a local gateway and sandbox, and removes keys already leaked into agent files.
+site: https://github.com/yashgupta-11/keyless-agent
+tags:
+  - typescript
+  - node.js
+  - cli
+  - security
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yashgupta-11/keyless-agent/labels/good%20first%20issue

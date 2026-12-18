@@ -1,0 +1,15 @@
+---
+name: review-ledger
+desc: >-
+  Two LLMs review your code and one checks the other's findings; you read only the disagreements and
+  open questions. Reviews are stored in Git with SHA-256 hashes.
+site: https://github.com/javadzareei/review-ledger
+tags:
+- python
+- code-review
+- llm
+- ai
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/review-ledger/labels/good%20first%20issue

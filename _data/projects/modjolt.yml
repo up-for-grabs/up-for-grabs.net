@@ -1,0 +1,13 @@
+name: ModJolt
+desc: Add the feature you always wanted to an open-source app, keep it working when the app updates, and share it as a mod. A command-line tool in plain Node.js with no dependencies.
+site: https://github.com/modjolt/modjolt
+tags:
+  - javascript
+  - node.js
+  - cli
+  - open-source
+  - claude-code
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/modjolt/modjolt/labels/good%20first%20issue

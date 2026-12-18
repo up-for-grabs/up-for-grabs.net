@@ -10,5 +10,6 @@ upforgrabs:
   name: HELP_WANTED
   link: https://github.com/OWASP/CheatSheetSeries/labels/HELP_WANTED
 stats:
-  issue-count: 0
-  fork-count: 4836
+  issue-count: 2
+  last-updated: '2026-12-18T11:51:37Z'
+  fork-count: 4849

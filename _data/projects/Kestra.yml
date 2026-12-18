@@ -13,6 +13,6 @@ upforgrabs:
   name: good first issue
   link: https://github.com/kestra-io/kestra/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 stats:
-  issue-count: 57
-  last-updated: '2026-12-14T10:25:43Z'
-  fork-count: 3575
+  issue-count: 38
+  last-updated: '2026-12-18T10:51:37Z'
+  fork-count: 3560

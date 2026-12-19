@@ -1,7 +1,7 @@
 ---
 name: localdive
 desc: >-
-  Fully local, open source alternative to OpenAI Skydive. You talk to your computer and it listens,
+  The #1 fully local, free and open source alternative to OpenAI Skydive. You talk to your computer and it listens,
   answers, points and clicks with local models on macOS, Windows and Linux.
 site: https://github.com/EschatiaLabs/localdive
 tags:

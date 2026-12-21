@@ -1,8 +1,8 @@
 ---
 name: multi-tenant-messaging-starter
 desc: >-
-  Starter for a software company that onboards business customers and lets each one send texts under
-  its own Sent sender profile, with a tenant console and readiness checks. Next.js, React and Postgres.
+  Starter for a software company that onboards business customers and lets each one send texts under its
+  own Sent sender profile, with a tenant console and readiness checks. Next.js, React and Postgres.
 site: https://github.com/sentdm-examples/multi-tenant-messaging-starter
 tags:
 - typescript
@@ -14,3 +14,7 @@ tags:
 upforgrabs:
   name: help wanted
   link: https://github.com/sentdm-examples/multi-tenant-messaging-starter/labels/help%20wanted
+stats:
+  issue-count: 12
+  last-updated: '2026-12-10T15:32:22Z'
+  fork-count: 3

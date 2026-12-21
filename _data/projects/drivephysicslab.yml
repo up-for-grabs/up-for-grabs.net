@@ -1,14 +1,20 @@
+---
 name: DrivePhysicsLab
-desc: An open-source vehicle dynamics SDK for JavaScript and Three.js, with an interactive browser laboratory.
+desc: >-
+  An open-source vehicle dynamics SDK for JavaScript and Three.js, with an interactive browser laboratory.
 site: https://github.com/WIKKIwk/DrivePhysicsLab
 tags:
-  - javascript
-  - threejs
-  - game-development
-  - physics
-  - simulation
-  - vehicle-dynamics
-  - webgl
+- javascript
+- threejs
+- game-development
+- physics
+- simulation
+- vehicle-dynamics
+- webgl
 upforgrabs:
   name: good first issue
   link: https://github.com/WIKKIwk/DrivePhysicsLab/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-11T19:05:48Z'
+  fork-count: 3

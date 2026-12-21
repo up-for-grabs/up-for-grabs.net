@@ -1,0 +1,17 @@
+---
+name: Memecoin MCP Server
+desc: >-
+  Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio. memecoinapi.com
+site: https://github.com/blixtrade/memecoin-mcp-server
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+- mcp
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-mcp-server/labels/good%20first%20issue

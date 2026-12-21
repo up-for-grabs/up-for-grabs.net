@@ -1,0 +1,12 @@
+name: mac-tune
+desc: Shows what fills a Mac's disk and drains its battery in sleep, including Claude Code, Codex and Cursor storage. Bash and Python standard library only. Beginner tasks add another AI tool to the report and take about 10 minutes on a Mac.
+site: https://github.com/rodrigomcps/mac-tune
+tags:
+- macos
+- bash
+- python
+- cli
+- ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rodrigomcps/mac-tune/labels/good%20first%20issue

@@ -3,7 +3,7 @@ name: CodeFusion
 desc: >-
   A Windows-oriented launcher and workspace for the Fusion superproject, with a registry-driven desktop
   shell for its project components.
-site: https://github.com/origin-labs-ai/code
+site: https://github.com/origin-corps/code
 tags:
 - ai
 - electron
@@ -11,7 +11,7 @@ tags:
 - typescript
 upforgrabs:
   name: good first issue
-  link: https://github.com/origin-labs-ai/code/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+  link: https://github.com/origin-corps/code/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 stats:
   issue-count: 7
   last-updated: '2026-11-28T15:07:41Z'

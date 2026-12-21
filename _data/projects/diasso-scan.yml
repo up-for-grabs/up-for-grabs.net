@@ -1,0 +1,14 @@
+---
+name: Diasso Scan
+desc: Command-line tool that lists the AI vendors and models a codebase sends data to, with the file and line for each one.
+site: https://github.com/diasso-dev/diasso-scan
+tags:
+- go
+- golang
+- cli
+- security
+- ai
+- llm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/diasso-dev/diasso-scan/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+---
+name: CogniRepo
+desc: >-
+  Local memory and code intelligence for AI coding agents, served over MCP, to reduce token usage.
+site: https://github.com/ashlesh-t/cognirepo
+tags:
+- python
+- ai
+- mcp
+- cli
+- developer-tools
+upforgrabs:
+  name: "🙋 up for grabs"
+  link: https://github.com/ashlesh-t/cognirepo/labels/%F0%9F%99%8B%20up%20for%20grabs

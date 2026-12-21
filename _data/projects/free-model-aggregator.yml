@@ -3,7 +3,7 @@ desc: Convert chat requests between OpenAI, Anthropic and Gemini formats offline
 site: https://github.com/AryanPatelx/free-model-aggregator
 tags:
   - typescript
-  - nodejs
+  - node.js
   - cli
   - llm
 upforgrabs:

@@ -1,0 +1,11 @@
+name: Free Model Aggregator
+desc: Convert chat requests between OpenAI, Anthropic and Gemini formats offline using Node.js, or explore simulated provider routing.
+site: https://github.com/AryanPatelx/free-model-aggregator
+tags:
+  - typescript
+  - nodejs
+  - cli
+  - llm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AryanPatelx/free-model-aggregator/labels/good%20first%20issue

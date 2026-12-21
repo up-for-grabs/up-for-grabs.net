@@ -2,7 +2,7 @@ name: DevToolkit
 desc: A free, privacy-first collection of browser-based developer tools built with React and TypeScript.
 site: https://dev-toolkit-wine.vercel.app/
 tags:
-  - react
+  - reactjs
   - typescript
   - javascript
   - vite

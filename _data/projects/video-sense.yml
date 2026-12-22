@@ -1,0 +1,13 @@
+name: video-sense
+desc: Measures what happens in a video as a whole (cuts, motion, rhythm, sound) and finds shapes hidden in noise. Python and OpenCV, with small tasks for tests, English help texts and detection fixes.
+site: https://github.com/clean09/video-sense
+tags:
+  - python
+  - opencv
+  - computer-vision
+  - video
+  - audio
+  - ffmpeg
+upforgrabs:
+  name: good first issue
+  link: https://github.com/clean09/video-sense/labels/good%20first%20issue

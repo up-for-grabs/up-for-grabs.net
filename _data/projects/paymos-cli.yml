@@ -1,0 +1,15 @@
+name: Paymos CLI
+desc: >-
+  Zero-dependency Go CLI for testing Paymos Merchant API v1 requests, verifying HMAC-SHA256 webhook
+  signatures, and inspecting balances and invoices. Great first tasks for Go tooling, formatting, and
+  CLI ergonomics.
+site: https://paymos.io/docs/server-sdks
+tags:
+  - go
+  - cli
+  - payments
+  - webhooks
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Paymos-labs/paymos-cli/labels/good%20first%20issue

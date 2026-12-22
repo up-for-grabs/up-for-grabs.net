@@ -1,7 +1,7 @@
 ---
-name: Sklean-genetic-opt
-desc: scikit-learn models hyperparameters tuning, using evolutionary algorithms.
-site: https://sklearn-genetic-opt.readthedocs.io/en/latest/
+name: sklearn-genetic-opt
+desc: Tune hyperparameters and select features for scikit-learn models using evolutionary algorithms.
+site: https://sklearngeneticopt.rodrigo-arenas.com/
 tags:
 - scikit-learn
 - machine-learning
@@ -15,5 +15,5 @@ upforgrabs:
     https://github.com/rodrigo-arenas/Sklearn-genetic-opt/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 stats:
   issue-count: 1
-  last-updated: '2026-10-16T08:38:36Z'
-  fork-count: 139
+  last-updated: '2026-12-09T20:46:20Z'
+  fork-count: 146

@@ -1,0 +1,14 @@
+---
+name: Memecoin API Python SDK
+desc: >-
+  Memecoin API for Python: 88 endpoints for pump.fun and every launchpad. New tokens, bonding curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending. Standard library only. memecoinapi.com
+site: https://github.com/blixtrade/memecoin-api-python
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- python
+- sdk
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-api-python/labels/good%20first%20issue

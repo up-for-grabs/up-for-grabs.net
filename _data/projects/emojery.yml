@@ -1,0 +1,19 @@
+---
+name: Emojery
+desc: >-
+  A browser extension that adds emoji reactions beside the Like, Star and vote buttons on websites. Translation
+  reviews need no build.
+site: https://github.com/khasky/emojery
+tags:
+- typescript
+- browser-extension
+- preact
+- i18n
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/khasky/emojery/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-16T10:56:26Z'
+  fork-count: 1

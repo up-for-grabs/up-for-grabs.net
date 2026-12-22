@@ -1,0 +1,21 @@
+---
+name: OpenHalal
+desc: >-
+  Explainable halal screening of food ingredient lists in 8 languages (Python and JavaScript). Most first
+  contributions are one line of rules plus a test case, often adding a language you speak.
+site: https://github.com/sTUNTOW/openhalal
+tags:
+- python
+- javascript
+- json
+- food
+- open-food-facts
+- i18n
+- halal
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sTUNTOW/openhalal/labels/good%20first%20issue
+stats:
+  issue-count: 26
+  last-updated: '2026-12-21T07:23:01Z'
+  fork-count: 36

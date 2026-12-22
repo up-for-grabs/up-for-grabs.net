@@ -1,0 +1,19 @@
+---
+name: EnvMap
+desc: >-
+  Self-hosted DevOps control plane with an open-source PAM. Kubernetes, GitOps, certificates and recorded
+  SSH, RDP and VNC sessions. Python and FastAPI.
+site: https://github.com/ammar-hassoun/envmap
+tags:
+- python
+- kubernetes
+- helm
+- devops
+- security
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ammar-hassoun/envmap/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-12T06:21:29Z'
+  fork-count: 1

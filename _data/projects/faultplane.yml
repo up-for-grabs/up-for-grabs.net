@@ -12,8 +12,8 @@ tags:
 - infrastructure
 upforgrabs:
   name: good first issue
-  link: https://github.com/devloperdevesh/FaultPlane/labels/good%20first%20issue
+  link: https://github.com/FaultPlane/FaultPlane/labels/good%20first%20issue
 stats:
-  issue-count: 121
-  last-updated: '2026-09-11T04:17:51Z'
-  fork-count: 1
+  issue-count: 125
+  last-updated: '2026-12-21T05:05:04Z'
+  fork-count: 9

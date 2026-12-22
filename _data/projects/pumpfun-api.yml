@@ -1,0 +1,15 @@
+---
+name: pump.fun API JS Client
+desc: >-
+  pump.fun API client for JavaScript: new launches, bonding curve progress, graduations, dev history, first buyers, bundles, holders and a live WebSocket stream, in one zero-dependency package. memecoinapi.com
+site: https://github.com/blixtrade/pumpfun-api
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-api/labels/good%20first%20issue

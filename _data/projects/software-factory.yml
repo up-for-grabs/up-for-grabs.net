@@ -1,0 +1,12 @@
+---
+name: Software Factory
+desc: Run coding agents in sandboxes and verify their changes offline before approving a commit.
+site: https://github.com/agentrail-co/software-factory
+tags:
+  - typescript
+  - developer-tools
+  - cli
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/agentrail-co/software-factory/labels/good%20first%20issue

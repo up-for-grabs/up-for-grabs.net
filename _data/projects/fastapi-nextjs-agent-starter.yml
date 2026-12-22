@@ -1,0 +1,14 @@
+name: FastAPI + Next.js Agent Starter
+desc: Production-ready full-stack AI agent streaming starter template using FastAPI SSE on the backend and Next.js + TypeScript on the frontend, with offline mock streaming and full backend/frontend test suites.
+site: https://github.com/monchorox/fastapi-nextjs-agent-starter
+tags:
+  - python
+  - fastapi
+  - typescript
+  - nextjs
+  - reactjs
+  - sse
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/monchorox/fastapi-nextjs-agent-starter/labels/good%20first%20issue

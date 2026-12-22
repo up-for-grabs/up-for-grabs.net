@@ -1,0 +1,14 @@
+---
+name: rawseal
+desc: >-
+  Crash-safe, append-only archive for raw event streams with zstd sealing and hash-chained manifests.
+site: https://github.com/javadzareei/rawseal
+tags:
+- python
+- archive
+- zstd
+- data-integrity
+- jsonl
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/rawseal/labels/good%20first%20issue

@@ -1,0 +1,16 @@
+---
+name: Before You Agree
+desc: >-
+  A browser extension that explains cookie choices and signup terms. Help check one
+  explanation against a public policy without writing code.
+site: https://rolfe099-sketch.github.io/Before-You-Agree/review/
+tags:
+- privacy
+- browser-extension
+- documentation
+- javascript
+- firefox
+- chrome
+upforgrabs:
+  name: no code required
+  link: https://github.com/rolfe099-sketch/Before-You-Agree/labels/no%20code%20required

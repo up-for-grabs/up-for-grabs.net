@@ -1,8 +1,8 @@
 ---
 name: Grok-map
 desc: >-
-  Find the AI-written code nobody on your team understands. Maps comprehension debt from git history
-  and pays it down with quick quizzes from your coding agent.
+  Find the AI-written code nobody on your team understands. Maps comprehension debt from git history and
+  pays it down with quick quizzes from your coding agent.
 site: https://github.com/Aadithya-kl/grokmap
 tags:
 - python
@@ -16,3 +16,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/Aadithya-kl/grokmap/labels/good%20first%20issue
+stats:
+  issue-count: 12
+  last-updated: '2026-12-21T09:04:48Z'
+  fork-count: 16

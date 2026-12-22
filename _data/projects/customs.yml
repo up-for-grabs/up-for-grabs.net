@@ -1,0 +1,13 @@
+---
+name: customs
+desc: customs catches guesses in AI agents' web searches, like a price nobody gave, before the search goes out. One Python file, no dependencies.
+site: https://github.com/HedayatFarahi/customs
+tags:
+- python
+- cli
+- ai
+- llm
+- agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HedayatFarahi/customs/labels/good%20first%20issue

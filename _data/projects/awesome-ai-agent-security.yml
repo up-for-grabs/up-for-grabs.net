@@ -1,7 +1,8 @@
 ---
 name: awesome-ai-agent-security
 desc: >-
-  A curated list of leading AI agent security tools, LLM guardrails, runtime firewalls, research papers, vulnerabilities, and defense frameworks.
+  A curated list of leading AI agent security tools, LLM guardrails, runtime firewalls, research papers,
+  vulnerabilities, and defense frameworks.
 site: https://ritualdev.in
 tags:
 - security
@@ -12,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/RitualDev-Lab/awesome-ai-agent-security/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-08T22:42:13Z'
+  fork-count: 7

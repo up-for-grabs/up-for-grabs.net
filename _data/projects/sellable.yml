@@ -1,0 +1,13 @@
+---
+name: SELLABLE
+desc: Open-source MCP server that tests AI shopping agents against signed budgets, human approvals and prompt-injection attempts before checkout.
+site: https://github.com/HarshDubey23/SELLABLE
+tags:
+- python
+- mcp
+- ai-agents
+- security
+- llm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HarshDubey23/SELLABLE/labels/good%20first%20issue

@@ -1,0 +1,16 @@
+---
+name: dbsight
+desc: CLI that reads a database schema (PostgreSQL, MySQL, SQLite and more) and produces an interactive HTML graph of the tables plus optimization findings with ready-to-run SQL fixes.
+site: https://github.com/LdevM/dbsight
+tags:
+- python
+- cli
+- database
+- postgresql
+- mysql
+- sqlite
+- sqlalchemy
+- javascript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/LdevM/dbsight/labels/good%20first%20issue

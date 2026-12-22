@@ -4,7 +4,7 @@ desc: >-
   A local-first AI routing gateway and dashboard that connects compatible developer tools to a broad provider
   registry, with OAuth and API-key connections, model routing, fallback, streaming translation, and usage
   management.
-site: https://github.com/origin-labs-ai/origin-router-suite
+site: https://github.com/origin-corps/origin-router
 tags:
 - ai
 - llm
@@ -14,8 +14,8 @@ tags:
 upforgrabs:
   name: good first issue
   link: >-
-    https://github.com/origin-labs-ai/origin-router-suite/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+    https://github.com/origin-corps/origin-router/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
 stats:
-  issue-count: 5
+  issue-count: 4
   last-updated: '2026-11-27T15:54:47Z'
   fork-count: 2

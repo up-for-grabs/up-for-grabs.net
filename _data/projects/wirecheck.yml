@@ -1,0 +1,11 @@
+name: WireCheck
+desc: Offline Python tool that catches missing members, bad calls, unwired modules and placeholder code.
+site: https://github.com/NAMAN-VERMA-02/wirecheck
+tags:
+  - python
+  - static-analysis
+  - linter
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/NAMAN-VERMA-02/wirecheck/labels/good%20first%20issue

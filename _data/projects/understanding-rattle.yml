@@ -1,0 +1,13 @@
+name: Understanding Rattle
+desc: The build-rattle skill bundles 11 chapters to help AI agents build complete applications in Rattle from user requirements.
+site: https://github.com/Devanshupardeshi/understanding-rattle
+tags:
+  - rattle
+  - antt
+  - formal-verification
+  - documentation
+  - python
+  - javascript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Devanshupardeshi/understanding-rattle/labels/good%20first%20issue

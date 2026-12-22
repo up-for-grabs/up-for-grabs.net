@@ -1,11 +1,15 @@
+---
 name: shamy-tashkeel
-desc: "Arabic vowel marks: name, count, order and remove them. Pure Python, no dependencies, MIT."
+desc: 'Arabic vowel marks: name, count, order and remove them. Pure Python, no dependencies, MIT.'
 site: https://github.com/omarelshamy25x/shamy-tashkeel
 tags:
-  - python
-  - arabic
-  - diacritics
-  - text-processing
+- python
+- arabic
+- diacritics
+- text-processing
 upforgrabs:
   name: good first issue
   link: https://github.com/omarelshamy25x/shamy-tashkeel/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 6

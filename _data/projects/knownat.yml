@@ -1,0 +1,10 @@
+name: knownAt
+desc: Leakage-resistant point-in-time feature engineering for R - dual-clock (event time + known time) historical features, backed by a published temporal leakage study.
+site: https://github.com/umeshtharukaofficial/knownAt
+tags:
+  - r
+  - machine-learning
+  - data-science
+upforgrabs:
+  name: good first issue
+  link: https://github.com/umeshtharukaofficial/knownAt/labels/good%20first%20issue

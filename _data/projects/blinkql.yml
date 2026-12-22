@@ -1,13 +1,20 @@
+---
 name: Blinkql
-desc: SQL workbench that runs entirely in the browser on DuckDB-Wasm. Opens CSV, Excel, Parquet, JSON, DuckDB and SQLite files locally.
+desc: >-
+  SQL workbench that runs entirely in the browser on DuckDB-Wasm. Opens CSV, Excel, Parquet, JSON, DuckDB
+  and SQLite files locally.
 site: https://github.com/Karthik-beta/Blinkql
 tags:
-  - typescript
-  - reactjs
-  - sql
-  - duckdb
-  - webassembly
-  - data-analysis
+- typescript
+- reactjs
+- sql
+- duckdb
+- webassembly
+- data-analysis
 upforgrabs:
   name: good first issue
   link: https://github.com/Karthik-beta/Blinkql/labels/good%20first%20issue
+stats:
+  issue-count: 8
+  last-updated: '2026-12-19T07:46:03Z'
+  fork-count: 6

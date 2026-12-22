@@ -1,11 +1,16 @@
+---
 name: shamy-taqsim
-desc: "Peel the clitics off an Arabic word so search can match the stem. Pure Python, no dependencies, MIT."
+desc: Peel the clitics off an Arabic word so search can match the stem. Pure Python, no dependencies,
+  MIT.
 site: https://github.com/omarelshamy25x/shamy-taqsim
 tags:
-  - python
-  - arabic
-  - morphology
-  - search
+- python
+- arabic
+- morphology
+- search
 upforgrabs:
   name: good first issue
   link: https://github.com/omarelshamy25x/shamy-taqsim/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 2

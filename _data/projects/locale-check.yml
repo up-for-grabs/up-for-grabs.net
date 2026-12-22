@@ -1,0 +1,13 @@
+name: Locale Check
+desc: Check JSON translations for missing keys, blank text and broken placeholders with Python or GitHub Actions.
+site: https://github.com/volkan-creator/locale-check
+tags:
+  - python
+  - i18n
+  - localization
+  - json
+  - cli
+  - github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/volkan-creator/locale-check/labels/good%20first%20issue

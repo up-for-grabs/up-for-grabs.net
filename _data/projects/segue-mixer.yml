@@ -1,0 +1,12 @@
+name: Segue
+desc: Turns your own songs into one continuous DJ mix, in the browser or on the command line. Plain JavaScript without dependencies. A new transition style is only a few lines long.
+site: https://github.com/clean09/segue-mixer
+tags:
+  - javascript
+  - web-audio
+  - audio
+  - music
+  - nodejs
+upforgrabs:
+  name: good first issue
+  link: https://github.com/clean09/segue-mixer/labels/good%20first%20issue

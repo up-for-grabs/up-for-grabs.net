@@ -46,7 +46,7 @@
     "@vue/test-utils": "^2.6.0",
     "astro": "^7.5.1",
     "date-fns": "^4.4.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-vue": "^10.13.0",

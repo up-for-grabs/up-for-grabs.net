@@ -1,0 +1,15 @@
+name: FOV (Flexible Output View)
+desc: Open-source multi-track streaming where viewers move/resize each layer (cam/game/chat) and mix each audio track independently
+site: https://fovapp.live
+tags:
+  - angular
+  - node.js
+  - express
+  - mysql
+  - ffmpeg
+  - streaming
+  - docker
+  - cpp
+upforgrabs:
+  name: help wanted
+  link: https://github.com/Flexible-Output-View/web-fov/labels/help%20wanted

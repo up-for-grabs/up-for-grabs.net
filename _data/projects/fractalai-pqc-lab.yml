@@ -1,0 +1,13 @@
+name: FractalAI PQC Lab
+desc: Open post-quantum cryptography lab. Reproduce deterministic training, write independent ML-DSA-65 verifiers, fix PQC-scanner false positives, attack test vectors. Red-team verdicts (including NO-GO) are published with credit.
+site: https://github.com/johnInarti/fractalai-lab
+tags:
+  - cryptography
+  - post-quantum
+  - security
+  - rust
+  - javascript
+  - test-vectors
+upforgrabs:
+  name: good first issue
+  link: https://github.com/johnInarti/fractalai-lab/labels/good%20first%20issue

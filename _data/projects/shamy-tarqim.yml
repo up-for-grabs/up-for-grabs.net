@@ -1,0 +1,16 @@
+---
+name: shamy-tarqim
+desc: Arabic punctuation and the spacing around it. Pure Python, no dependencies, MIT.
+site: https://github.com/omarelshamy25x/shamy-tarqim
+tags:
+- python
+- arabic
+- punctuation
+- text-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omarelshamy25x/shamy-tarqim/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-09T21:01:39Z'
+  fork-count: 8

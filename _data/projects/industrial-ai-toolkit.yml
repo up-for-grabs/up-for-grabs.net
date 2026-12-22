@@ -1,0 +1,18 @@
+---
+name: Industrial AI Toolkit
+desc: >-
+  Educational Python toolkit for industrial sensor anomaly detection, with a CSV CLI and reproducible
+  synthetic benchmarks.
+site: https://github.com/10amr/industrial-ai-python-labs
+tags:
+- python
+- data-science
+- machine-learning
+- predictive-maintenance
+upforgrabs:
+  name: good first issue
+  link: https://github.com/10amr/industrial-ai-python-labs/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-16T06:15:42Z'
+  fork-count: 1

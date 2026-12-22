@@ -1,0 +1,14 @@
+---
+name: shared-team-inbox
+desc: >-
+  Shared team inbox for SMS, WhatsApp and RCS conversations on the Sent API. Next.js and TypeScript.
+site: https://github.com/sentdm-examples/shared-team-inbox
+tags:
+- typescript
+- nextjs
+- sms
+- whatsapp
+- rcs
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/shared-team-inbox/labels/help%20wanted

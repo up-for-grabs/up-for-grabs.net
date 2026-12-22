@@ -13,7 +13,7 @@ jobs:
           repo-token: ${{ secrets.SHIFTBOT_TOKEN }}
           stale-pr-message: 'This pull request is stale because it has been open 7 days with no activity and requires further work. Remove the stale label or comment otherwise this will be closed in a week.'
           any-of-pr-labels: 'needs-work,has-questions'
-          exempt-pr-labels: 'needs-review,needs-engineering-work'
+          exempt-pr-labels: 'needs-review,needs-engineering-work,dependencies'
           stale-pr-label: stale
           close-pr-message: 'This pull request was closed because it has been inactive for a week with no additional activity.'
           days-before-stale: 7

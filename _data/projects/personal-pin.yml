@@ -1,0 +1,15 @@
+---
+name: Personal-Pin
+desc: >-
+  A Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account
+  while keeping inference on the active session account.
+site: https://github.com/flaviomartil/personal-pin
+tags:
+- javascript
+- node.js
+- cli
+- ai
+- claude-code
+upforgrabs:
+  name: good first issue
+  link: https://github.com/flaviomartil/personal-pin/labels/good%20first%20issue

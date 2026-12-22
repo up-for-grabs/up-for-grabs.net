@@ -1,0 +1,16 @@
+---
+name: whisperkey
+desc: >-
+  Hold a key, talk, and the text lands in whatever window you are in. Local, offline Whisper
+  dictation and read-aloud for Windows, written in Python.
+site: https://github.com/ozkanerbatuhan/whisperkey
+tags:
+  - python
+  - windows
+  - speech-recognition
+  - whisper
+  - text-to-speech
+  - markdown
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ozkanerbatuhan/whisperkey/labels/good%20first%20issue

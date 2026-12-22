@@ -1,0 +1,22 @@
+---
+name: Scend
+desc: >-
+  Desktop control by voice or text for Windows and KDE Plasma. Scend was
+  open-sourced recently and is looking for its first contributors. The starter
+  issues cover docs, translations and benchmark results, and every pull request
+  gets a review within a few days.
+site: https://github.com/singhh-piyush/scend
+tags:
+- javascript
+- electron
+- desktop
+- windows
+- linux
+- kde
+- voice
+- automation
+- documentation
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/singhh-piyush/scend/labels/good%20first%20issue

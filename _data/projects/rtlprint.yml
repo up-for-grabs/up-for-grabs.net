@@ -1,0 +1,13 @@
+---
+name: RtlPrint
+desc: Arabic and English receipts for thermal (ESC/POS) printers, in Python
+site: https://github.com/ahsanishaq721/rtlprint
+tags:
+- python
+- arabic
+- rtl
+- printing
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ahsanishaq721/rtlprint/labels/good%20first%20issue

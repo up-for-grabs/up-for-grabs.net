@@ -1,0 +1,10 @@
+name: ShortcutDB
+desc: Every keyboard shortcut for every app, one sourced JSON file per app, with a validator and search.
+site: https://github.com/zazikhan/shortcutdb
+tags:
+  - javascript
+  - productivity
+  - database
+upforgrabs:
+  name: good first issue
+  link: https://github.com/zazikhan/shortcutdb/labels/good%20first%20issue

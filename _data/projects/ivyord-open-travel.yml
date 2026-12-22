@@ -1,0 +1,13 @@
+name: ivyord Open Travel
+desc: Free multilingual, privacy-first travel planner with offline PWA support and editable itineraries and budgets.
+site: https://github.com/ivyord0/ivyord-open-travel
+tags:
+  - javascript
+  - pwa
+  - travel
+  - accessibility
+  - localization
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ivyord0/ivyord-open-travel/issues?q=state%3Aopen%20label%3A%22good%20first%20issue%22

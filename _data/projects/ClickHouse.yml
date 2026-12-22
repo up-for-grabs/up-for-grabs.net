@@ -17,6 +17,6 @@ upforgrabs:
   name: easy task
   link: https://github.com/ClickHouse/ClickHouse/labels/easy%20task
 stats:
-  issue-count: 63
-  last-updated: '2026-12-18T10:28:16Z'
-  fork-count: 9476
+  issue-count: 61
+  last-updated: '2026-12-21T08:39:04Z'
+  fork-count: 9499

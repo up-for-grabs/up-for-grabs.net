@@ -1,0 +1,12 @@
+name: orbit-mafia
+desc: NASA Space Apps project that tracks satellites and space debris in the browser.
+site: https://github.com/Hadikashif456/orbit-mafia
+tags:
+  - javascript
+  - react
+  - nasa-space-apps
+  - satellite-tracking
+  - space
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Hadikashif456/orbit-mafia/labels/good%20first%20issue

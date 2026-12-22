@@ -1,0 +1,14 @@
+---
+name: ai-support-agent
+desc: >-
+  AI support agent on WhatsApp and SMS using the Sent SDK and MCP server. Python and TypeScript.
+site: https://github.com/sentdm-examples/ai-support-agent
+tags:
+- python
+- typescript
+- ai
+- sms
+- whatsapp
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/ai-support-agent/labels/help%20wanted

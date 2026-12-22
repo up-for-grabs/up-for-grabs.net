@@ -1,0 +1,15 @@
+name: Advanced Hybrid RAG Engine
+desc: Open-source Hybrid RAG engine with BM25, isolated ChromaDB, FlashRank reranking, Ollama/Groq streaming, Streamlit UI, and FastAPI SSE API. Starter tasks cover health endpoints, metadata filtering, deduplicated ingestion, schema validation, and docs.
+site: https://github.com/ShashankS1011/advanced-hybrid-rag
+tags:
+  - python
+  - rag
+  - hybrid-search
+  - fastapi
+  - streamlit
+  - llm
+  - chromadb
+  - unit-tests
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ShashankS1011/advanced-hybrid-rag/labels/good%20first%20issue

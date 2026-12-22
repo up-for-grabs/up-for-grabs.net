@@ -1,5 +1,6 @@
 name: 'Close stale PR'
 on:
+  workflow_dispatch: 
   schedule:
     - cron: '30 1 * * *'
 

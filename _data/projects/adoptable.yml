@@ -1,0 +1,12 @@
+---
+name: adoptable
+desc: Open-source projects that are officially looking for a maintainer, ranked by how many people depend on them
+site: https://github.com/ARUNNS1/adoptable
+tags:
+- python
+- jenkins
+- maintainers
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ARUNNS1/adoptable/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: Rushes
+desc: Open-source video editor that runs on your own machine and GPU. Cuts, captions, B-roll, Shorts and thumbnails, steered by you or an AI agent.
+site: https://github.com/jordanallenlewis/rushes
+tags:
+  - python
+  - video
+  - video-editing
+  - ffmpeg
+  - ai
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/jordanallenlewis/rushes/labels/good%20first%20issue

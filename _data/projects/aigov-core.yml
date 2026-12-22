@@ -1,0 +1,12 @@
+name: AIGov Core
+desc: Self-hosted Rust runtime for structured AI governance evidence, deterministic verdicts and verifiable hash-linked audit exports.
+site: https://github.com/AIGovDev/aigov-core
+tags:
+  - rust
+  - python
+  - ai-governance
+  - ai-safety
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIGovDev/aigov-core/labels/good%20first%20issue

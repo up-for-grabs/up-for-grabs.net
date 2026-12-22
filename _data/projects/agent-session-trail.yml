@@ -1,0 +1,12 @@
+name: agent-session-trail
+desc: TypeScript library and CLI that reads the local session history of coding agents (Claude Code, Codex, Gemini CLI, OpenCode and others) into one schema with messages, tool calls, token usage and cost.
+site: https://github.com/yashgupta-11/agent-session-trail
+tags:
+  - typescript
+  - node.js
+  - cli
+  - libraries
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yashgupta-11/agent-session-trail/labels/good%20first%20issue

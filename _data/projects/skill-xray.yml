@@ -1,0 +1,13 @@
+name: skill-xray
+desc: TypeScript CLI that scans agent skills, MCP servers and Claude Code plugins for malicious content before install, with static rules, an optional model review and SARIF output.
+site: https://github.com/yashgupta-11/skill-xray
+tags:
+  - typescript
+  - node.js
+  - cli
+  - security
+  - ai
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yashgupta-11/skill-xray/labels/good%20first%20issue

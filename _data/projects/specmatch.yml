@@ -1,0 +1,14 @@
+---
+name: specmatch
+desc: >-
+  Finds places where MDN Web Docs may disagree with the web standards. Each check is one small
+  JavaScript file with its own tests, so you can add one without learning the whole project.
+site: https://github.com/Chickenboi1188/specmatch
+tags:
+- javascript
+- node.js
+- web
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Chickenboi1188/specmatch/labels/good%20first%20issue

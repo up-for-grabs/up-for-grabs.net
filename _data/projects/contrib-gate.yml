@@ -1,0 +1,12 @@
+name: contrib-gate
+desc: 'A GitHub Action and CLI that checks pull requests against a repo''s contribution rules (linked issue, tests, AI-use disclosure, scope) and posts one polite checklist comment. Zero dependencies, no LLM.'
+site: https://github.com/Havertz2/contrib-gate
+tags:
+- javascript
+- github-actions
+- cli
+- nodejs
+- open-source
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Havertz2/contrib-gate/labels/good%20first%20issue

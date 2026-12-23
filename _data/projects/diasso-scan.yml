@@ -4,7 +4,6 @@ desc: Command-line tool that lists the AI vendors and models a codebase sends da
 site: https://github.com/diasso-dev/diasso-scan
 tags:
 - go
-- golang
 - cli
 - security
 - ai

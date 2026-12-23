@@ -1,0 +1,12 @@
+---
+name: blockchain-compression
+desc: Rust library for lossless compression of Solana blockchain data, with Zstandard presets for archival and indexing. Early stage.
+site: https://github.com/cryptuon/blockchain-compression
+tags:
+- rust
+- compression
+- solana
+- zstd
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cryptuon/blockchain-compression/labels/good%20first%20issue

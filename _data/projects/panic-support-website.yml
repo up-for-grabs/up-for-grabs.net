@@ -1,0 +1,11 @@
+---
+name: Panic Support Website
+desc: Free open-source web app for panic and anxiety support, with breathing and grounding tools, calming games, a journal, and nearby-hospital search.
+site: https://github.com/hasan2733/panic-support-website
+tags:
+- typescript
+- react
+- web
+upforgrabs:
+  name: good first issue
+  link: https://github.com/hasan2733/panic-support-website/labels/good%20first%20issue

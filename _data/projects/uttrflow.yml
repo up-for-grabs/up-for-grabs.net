@@ -1,0 +1,13 @@
+---
+name: Uttrflow
+desc: Dictation, a smart clipboard and AI suggestions in one native macOS app. Speech recognition runs on your Mac.
+site: https://github.com/uttrflow/uttrflow-swift
+tags:
+- swift
+- swiftui
+- macos
+- speech-to-text
+- clipboard
+upforgrabs:
+  name: good first issue
+  link: https://github.com/uttrflow/uttrflow-swift/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+---
+name: myEats
+desc: A campus food app that turns public dining hall menus into a plate and finds free food events
+site: https://github.com/ashley-clay/myeats
+tags:
+- javascript
+- three.js
+- pwa
+- education
+- food
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ashley-clay/myeats/labels/good%20first%20issue

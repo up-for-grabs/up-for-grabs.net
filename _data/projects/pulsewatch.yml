@@ -1,0 +1,12 @@
+name: PulseWatch
+desc: Self-hosted service monitoring with a Python API, incident notifications and public status pages.
+site: https://github.com/naninetha05/pulsewatch-monitoring
+tags:
+  - python
+  - fastapi
+  - monitoring
+  - javascript
+  - docker
+upforgrabs:
+  name: good first issue
+  link: https://github.com/naninetha05/pulsewatch-monitoring/labels/good%20first%20issue

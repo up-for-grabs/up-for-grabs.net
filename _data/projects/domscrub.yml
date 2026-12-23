@@ -12,7 +12,7 @@ tags:
 - browser-extension
 - playwright
 - github-actions
-- nodejs
+- node.js
 upforgrabs:
   name: good first issue
   link: https://github.com/gurseetsinghahuja/domscrub/labels/good%20first%20issue

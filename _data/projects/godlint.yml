@@ -1,0 +1,13 @@
+---
+name: Godlint
+desc: A deterministic, cross-language linter for enforcing repository architecture and engineering policy locally and in CI.
+site: https://github.com/tomerwave/godlint
+tags:
+- rust
+- cli
+- linter
+- static-analysis
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/tomerwave/godlint/labels/good%20first%20issue

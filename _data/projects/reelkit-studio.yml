@@ -6,7 +6,7 @@ desc: >-
 site: https://github.com/thedestructorrrr/reelkit-studio
 tags:
 - javascript
-- nodejs
+- node.js
 - ffmpeg
 - whisper
 - video

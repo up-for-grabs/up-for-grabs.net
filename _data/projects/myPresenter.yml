@@ -1,0 +1,16 @@
+---
+name: myPresenter
+desc: Free church presentation software, with a Rust engine and a Flutter operator app, that shows lyrics, Bible verses, slides and video on three screens
+site: https://github.com/blackshrub/myPresenter
+tags:
+- rust
+- flutter
+- dart
+- wgpu
+- ndi
+- presentation
+- church
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blackshrub/myPresenter/labels/good%20first%20issue

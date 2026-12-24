@@ -1,0 +1,12 @@
+---
+name: River Atlas
+desc: Compare river water quality measurements across stations and explore how sampling dates change the results.
+site: https://github.com/ThamaraiselvanS2005/river-atlas
+tags:
+  - python
+  - javascript
+  - data-visualization
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ThamaraiselvanS2005/river-atlas/labels/good%20first%20issue

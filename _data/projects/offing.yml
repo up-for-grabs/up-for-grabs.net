@@ -1,0 +1,13 @@
+name: Offing
+desc: Finds deprecated and end-of-life runtimes, packages and GitHub Actions, with a source for every finding.
+site: https://github.com/velella-sh/offing
+tags:
+  - typescript
+  - cli
+  - end-of-life
+  - dependency-management
+  - github-actions
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/velella-sh/offing/labels/good%20first%20issue

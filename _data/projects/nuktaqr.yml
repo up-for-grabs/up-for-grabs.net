@@ -1,0 +1,16 @@
+name: NuktaQR
+desc: >-
+  Self-hostable platform for dynamic QR codes, hosted pages, digital business cards, scan analytics,
+  bulk print sheets, and Google Wallet passes. Built with Next.js, TypeScript, and PostgreSQL.
+site: https://github.com/princenzmw/nuktaqr
+tags:
+  - typescript
+  - nextjs
+  - reactjs
+  - qr-code
+  - postgresql
+  - drizzle
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/princenzmw/nuktaqr/labels/good%20first%20issue

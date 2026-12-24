@@ -1,0 +1,13 @@
+---
+name: RepoReady
+desc: A free open-source browser checklist and GitHub Action for README onboarding gaps, repository readiness, and cross-platform filenames.
+site: https://github.com/ozgungul09/RepoReady
+tags:
+- javascript
+- documentation
+- github
+- developer-tools
+- web
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ozgungul09/RepoReady/labels/good%20first%20issue

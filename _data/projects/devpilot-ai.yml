@@ -1,0 +1,13 @@
+name: DevPilot AI
+desc: 'Offline-first resume ATS scorer, GitHub portfolio auditor, mock interview coach, and LeetCode Python AST analyzer (Next.js 15 + FastAPI, MIT).'
+site: https://www.devpilotai.app
+tags:
+  - typescript
+  - python
+  - nextjs
+  - fastapi
+  - ai
+  - open-source
+upforgrabs:
+  name: good first issue
+  link: https://github.com/UdeepChowdary/DevPilot_AI/labels/good%20first%20issue

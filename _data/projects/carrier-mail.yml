@@ -1,0 +1,13 @@
+name: carrier-mail
+desc: Reads parcel e-mails from Central European carriers in Czech, Slovak, Polish, Hungarian and English. You can add a sentence or a carrier without programming.
+site: https://github.com/Hanzs/carrier-mail
+tags:
+  - typescript
+  - javascript
+  - email
+  - parser
+  - json
+  - localization
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Hanzs/carrier-mail/labels/good%20first%20issue

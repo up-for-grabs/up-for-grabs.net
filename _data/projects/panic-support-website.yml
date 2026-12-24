@@ -4,7 +4,7 @@ desc: Free open-source web app for panic and anxiety support, with breathing and
 site: https://github.com/hasan2733/panic-support-website
 tags:
 - typescript
-- react
+- reactjs
 - web
 upforgrabs:
   name: good first issue

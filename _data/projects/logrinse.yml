@@ -4,7 +4,7 @@ desc: Redact sensitive values in logs locally before sharing bug reports, using 
 site: https://github.com/v33rd3v3l0p3r-google/logrinse
 tags:
 - javascript
-- nodejs
+- node.js
 - cli
 - privacy
 - developer-tools

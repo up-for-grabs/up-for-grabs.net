@@ -1,0 +1,15 @@
+---
+name: Ctrl+Why
+desc: >-
+  Shows why a line of code is there, quoting the commit, pull request or review where it was decided.
+site: https://github.com/DhanushKenkiri/ctrlwhy
+tags:
+- typescript
+- node.js
+- cli
+- git
+- vscode
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/DhanushKenkiri/ctrlwhy/labels/good%20first%20issue

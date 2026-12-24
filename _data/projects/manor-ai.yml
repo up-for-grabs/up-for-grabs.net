@@ -1,0 +1,14 @@
+---
+name: Manor AI
+desc: Source-available, self-hosted AI agent workspace for small businesses and lean teams, with bring-your-own-key models, workflows, tools and human approvals.
+site: https://github.com/manor-os/manor-ai
+tags:
+- ai
+- python
+- react
+- fastapi
+- postgresql
+- self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/manor-os/manor-ai/labels/good%20first%20issue

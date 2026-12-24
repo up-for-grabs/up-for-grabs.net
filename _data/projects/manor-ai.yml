@@ -5,7 +5,7 @@ site: https://github.com/manor-os/manor-ai
 tags:
 - ai
 - python
-- react
+- reactjs
 - fastapi
 - postgresql
 - self-hosted

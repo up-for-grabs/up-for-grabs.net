@@ -1,0 +1,13 @@
+---
+name: Logrinse
+desc: Redact sensitive values in logs locally before sharing bug reports, using an offline browser app or a Node.js CLI.
+site: https://github.com/v33rd3v3l0p3r-google/logrinse
+tags:
+- javascript
+- nodejs
+- cli
+- privacy
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/v33rd3v3l0p3r-google/logrinse/labels/good%20first%20issue

@@ -1,0 +1,16 @@
+---
+name: HygieneMojo
+desc: >-
+  A Maven plugin that checks a repository for leaked passwords, unsafe AI agent settings, vulnerable
+  dependencies and similar problems before they are merged. Some tasks need no Java.
+site: https://github.com/HygieneLabs/hygieneMojo
+tags:
+- java
+- maven
+- security
+- static-analysis
+- devsecops
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HygieneLabs/hygieneMojo/labels/good%20first%20issue

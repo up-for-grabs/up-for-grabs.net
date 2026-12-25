@@ -3,10 +3,8 @@ import { onMounted, ref, watch } from 'vue';
 
 import { useQuery } from '@tanstack/vue-query';
 
-import { subDays } from 'date-fns';
-
 import { InitialDaysActive } from '../data/config';
-import { fetchProjects } from '../data/search';
+import { fetchProjects, parseLastUpdated } from '../data/search';
 import { type WebsiteProject } from '../data/schema';
 
 import ProjectEntry from './ProjectEntry.vue';
@@ -43,24 +41,6 @@ function updateQueryString() {
     : `${window.location.pathname}${window.location.hash}`;
 
   window.history.replaceState({}, '', nextUrl);
-}
-
-function parseLastUpdated(key: string | number): Date | Error {
-  if (typeof key === 'number') {
-    return subDays(new Date(), key);
-  }
-
-  if (typeof key === 'string') {
-    const intValue = parseInt(key, 10);
-
-    if (isNaN(intValue)) {
-      return new Date(2000, 0, 1);
-    }
-
-    return subDays(new Date(), intValue);
-  }
-
-  return new Error(`lastUpdated query token could not be parsed: ${key}`);
 }
 
 const { data, error, isPending, isError, refetch } = useQuery({

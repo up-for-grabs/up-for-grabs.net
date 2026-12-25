@@ -1,15 +1,39 @@
-import { isBefore } from 'date-fns';
+import { isBefore, subDays } from 'date-fns';
 
 import { parseProject, type WebsiteProject } from './schema';
+
+export function parseLastUpdated(key: string | number): Date | null | Error {
+  // The select emits a string, while a saved URL restores a number.
+  if (key === '-1' || key === -1) {
+    return null;
+  }
+
+  if (typeof key === 'number') {
+    return subDays(new Date(), key);
+  }
+
+  if (typeof key === 'string') {
+    const intValue = parseInt(key, 10);
+
+    if (isNaN(intValue)) {
+      return new Date(2000, 0, 1);
+    }
+
+    return subDays(new Date(), intValue);
+  }
+
+  return new Error(`lastUpdated query token could not be parsed: ${key}`);
+}
 
 export function filterProject(
   project: WebsiteProject,
   searchText: string,
-  lastUpdated: Date
+  lastUpdated: Date | null
 ): boolean {
   const normalizedSearchText = searchText.toLowerCase();
 
   if (
+    lastUpdated !== null &&
     project.stats.lastUpdated &&
     isBefore(project.stats.lastUpdated, lastUpdated)
   ) {
@@ -51,7 +75,7 @@ const fetchAllProjects = async (): Promise<WebsiteProject[]> => {
 
 export const fetchProjects = async (
   text: string,
-  lastUpdated: Date
+  lastUpdated: Date | null
 ): Promise<WebsiteProject[]> => {
   if (allProjects == null) {
     allProjects = await fetchAllProjects();

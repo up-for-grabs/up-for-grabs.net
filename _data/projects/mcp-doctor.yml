@@ -1,0 +1,17 @@
+---
+name: mcp-doctor
+desc: >-
+  A command-line tool that finds broken MCP servers in your AI apps and repairs them, and checks the code of
+  servers you're building. Some tasks need no code.
+site: https://github.com/vishalhabib99/mcp-doctor
+tags:
+- python
+- cli
+- mcp
+- linter
+- static-analysis
+- developer-tools
+- testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/vishalhabib99/mcp-doctor/labels/good%20first%20issue

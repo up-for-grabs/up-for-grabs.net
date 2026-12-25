@@ -1,0 +1,13 @@
+---
+name: Facematch
+desc: Python CLI for comparing faces across photos, PDF pages and images in Excel workbooks.
+site: https://github.com/modelpath-dev/Facematch
+tags:
+- python
+- cli
+- computer-vision
+- opencv
+- document-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/modelpath-dev/Facematch/labels/good%20first%20issue

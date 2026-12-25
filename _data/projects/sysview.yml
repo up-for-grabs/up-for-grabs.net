@@ -1,0 +1,12 @@
+name: sysview
+desc: A system resource viewer for the terminal, made for servers without a screen.
+site: https://oceanofanything.github.io/sysview/
+tags:
+- rust
+- tui
+- linux
+- monitoring
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/OCEANOFANYTHING/sysview/labels/good%20first%20issue

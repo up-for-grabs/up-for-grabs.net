@@ -1,0 +1,12 @@
+---
+name: buymeatokens
+desc: Support pages and README badges that help pay a developer's AI tool bills.
+site: https://github.com/Renanuya/buymeatokens-oss
+tags:
+- typescript
+- nextjs
+- react
+- web
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Renanuya/buymeatokens-oss/labels/good%20first%20issue

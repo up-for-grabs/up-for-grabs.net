@@ -1,0 +1,18 @@
+---
+name: MirrorBridge
+desc: Lightweight (~4 MB) PC screen, headset audio & live caption bridge for Gemini Live, ChatGPT Voice, and mobile AI apps (Windows, macOS, Android & iOS).
+site: https://github.com/Git-Aarya/MirrorBridge
+tags:
+- rust
+- tauri
+- typescript
+- reactjs
+- kotlin
+- swift
+- android
+- ios
+- audio
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Git-Aarya/MirrorBridge/labels/good%20first%20issue

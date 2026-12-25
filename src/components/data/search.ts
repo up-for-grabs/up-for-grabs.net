@@ -27,7 +27,7 @@ export function filterProject(
   return false;
 }
 
-let allProjects: WebsiteProject[] | null = null;
+let allProjects: Promise<WebsiteProject[]> | null = null;
 
 function getDataUrl(): string {
   const baseDir = import.meta.env.BASE_URL;
@@ -54,10 +54,15 @@ export const fetchProjects = async (
   lastUpdated: Date
 ): Promise<WebsiteProject[]> => {
   if (allProjects == null) {
-    allProjects = await fetchAllProjects();
+    // Searches can overlap while the first request is still in flight.
+    allProjects = fetchAllProjects().catch((error: unknown) => {
+      allProjects = null;
+      throw error;
+    });
   }
 
-  return allProjects
+  const projects = await allProjects;
+  return projects
     .filter((project) => filterProject(project, text, lastUpdated))
     .sort((left, right) => {
       return left.name.localeCompare(right.name);

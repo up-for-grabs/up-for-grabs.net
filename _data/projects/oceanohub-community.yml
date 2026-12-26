@@ -1,0 +1,13 @@
+---
+name: OceanoHub Community
+desc: A Rust dashboard for publishing a static site and restoring previous releases on a small server.
+site: https://github.com/rfosete-ai/oceanohub-community
+tags:
+- rust
+- javascript
+- self-hosted
+- accessibility
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rfosete-ai/oceanohub-community/labels/good%20first%20issue

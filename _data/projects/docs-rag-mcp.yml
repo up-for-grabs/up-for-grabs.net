@@ -1,0 +1,14 @@
+---
+name: docs-rag-mcp
+desc: An MCP server in C# that lets Claude, GitHub Copilot and Cursor search your own documents (Markdown, PDF, Word, PowerPoint, Excel, EPUB, LaTeX and more), locally with Ollama or with OpenAI.
+site: https://github.com/Ahmed-Manai/docs-rag-mcp
+tags:
+- c#
+- ".net"
+- mcp
+- rag
+- ai
+- llm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Ahmed-Manai/docs-rag-mcp/labels/good%20first%20issue

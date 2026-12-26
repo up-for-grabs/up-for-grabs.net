@@ -18,16 +18,19 @@ git clone https://github.com/up-for-grabs/up-for-grabs.net.git
 If you have a fork of the repository on GitHub, replace the first `up-for-grabs`
 with your GitHub account.
 
-We require Ruby 4, Bundler 2.x and Node 24+ to test the site. You can check
-these are present by running these commands in a terminal:
+To test the site locally, use Ruby 4 and the Bundler version listed under
+`BUNDLED WITH` in `Gemfile.lock`. The JavaScript tooling requires Node 24+ and
+npm 11+. Check your versions with:
 
 ```
 $ ruby -v
 ruby 4.0.0 [x86_64-darwin]
 $ bundle -v
-Bundler version 2.x.x
+Bundler version 4.0.3
 $ node -v
 v24.x.x
+$ npm -v
+11.x.x
 ```
 
 ## Testing the site
@@ -98,9 +101,11 @@ continuing.
 
 ### Validate JavaScript Content
 
-We use `jest` to test the JavaScript modules in the project:
+We use Vitest to test the JavaScript modules. From the repository root, install
+the locked JavaScript dependencies before running the tests:
 
 ```
+$ npm ci
 $ npm test
 ```
 

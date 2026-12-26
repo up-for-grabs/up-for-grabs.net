@@ -7,7 +7,7 @@ site: https://github.com/flisk-sh/platform
 tags:
 - typescript
 - javascript
-- react
+- reactjs
 - cloudflare-workers
 - web
 - developer-tools

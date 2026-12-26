@@ -1,0 +1,14 @@
+name: SKYBRIDGE
+desc: Checks space software against published answers. Add a small adapter that runs an SGP4 library (Python, Rust, Java) through the official satellite test set, and CI decides if it is right.
+site: https://github.com/ELION-Global/skybridge
+tags:
+  - python
+  - javascript
+  - rust
+  - java
+  - space
+  - orbital-mechanics
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ELION-Global/skybridge/labels/good%20first%20issue

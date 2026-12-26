@@ -1,0 +1,12 @@
+name: ContestX
+desc: Track programming contests, sync bookmarks, and schedule reminders on Android and the web.
+site: https://github.com/itsjayeshk/ContestX
+tags:
+  - competitive-programming
+  - typescript
+  - next.js
+  - android
+  - java
+upforgrabs:
+  name: good first issue
+  link: https://github.com/itsjayeshk/ContestX/labels/good%20first%20issue

@@ -1,0 +1,17 @@
+---
+name: Tin Trunk
+desc: >-
+  Search all your chat exports in one place, in English, Indian languages and Hinglish. A search for one
+  spelling finds the others. Runs only on your computer. Python, Windows and Linux.
+site: https://github.com/The-Pulse-Engine/Tin-Trunk
+tags:
+- python
+- search
+- sqlite
+- cli
+- hindi
+- kannada
+- languages
+upforgrabs:
+  name: good first issue
+  link: https://github.com/The-Pulse-Engine/Tin-Trunk/labels/good%20first%20issue

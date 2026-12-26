@@ -1,0 +1,13 @@
+name: BudsBar
+desc: Headphone battery and the listening time left on the Windows 11 taskbar. Open tasks need no headphones and no Visual Studio.
+site: https://github.com/megatocha/BudsBar
+tags:
+  - rust
+  - windows
+  - bluetooth
+  - headphones
+  - battery
+  - taskbar
+upforgrabs:
+  name: good first issue
+  link: https://github.com/megatocha/BudsBar/labels/good%20first%20issue

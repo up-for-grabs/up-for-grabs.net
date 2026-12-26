@@ -3,7 +3,7 @@ name: TDK CLI
 desc: >-
   Starts your services on your laptop. Write one service.json per service, then run tdk up to get a local
   Docker and Tilt stack with live reload.
-site: https://github.com/tdk-landscape/tdk-cli-core
+site: https://github.com/flisk-sh/flisk-cli
 tags:
 - cli
 - typescript
@@ -14,7 +14,7 @@ tags:
 - hacktoberfest
 upforgrabs:
   name: good first issue
-  link: https://github.com/flisk-sh/flisk/labels/good%20first%20issue
+  link: https://github.com/flisk-sh/flisk-cli/labels/good%20first%20issue
 stats:
   issue-count: 238
   last-updated: '2026-11-23T11:48:46Z'

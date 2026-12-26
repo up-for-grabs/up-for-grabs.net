@@ -46,8 +46,6 @@ test('IssueCount describes missing activity without a relative time', () => {
     props: { issueCount: 12 },
   });
 
-  expect(wrapper.find('.count').attributes('title')).toBe(
-    'No recent activity'
-  );
+  expect(wrapper.find('.count').attributes('title')).toBe('No recent activity');
   wrapper.unmount();
 });

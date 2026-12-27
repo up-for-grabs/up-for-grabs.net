@@ -1,0 +1,13 @@
+---
+name: Peakstride
+desc: Build multichannel waveform previews from PCM audio and combine summary windows without reading the samples again.
+site: https://github.com/Bloodstride-Labs/peakstride
+tags:
+- blood
+- webassembly
+- javascript
+- audio
+- signal-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/peakstride/labels/good%20first%20issue

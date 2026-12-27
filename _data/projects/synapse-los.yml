@@ -1,0 +1,12 @@
+name: Synapse (LOS)
+desc: Adaptive learning platform for web, desktop and mobile
+site: https://github.com/aaryankasaudhan91-dev/Learning-operating-system-LOS-
+tags:
+  - typescript
+  - react
+  - electron
+  - node.js
+  - education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aaryankasaudhan91-dev/Learning-operating-system-LOS-/labels/good%20first%20issue

@@ -3,7 +3,7 @@ desc: Explore the Texas power grid with MapLibre, ERCOT forecasts and public wea
 site: https://github.com/Zebrix-Group/pulsix-grid
 tags:
   - typescript
-  - react
+  - reactjs
   - python
   - maplibre
   - energy

@@ -1,0 +1,13 @@
+---
+name: Langible
+desc: A statically typed programming language that compiles to native code through Rust, designed so people who don't program all day can read and safely edit it.
+site: https://github.com/Z3nt0/langible
+tags:
+- rust
+- compiler
+- programming-language
+- language-design
+- readability
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Z3nt0/langible/labels/good%20first%20issue

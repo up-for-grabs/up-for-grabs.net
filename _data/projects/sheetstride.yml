@@ -1,0 +1,14 @@
+---
+name: Sheetstride
+desc: "Turn tab-separated rows into an Excel workbook with filters, frozen headers and typed numbers."
+site: https://github.com/Bloodstride-Labs/sheetstride
+tags:
+- blood
+- javascript
+- webassembly
+- excel
+- xlsx
+- spreadsheets
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/sheetstride/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+---
+name: Windowjoin
+desc: Match time series events by group and timestamp with reusable indexes for NumPy and Apache Arrow.
+site: https://github.com/Bloodstride-Labs/windowjoin
+tags:
+- blood
+- python
+- numpy
+- apache-arrow
+- time-series
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/windowjoin/labels/good%20first%20issue

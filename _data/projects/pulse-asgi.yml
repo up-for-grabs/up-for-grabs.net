@@ -1,0 +1,13 @@
+---
+name: Pulse ASGI
+desc: Run FastAPI and Starlette apps on an experimental Linux ASGI server written in Blood with HTTP/1.1 and WebSocket support.
+site: https://github.com/Bloodstride-Labs/pulse-asgi
+tags:
+- blood
+- python
+- asgi
+- fastapi
+- websockets
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/pulse-asgi/labels/good%20first%20issue

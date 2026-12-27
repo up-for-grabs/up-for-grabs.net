@@ -1,0 +1,14 @@
+---
+name: Jsonstride
+desc: "Select JSON values with JSON Pointer while preserving numeric precision and escapes."
+site: https://github.com/Bloodstride-Labs/jsonstride
+tags:
+- blood
+- webassembly
+- javascript
+- json
+- json-pointer
+- data-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/jsonstride/labels/good%20first%20issue

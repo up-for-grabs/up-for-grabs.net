@@ -1,0 +1,14 @@
+---
+name: Textstride
+desc: "Match text labels using Unicode edit distance, bounded search and stable ranking."
+site: https://github.com/Bloodstride-Labs/textstride
+tags:
+- blood
+- webassembly
+- javascript
+- text-processing
+- levenshtein
+- fuzzy-search
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/textstride/labels/good%20first%20issue

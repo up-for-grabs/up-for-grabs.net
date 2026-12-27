@@ -1,0 +1,15 @@
+name: whynot
+desc: A command-line tool that finds out why a command works in your terminal but fails in cron or CI, and proves it.
+site: https://github.com/thecodeworm/whynot
+tags:
+  - go
+  - golang
+  - cli
+  - cron
+  - ci
+  - debugging
+  - github-actions
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/thecodeworm/whynot/labels/good%20first%20issue

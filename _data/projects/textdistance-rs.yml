@@ -5,7 +5,7 @@ site: https://github.com/hemv-857/textdistance-rs
 tags:
 - rust
 - string-similarity
-- algorithms
+- algorithm
 - cli
 - textdistance
 upforgrabs:

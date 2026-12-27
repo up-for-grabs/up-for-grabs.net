@@ -3,8 +3,8 @@ desc: An open-source Windows productivity toolkit bringing everyday file utiliti
 site: https://tryorbitnow.vercel.app/
 tags:
   - windows
-  - csharp
-  - dotnet
+  - c#
+  - .net
   - wpf
   - productivity
   - utilities

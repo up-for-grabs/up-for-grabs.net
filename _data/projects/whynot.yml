@@ -3,7 +3,6 @@ desc: A command-line tool that finds out why a command works in your terminal bu
 site: https://github.com/thecodeworm/whynot
 tags:
   - go
-  - golang
   - cli
   - cron
   - ci

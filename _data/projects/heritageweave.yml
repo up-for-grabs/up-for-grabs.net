@@ -3,7 +3,7 @@ desc: Finds and corrects cultural bias in generative AI output
 site: https://github.com/aaryankasaudhan91-dev/HeritageWave
 tags:
   - javascript
-  - react
+  - reactjs
   - node.js
   - ai
   - culture

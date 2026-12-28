@@ -1,0 +1,11 @@
+name: skydive_worker
+desc: A Mac workspace for Skydive with Feishu chats, a work log and local Self-Evolving Memory. Starter tasks use offline fixtures.
+site: https://github.com/octer-ai/skydive_worker
+tags:
+  - python
+  - macos
+  - testing
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/octer-ai/skydive_worker/labels/good%20first%20issue

@@ -3,7 +3,7 @@ desc: Run a company of AI agents in your own 3D office
 site: https://github.com/ronitrai27/Company_Of_AI
 tags:
   - typescript
-  - react
+  - reactjs
   - threejs
   - python
   - rust

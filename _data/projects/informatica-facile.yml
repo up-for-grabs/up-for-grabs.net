@@ -3,7 +3,7 @@ desc: A free website in Italian with 150+ browser games to play alone or with fr
 site: https://github.com/chri52/informatica-facile
 tags:
   - javascript
-  - nodejs
+  - node.js
   - socket.io
   - game
   - multiplayer

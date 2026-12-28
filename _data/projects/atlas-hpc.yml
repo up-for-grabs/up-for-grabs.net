@@ -1,0 +1,13 @@
+---
+name: Atlas HPC
+desc: C++20 and Python library for parallel computing whose sums give the same result on any number of threads.
+site: https://github.com/lokeshyarlagadda473/atlas
+tags:
+- c++
+- python
+- hpc
+- parallel-computing
+- graph-algorithms
+upforgrabs:
+  name: good first issue
+  link: https://github.com/lokeshyarlagadda473/atlas/labels/good%20first%20issue

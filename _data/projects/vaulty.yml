@@ -1,0 +1,17 @@
+---
+name: Vaulty
+desc: Local-first, Bitwarden/Vaultwarden-compatible password vault written in Rust (CLI + desktop GUI, AGPL-3.0).
+site: https://github.com/Zer-0ne/vaulty
+tags:
+- bitwarden
+- cli
+- desktop
+- password-manager
+- privacy
+- rust
+- security
+- selfhosted
+- vaultwarden
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Zer-0ne/vaulty/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22

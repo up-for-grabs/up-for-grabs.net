@@ -1,0 +1,13 @@
+---
+name: Pagestride
+desc: "Create paginated A4 PDFs with wrapped text, section headings and page numbers."
+site: https://github.com/Bloodstride-Labs/pagestride
+tags:
+- blood
+- javascript
+- webassembly
+- pdf
+- reports
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/pagestride/labels/good%20first%20issue

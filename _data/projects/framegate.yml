@@ -1,0 +1,13 @@
+---
+name: Framegate
+desc: Compare video frames to count changed pixels and locate them with bounding rectangles and optional tile grids.
+site: https://github.com/Bloodstride-Labs/framegate
+tags:
+- blood
+- python
+- javascript
+- video
+- webassembly
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/framegate/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+---
+name: Docstride
+desc: "Write editable Word documents with headings, tables and page breaks from plain text."
+site: https://github.com/Bloodstride-Labs/docstride
+tags:
+- blood
+- javascript
+- webassembly
+- docx
+- word
+- documents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/docstride/labels/good%20first%20issue

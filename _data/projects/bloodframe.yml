@@ -1,0 +1,13 @@
+---
+name: Bloodframe
+desc: Build a columnar analytics engine with nullable filters, grouped statistics and rolling windows in Blood.
+site: https://github.com/Bloodstride-Labs/bloodframe
+tags:
+- blood
+- webassembly
+- javascript
+- analytics
+- dataframes
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/bloodframe/labels/good%20first%20issue

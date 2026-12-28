@@ -1,0 +1,14 @@
+---
+name: Mathstride
+desc: "Summarize numeric data, fit a line and multiply rectangular matrices in double precision."
+site: https://github.com/Bloodstride-Labs/mathstride
+tags:
+- blood
+- javascript
+- webassembly
+- statistics
+- linear-algebra
+- math
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/mathstride/labels/good%20first%20issue

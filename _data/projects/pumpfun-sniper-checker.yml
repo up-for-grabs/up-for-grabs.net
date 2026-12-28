@@ -1,0 +1,15 @@
+---
+name: pump.fun Sniper Checker
+desc: >-
+  See the first wallets that bought any pump.fun coin, in order: SOL paid, share of supply and how many slots after launch. Spot snipers and insiders. Powered by memecoinapi.com.
+site: https://github.com/blixtrade/pumpfun-sniper-checker
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-sniper-checker/labels/good%20first%20issue

@@ -1,0 +1,12 @@
+---
+name: nklave
+desc: Experimental remote signer for Ethereum validators, written in Rust, that refuses slashable signatures (EIP-3076). Not for mainnet keys yet.
+site: https://github.com/cryptuon/nklave
+tags:
+- rust
+- ethereum
+- security
+- cryptography
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cryptuon/nklave/labels/good%20first%20issue

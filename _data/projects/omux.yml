@@ -1,0 +1,11 @@
+name: Omux
+desc: Terminal workspace with split panes, local previews and paired mobile access
+site: https://github.com/Omnix-hq/omux
+tags:
+  - swift
+  - macos
+  - terminal
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Omnix-hq/omux/labels/good%20first%20issue

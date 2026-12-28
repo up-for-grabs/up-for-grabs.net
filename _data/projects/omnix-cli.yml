@@ -1,0 +1,11 @@
+name: Omnix CLI
+desc: AI-assisted engineering workflows, task planning and code review from the terminal
+site: https://github.com/Omnix-hq/Omnix-CLI
+tags:
+  - python
+  - rust
+  - cli
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Omnix-hq/Omnix-CLI/labels/good%20first%20issue

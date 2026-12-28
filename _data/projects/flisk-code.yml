@@ -1,0 +1,16 @@
+---
+name: Flisk Code
+desc: >-
+  A lean coding agent that runs on your computer and works in one project folder. It asks before it
+  changes a file or runs a command, and it can undo its file changes. Written in TypeScript for Bun.
+site: https://github.com/flisk-sh/code
+tags:
+- typescript
+- javascript
+- bun
+- ai-agents
+- cli
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/flisk-sh/code/labels/good%20first%20issue

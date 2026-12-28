@@ -1,0 +1,13 @@
+name: Tubali
+desc: Run LLMs on ordinary CPU servers inside a hard memory limit, streaming mixture-of-experts weights from SSD. Rust inference engine with a multi-tenant OpenAI-compatible server.
+site: https://github.com/mudbase/tubali
+tags:
+  - rust
+  - llm
+  - ai
+  - machine-learning
+  - inference
+  - performance
+upforgrabs:
+  name: good first issue
+  link: https://github.com/mudbase/tubali/labels/good%20first%20issue

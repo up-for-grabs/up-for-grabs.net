@@ -1,0 +1,14 @@
+name: Resume Intelligence
+desc: Evidence-grounded resume and job-description analysis with deterministic matching, traceable skill gaps, and optional advisory AI.
+site: https://github.com/notcoderhuman/resume-intelligence
+tags:
+  - javascript
+  - node.js
+  - express
+  - html
+  - css
+  - testing
+  - career-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/notcoderhuman/resume-intelligence/labels/good%20first%20issue

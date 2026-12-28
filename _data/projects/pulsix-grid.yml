@@ -1,0 +1,13 @@
+name: Pulsix Grid
+desc: Explore the Texas power grid with MapLibre, ERCOT forecasts and public weather observations.
+site: https://github.com/Zebrix-Group/pulsix-grid
+tags:
+  - typescript
+  - reactjs
+  - python
+  - maplibre
+  - energy
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Zebrix-Group/pulsix-grid/labels/good%20first%20issue

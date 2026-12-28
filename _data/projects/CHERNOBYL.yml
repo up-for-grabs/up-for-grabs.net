@@ -1,0 +1,13 @@
+name: CHERNOBYL
+desc: Watch, command and approve the AI agents on your computer from your phone, with no account and no cloud.
+site: https://ndcompany.in/open-source/chernobyl
+tags:
+- rust
+- typescript
+- react-native
+- android
+- ai-agents
+- windows
+upforgrabs:
+  name: good first issue
+  link: https://github.com/NDcompany/Chernobyl/labels/good%20first%20issue

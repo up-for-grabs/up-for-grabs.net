@@ -1,0 +1,15 @@
+name: ctxbuf
+desc: >-
+  Local indexed context buffer for AI coding agents (SQLite FTS5/zstd recall,
+  tree-sitter chunking, secret/SSRF/IPI guards, diagnostic diffs, and bounded
+  MCP output).
+site: https://github.com/chronostrophe/ctxbuf
+tags:
+  - rust
+  - cli
+  - mcp
+  - sqlite
+  - ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/chronostrophe/ctxbuf/labels/good%20first%20issue

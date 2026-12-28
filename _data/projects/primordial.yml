@@ -1,0 +1,13 @@
+---
+name: Primordial
+desc: A free 3D browser game about evolution, based on real phage experiments. Plain JavaScript with no build step.
+site: https://github.com/kroy3/primordial-app
+tags:
+- javascript
+- game
+- webgl
+- education
+- biology
+upforgrabs:
+  name: good first issue
+  link: https://github.com/kroy3/primordial-app/labels/good%20first%20issue

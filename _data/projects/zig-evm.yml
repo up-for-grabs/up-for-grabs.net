@@ -1,0 +1,13 @@
+---
+name: zig-evm
+desc: Embeddable Ethereum Virtual Machine in Zig exploring Block-STM parallel execution, with a C ABI and Python and Rust bindings. Research prototype.
+site: https://github.com/cryptuon/zig-evm
+tags:
+- zig
+- ethereum
+- evm
+- virtual-machine
+- blockchain
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cryptuon/zig-evm/labels/good%20first%20issue

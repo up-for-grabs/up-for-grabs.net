@@ -1,0 +1,13 @@
+---
+name: DuetForge
+desc: A Rust CLI and local MCP server for Claude Duets with a SQLite job queue and an offline Python example.
+site: https://github.com/flaviomartil/duetforge
+tags:
+  - rust
+  - python
+  - cli
+  - mcp
+  - sqlite
+upforgrabs:
+  name: good first issue
+  link: https://github.com/flaviomartil/duetforge/labels/good%20first%20issue

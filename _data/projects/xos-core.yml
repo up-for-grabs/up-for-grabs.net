@@ -1,0 +1,13 @@
+---
+name: XOS Core
+desc: A Python library for handing tasks between coding agents and checking test reports with an independent rerun.
+site: https://github.com/xxminz-x/xos-core
+tags:
+- python
+- testing
+- ai-agents
+- sqlite
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/xxminz-x/xos-core/labels/good%20first%20issue

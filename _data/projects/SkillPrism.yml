@@ -1,0 +1,19 @@
+---
+name: SkillPrism
+desc: >-
+  Progressive Skill Disclosure & Context Compaction Engine for Autonomous AI Coding Agents & MCP servers
+  (99% token reduction, sub-ms BM25 search).
+site: https://ritualdev.in/skillprism/
+tags:
+- mcp
+- ai-agents
+- typescript
+- llm
+- context-engineering
+upforgrabs:
+  name: good first issue
+  link: https://github.com/RitualDev-Lab/SkillPrism/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-10T16:28:34Z'
+  fork-count: 3

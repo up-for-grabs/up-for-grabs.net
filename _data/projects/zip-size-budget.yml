@@ -1,0 +1,11 @@
+name: ZIP Size Budget
+desc: Check finished ZIP sizes and enforce byte budgets in release workflows.
+site: https://github.com/Foxy9795/zip-size-budget
+tags:
+  - zip
+  - build-tools
+  - python
+  - command-line
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Foxy9795/zip-size-budget/labels/good%20first%20issue

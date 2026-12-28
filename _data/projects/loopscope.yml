@@ -1,0 +1,13 @@
+name: loopscope
+desc: Music visualizer for whatever your computer is playing. Every effect is one small JavaScript or GLSL file, so new effects and color themes make easy first contributions.
+site: https://github.com/clean09/loopscope
+tags:
+  - javascript
+  - webgl
+  - glsl
+  - creative-coding
+  - audio
+  - electron
+upforgrabs:
+  name: good first issue
+  link: https://github.com/clean09/loopscope/labels/good%20first%20issue

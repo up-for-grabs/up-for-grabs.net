@@ -1,0 +1,14 @@
+---
+name: two-way-support-bot
+desc: >-
+  Two way SMS and WhatsApp support bot with human handoff on the Sent API. Python and FastAPI.
+site: https://github.com/sentdm-examples/two-way-support-bot
+tags:
+- python
+- fastapi
+- sms
+- whatsapp
+- chatbot
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/two-way-support-bot/labels/help%20wanted

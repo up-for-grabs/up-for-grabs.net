@@ -1,0 +1,23 @@
+---
+name: labelint
+desc: >-
+  A fast linter for computer-vision datasets, written in Rust. It finds broken labels, boxes outside the
+  image, duplicate boxes, missing images and train/val leakage in YOLO, COCO and Pascal VOC datasets,
+  and reports them with file:line locations.
+site: https://github.com/lehuuchinh/labelint-rust
+tags:
+- rust
+- cli
+- computer-vision
+- machine-learning
+- dataset
+- linter
+- yolo
+- coco
+upforgrabs:
+  name: good first issue
+  link: https://github.com/lehuuchinh/labelint-rust/labels/good%20first%20issue
+stats:
+  issue-count: 10
+  last-updated: '2026-12-19T12:46:49Z'
+  fork-count: 21

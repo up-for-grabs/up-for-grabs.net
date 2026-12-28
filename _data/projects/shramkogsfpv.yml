@@ -1,0 +1,17 @@
+---
+name: ShramkoGSFPV
+desc: >-
+  Browser FPV drone simulator that flies a quadcopter through 3D Gaussian Splatting scans, with Betaflight rates,
+  voxel collision and radio, gamepad or touch input. Newcomer tasks include docs, translations, proofreading and
+  a first unit test.
+site: https://github.com/AndriiShramko/ShramkoGSFPV
+tags:
+- typescript
+- fpv
+- drones
+- simulator
+- webgpu
+- gaussian-splatting
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AndriiShramko/ShramkoGSFPV/labels/good%20first%20issue

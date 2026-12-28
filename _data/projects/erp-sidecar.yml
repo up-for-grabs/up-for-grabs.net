@@ -1,0 +1,19 @@
+---
+name: ERP Sidecar
+desc: >-
+  Unofficial MIT-licensed multi-ERP smart proxy, OAuth2+PKCE lock, rate limiter, local SQLite/PostgreSQL BI mirror,
+  Web Console, and 23-tool MCP server for Brazilian SMB ERPs (Bling v3 & Olist/Tiny v3) with Mercado Livre,
+  Mercado Pago, WhatsApp (Evolution API), and Brazilian Tax Reform modules. Runs locally with zero credentials via sandbox.
+site: https://github.com/asleugim/erp-sidecar
+tags:
+  - typescript
+  - node.js
+  - hono
+  - mcp
+  - sqlite
+  - postgresql
+  - erp
+  - api-gateway
+upforgrabs:
+  name: good first issue
+  link: https://github.com/asleugim/erp-sidecar/labels/good%20first%20issue

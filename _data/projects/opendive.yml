@@ -1,0 +1,12 @@
+name: OpenDive
+desc: An open-source desktop agent for controlling Windows, macOS and Linux by voice or text.
+site: https://github.com/elreco/opendive
+tags:
+  - javascript
+  - electron
+  - accessibility
+  - desktop
+  - automation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/elreco/opendive/labels/good%20first%20issue

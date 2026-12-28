@@ -1,0 +1,12 @@
+name: UniPilot AI
+desc: Open-source academic productivity workspace for university students.
+site: https://github.com/faizan200991/unipilot-ai
+tags:
+  - typescript
+  - reactjs
+  - python
+  - education
+  - fastapi
+upforgrabs:
+  name: good first issue
+  link: https://github.com/faizan200991/unipilot-ai/labels/good%20first%20issue

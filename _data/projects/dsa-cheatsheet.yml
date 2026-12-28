@@ -1,0 +1,22 @@
+---
+name: DSA Cheatsheet
+desc: >-
+  CI-verified Data Structures, Algorithms, and Competitive Programming templates in Python, C++20, and
+  Java — with a zero-dependency CLI (PyPI & npm), VS Code snippets extension, and Library Checker verification.
+site: https://dash10107.github.io/dsa-cheatsheet/
+tags:
+- python
+- c++
+- java
+- algorithm
+- data-structures
+- competitive-programming
+- cli
+- vscode
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Dash10107/dsa-cheatsheet/labels/good%20first%20issue
+stats:
+  issue-count: 78
+  last-updated: '2026-12-21T07:26:33Z'
+  fork-count: 42

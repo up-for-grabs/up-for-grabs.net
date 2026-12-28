@@ -1,0 +1,13 @@
+---
+name: Open Skills
+desc: A community collection of Claude skills, each one Markdown file (SKILL.md). Small, clearly scoped issues, a claim bot (/take) and a review for every pull request. No coding needed.
+site: https://github.com/pkray2012/open-skills
+tags:
+- markdown
+- documentation
+- ai
+- llm
+- beginner-friendly
+upforgrabs:
+  name: good first issue
+  link: https://github.com/pkray2012/open-skills/labels/good%20first%20issue

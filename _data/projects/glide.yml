@@ -1,0 +1,18 @@
+name: Glide
+desc: Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) and Next.js. Edit live UI and Tailwind CSS visually, write splice-only AST diffs directly to source, with an 18-tool MCP server for Claude Code and Cursor.
+site: https://www.glidesrc.com
+tags:
+  - typescript
+  - javascript
+  - ast
+  - compiler
+  - vite
+  - reactjs
+  - vue
+  - svelte
+  - astro
+  - tailwindcss
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/SrivarsanK/Glide/labels/good%20first%20issue

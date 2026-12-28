@@ -1,0 +1,12 @@
+name: Lorekit
+desc: Small, tested building blocks for Cloudflare Workers, D1, KV and Durable Objects, plus two developer CLIs.
+site: https://github.com/ImmortalWhiteIsBack/Lorekit
+tags:
+  - javascript
+  - node.js
+  - cloudflare-workers
+  - sqlite
+  - serverless
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ImmortalWhiteIsBack/Lorekit/labels/good%20first%20issue

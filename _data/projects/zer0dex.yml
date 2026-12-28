@@ -1,0 +1,16 @@
+---
+name: zer0dex
+desc: Local agent memory with a readable Markdown index and semantic retrieval.
+site: https://github.com/hermes-labs-ai/zer0dex
+tags:
+- python
+- ai-agents
+- memory
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/hermes-labs-ai/zer0dex/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-21T03:06:10Z'
+  fork-count: 12

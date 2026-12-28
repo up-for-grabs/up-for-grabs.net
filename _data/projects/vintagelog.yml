@@ -1,0 +1,15 @@
+---
+name: vintagelog
+desc: >-
+  Point-in-time store for external data in Git: as-of queries without look-ahead from late, revised or
+  backfilled values.
+site: https://github.com/javadzareei/vintagelog
+tags:
+- python
+- time-series
+- point-in-time
+- data-versioning
+- git
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/vintagelog/labels/good%20first%20issue

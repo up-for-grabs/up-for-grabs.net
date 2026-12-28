@@ -1,0 +1,21 @@
+---
+name: DockNest
+desc: >-
+  Self-hosted Docker backup and restore with a visual server map, encrypted backups to storage you own,
+  and automatic restore tests.
+site: https://github.com/DahanItamar/DockNest
+tags:
+- docker
+- backup
+- self-hosted
+- javascript
+- node.js
+- reactjs
+- python
+upforgrabs:
+  name: good first issue
+  link: https://github.com/DahanItamar/DockNest/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-17T08:44:04Z'
+  fork-count: 21

@@ -1,0 +1,16 @@
+---
+name: cloudemu
+desc: Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs. Run one Docker container and point your app, SDKs, CLIs or Terraform at it, with no cloud account.
+site: https://github.com/stackshy/cloudemu
+tags:
+- go
+- aws
+- azure
+- gcp
+- cloud
+- emulator
+- docker
+- devtools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/stackshy/cloudemu/labels/good%20first%20issue

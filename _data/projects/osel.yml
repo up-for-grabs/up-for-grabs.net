@@ -1,0 +1,13 @@
+name: osel
+desc: Local-first LLM evaluation toolkit. Record evaluation runs reproducibly and compare them with paired confidence intervals, including exact intervals for pass/fail metrics.
+site: https://github.com/orridian/osel
+tags:
+  - python
+  - machine-learning
+  - llm
+  - statistics
+  - evaluation
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/orridian/osel/labels/good%20first%20issue

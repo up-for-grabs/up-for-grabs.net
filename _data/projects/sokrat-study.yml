@@ -1,0 +1,18 @@
+name: Sokrat Study
+desc: >-
+  A free, open study platform: flashcards, quizzes, fill-in-the-blanks, a learn
+  mode and short video lessons, plus a studio for building your own study
+  materials. Vanilla JS with no framework or build step, and Supabase on the
+  back end.
+site: https://github.com/leonkreso784-bit/sokratstudy
+tags:
+  - javascript
+  - html
+  - css
+  - education
+  - supabase
+  - i18n
+  - pwa
+upforgrabs:
+  name: good first issue
+  link: https://github.com/leonkreso784-bit/sokratstudy/labels/good%20first%20issue

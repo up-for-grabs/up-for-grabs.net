@@ -1,0 +1,13 @@
+name: rigdiff
+desc: Compare Claude Code and Codex setup changes alongside Git history with a local TypeScript CLI.
+site: https://github.com/Sabdikay/rigdiff
+tags:
+  - typescript
+  - node.js
+  - git
+  - cli
+  - developer-tools
+  - coding-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Sabdikay/rigdiff/labels/good%20first%20issue

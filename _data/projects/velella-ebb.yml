@@ -1,0 +1,13 @@
+name: Ebb
+desc: The open almanac of software end-of-life.
+site: https://github.com/velella-sh/ebb
+tags:
+  - typescript
+  - json
+  - open-data
+  - end-of-life
+  - supply-chain
+  - sbom
+upforgrabs:
+  name: good first issue
+  link: https://github.com/velella-sh/ebb/labels/good%20first%20issue

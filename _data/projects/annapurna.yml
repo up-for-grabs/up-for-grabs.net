@@ -1,0 +1,14 @@
+name: Annapurna
+desc: Offline-first Android family cookbook, 7-day meal planner, and hands-free kitchen assistant built in Java with Room, Material 3, and Media3 ExoPlayer. Starter tasks cover UI polish, localization, grocery sorting, and unit tests.
+site: https://github.com/ShashankS1011/Annapurna
+tags:
+  - android
+  - java
+  - material-design
+  - room-database
+  - offline-first
+  - i18n
+  - unit-tests
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ShashankS1011/Annapurna/labels/good%20first%20issue

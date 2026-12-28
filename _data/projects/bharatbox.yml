@@ -1,0 +1,12 @@
+name: BharatBox
+desc: Self-hosted personal cloud for files, photos, notes, reminders and spreadsheets with a Flutter companion.
+site: https://github.com/itspsr/bharatbox
+tags:
+  - typescript
+  - flutter
+  - self-hosted
+  - next.js
+  - dart
+upforgrabs:
+  name: good first issue
+  link: https://github.com/itspsr/bharatbox/labels/good%20first%20issue

@@ -1,0 +1,15 @@
+---
+name: BrigadeStack
+desc: Share project memory and handoffs between coding agents.
+site: https://github.com/escoffier-labs/brigadestack
+tags:
+- python
+- cli
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/escoffier-labs/brigadestack/labels/good%20first%20issue
+stats:
+  issue-count: 14
+  last-updated: '2026-12-21T11:48:34Z'
+  fork-count: 50

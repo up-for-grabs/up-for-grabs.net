@@ -1,0 +1,15 @@
+---
+name: overfit-audit
+desc: >-
+  How much of your best backtest is luck? Deflated Sharpe, PBO, Reality Check, SPA/StepM, look-ahead
+  checks and purged walk-forward in Python.
+site: https://github.com/javadzareei/overfit-audit
+tags:
+- python
+- backtesting
+- statistics
+- quant
+- overfitting
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/overfit-audit/labels/good%20first%20issue

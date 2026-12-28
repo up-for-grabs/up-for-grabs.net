@@ -1,0 +1,15 @@
+---
+name: coordledger
+desc: >-
+  A fail-closed "may I run this?" gate for AI agents and people sharing one machine, built on JSON
+  files in Git.
+site: https://github.com/javadzareei/coordledger
+tags:
+- python
+- ai-agents
+- coordination
+- git
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/coordledger/labels/good%20first%20issue

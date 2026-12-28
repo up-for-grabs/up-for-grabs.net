@@ -1,0 +1,16 @@
+---
+name: FlynnTools
+desc: >-
+  A free macOS app and command-line tool that checks an iPhone's battery, charging, storage and sensors, and
+  says "Not tested" instead of guessing. Some tasks need no code.
+site: https://github.com/YourGranpa849/FlynnTools
+tags:
+- swift
+- swiftui
+- macos
+- ios
+- python
+- diagnostics
+upforgrabs:
+  name: good first issue
+  link: https://github.com/YourGranpa849/FlynnTools/labels/good%20first%20issue

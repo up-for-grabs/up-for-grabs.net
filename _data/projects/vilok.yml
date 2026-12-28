@@ -1,0 +1,14 @@
+---
+name: ViLok
+desc: An experimental English-first programming language in Rust for beginners and AI-assisted coding.
+site: https://github.com/sazid63/ViLok
+tags:
+- rust
+- language
+- programming-language
+- interpreter
+- education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sazid63/ViLok/labels/good%20first%20issue
+

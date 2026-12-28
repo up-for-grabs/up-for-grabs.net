@@ -1,0 +1,10 @@
+name: MForce Enhanced Framework
+desc: Beginner-friendly documentation and Markdown link-check tasks for an open-source security project. No security testing is needed.
+site: https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/issues/383
+tags:
+  - documentation
+  - markdown
+  - ci
+upforgrabs:
+  name: good first issue
+  link: https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/issues/383

@@ -1,0 +1,13 @@
+---
+name: mid-call-messaging
+desc: >-
+  Example of sending SMS and WhatsApp links in the middle of a live voice call from a Sent Voice agent. TypeScript.
+site: https://github.com/sentdm-examples/mid-call-messaging
+tags:
+- typescript
+- sms
+- whatsapp
+- voice
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/mid-call-messaging/labels/help%20wanted

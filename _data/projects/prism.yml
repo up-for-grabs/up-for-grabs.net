@@ -1,0 +1,12 @@
+---
+name: Prism
+desc: Test multilingual interfaces for clipped text, keyboard navigation and accessibility issues.
+site: https://github.com/ThamaraiselvanS2005/prism
+tags:
+  - javascript
+  - accessibility
+  - localization
+  - playwright
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ThamaraiselvanS2005/prism/labels/good%20first%20issue

@@ -1,0 +1,17 @@
+---
+name: trustbutaudit
+desc: >-
+  Python CLI that finds leaked secrets, vulnerable packages and customer data going
+  into logs or AI prompts, before you ship. Wraps Gitleaks, Trivy and Bandit and adds
+  its own privacy checks for DPDP and GDPR.
+site: https://github.com/sudheerprince/trustbutaudit
+tags:
+- python
+- cli
+- security
+- privacy
+- ai
+- devsecops
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sudheerprince/trustbutaudit/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: auth-service-java
+desc: Self-hostable authentication service in Java and Spring Boot, with JWT access tokens, rotating refresh tokens and an optional Next.js portal
+site: https://github.com/tirth6851/auth-service-java
+tags:
+  - java
+  - spring-boot
+  - javascript
+  - nextjs
+  - authentication
+  - security
+upforgrabs:
+  name: good first issue
+  link: https://github.com/tirth6851/auth-service-java/labels/good%20first%20issue

@@ -1,0 +1,15 @@
+---
+name: reprojob
+desc: >-
+  Run a job, get a manifest that proves what ran: hashes of inputs, outputs and environment, with
+  optional offload to a free Kaggle kernel.
+site: https://github.com/javadzareei/reprojob
+tags:
+- python
+- reproducibility
+- provenance
+- cli
+- kaggle
+upforgrabs:
+  name: good first issue
+  link: https://github.com/javadzareei/reprojob/labels/good%20first%20issue

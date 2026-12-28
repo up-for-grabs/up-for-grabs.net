@@ -1,0 +1,17 @@
+---
+name: ReelKit Studio
+desc: >-
+  A free, local editor for vertical videos (Reels, Shorts, TikTok): cuts silences, adds word-by-word captions
+  with local Whisper and applies timestamped edits by text or voice. Each good first issue lists the steps.
+site: https://github.com/thedestructorrrr/reelkit-studio
+tags:
+- javascript
+- node.js
+- ffmpeg
+- whisper
+- video
+- mcp
+- claude-code
+upforgrabs:
+  name: good first issue
+  link: https://github.com/thedestructorrrr/reelkit-studio/labels/good%20first%20issue

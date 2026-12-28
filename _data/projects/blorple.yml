@@ -1,0 +1,13 @@
+name: Blorple
+desc: Free, open-source AI chat app for Android that runs language models on the phone or talks to your own Ollama or OpenAI-compatible server. Written in Flutter and Dart.
+site: https://github.com/blorpleapp/blorple
+tags:
+  - flutter
+  - dart
+  - android
+  - ai
+  - llm
+  - privacy
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blorpleapp/blorple/labels/good%20first%20issue

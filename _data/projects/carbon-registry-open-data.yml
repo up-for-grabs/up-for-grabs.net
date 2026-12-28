@@ -1,0 +1,12 @@
+name: carbon-registry-open-data
+desc: Open carbon credit issuance, retirement and project counts by registry and year (CC BY 4.0). Good first issues check published figures against the public Verra, Gold Standard, ACR and CAR registries; no coding needed.
+site: https://github.com/offsetmap/carbon-registry-open-data
+tags:
+  - open-data
+  - dataset
+  - climate
+  - data-quality
+  - csv
+upforgrabs:
+  name: good first issue
+  link: https://github.com/offsetmap/carbon-registry-open-data/labels/good%20first%20issue

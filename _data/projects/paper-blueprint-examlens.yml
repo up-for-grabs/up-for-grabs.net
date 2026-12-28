@@ -1,0 +1,12 @@
+name: Paper Blueprint / ExamLens
+desc: Offline educational tools for question-paper planning and answer-key score audits, with beginner-friendly testing and accessibility tasks.
+site: https://github.com/mitaliudani/paper-blueprint
+tags:
+  - javascript
+  - html
+  - css
+  - education
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/mitaliudani/paper-blueprint/labels/good%20first%20issue

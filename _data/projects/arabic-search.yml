@@ -1,0 +1,14 @@
+---
+name: arabic-search
+desc: Arabic-aware search for PostgreSQL, with matching JavaScript and Python helpers.
+site: https://github.com/Sherifelshryf/arabic-search
+tags:
+- postgresql
+- sql
+- arabic
+- search
+- python
+- typescript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Sherifelshryf/arabic-search/labels/good%20first%20issue

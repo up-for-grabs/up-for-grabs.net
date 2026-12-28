@@ -1,0 +1,12 @@
+name: snapvault
+desc: Share links, text and files from your phone and get clean Markdown notes in your own GitHub repository.
+site: https://github.com/bilalfarukozdemir/snapvault
+tags:
+  - python
+  - kotlin
+  - android
+  - markdown
+  - github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/bilalfarukozdemir/snapvault/labels/good%20first%20issue

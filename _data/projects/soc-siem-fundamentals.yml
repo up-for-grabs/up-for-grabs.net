@@ -1,0 +1,13 @@
+name: SOC & SIEM Fundamentals
+desc: Free vendor-neutral SOC training with 156 explained SIEM detection rules, MITRE ATT&CK mapping and 20 Sigma conversions.
+site: https://github.com/Mitigating-attack/soc-siem-fundamentals
+tags:
+  - security
+  - soc
+  - siem
+  - sigma
+  - detection-engineering
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Mitigating-attack/soc-siem-fundamentals/labels/good%20first%20issue

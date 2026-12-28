@@ -1,0 +1,26 @@
+name: BrainAPI
+desc: Memory and context layer for AI agents, built on a knowledge graph. Source-available under BUSL-1.1.
+site: https://github.com/Lumen-Labs/brainapi2
+tags:
+  - python
+  - typescript
+  - ai-agents
+  - ai-memory
+  - knowledge-graph
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Lumen-Labs/brainapi2/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+
+
+
+
+
+
+
+
+
+
+
+
+

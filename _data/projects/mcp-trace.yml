@@ -1,0 +1,14 @@
+name: mcp-trace
+desc: Zero-config CLI proxy, inspector, diff, and strict replay debugger for Model Context Protocol (MCP) JSON-RPC servers, written in TypeScript with a fast offline test suite.
+site: https://github.com/monchorox/mcp-trace
+tags:
+  - typescript
+  - node.js
+  - cli
+  - mcp
+  - debugging
+  - developer-tools
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/monchorox/mcp-trace/labels/good%20first%20issue

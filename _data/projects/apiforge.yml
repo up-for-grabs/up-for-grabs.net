@@ -1,0 +1,20 @@
+---
+name: ApiForge
+desc: Native Rust + egui desktop API client for REST, GraphQL, gRPC, WebSocket, Socket.IO, MQTT, SSE and SOAP - local-first, free, MIT.
+site: https://github.com/Zer-0ne/apiforge
+tags:
+- api-client
+- desktop
+- developer-tools
+- graphql
+- grpc
+- http-client
+- local-first
+- mqtt
+- postman-alternative
+- rest
+- rust
+- websocket
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Zer-0ne/apiforge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22

@@ -1,0 +1,12 @@
+name: rul-sqlite
+desc: Frame-first columnar analytics engine with a SQLite-compatible surface, WASM builds and an MCP server. Beginner tasks are curated under the good first issue label and maintainers actively review first-time contributors.
+site: https://github.com/AIKitLLC/rul-sqlite
+tags:
+  - rust
+  - sqlite
+  - database
+  - wasm
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AIKitLLC/rul-sqlite/labels/good%20first%20issue

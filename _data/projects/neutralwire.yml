@@ -1,0 +1,6 @@
+---
+name: NeutralWire
+desc: Free open-source news site that shows how left, centre and right outlets cover the same story side by side.
+site: https://github.com/rninej/NeutralWire
+tags: [nextjs, typescript, news, firebase]
+upforgrabs: {name: good first issue, link: "https://github.com/rninej/NeutralWire/labels/good%20first%20issue"}

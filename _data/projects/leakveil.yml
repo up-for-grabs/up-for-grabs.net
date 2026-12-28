@@ -6,7 +6,7 @@ desc: >-
 site: https://github.com/ZohaibAhmedOG/leakveil
 tags:
 - javascript
-- nodejs
+- node.js
 - security
 - cli
 - llm

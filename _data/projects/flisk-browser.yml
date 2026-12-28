@@ -1,0 +1,17 @@
+---
+name: Flisk Browser
+desc: >-
+  A light Mac browser with a reader that drops scripts, and an MCP server that lets AI agents read pages.
+  The app is in Swift. The reader and the MCP server are in TypeScript and run on Bun, no Mac needed.
+site: https://github.com/flisk-sh/browser
+tags:
+- swift
+- typescript
+- bun
+- macos
+- browser
+- mcp
+- ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/flisk-sh/browser/labels/good%20first%20issue

@@ -1,0 +1,12 @@
+name: AppTwin
+desc: A lightweight JavaScript toolkit for interactive synthetic-data web app demos, with local state, simulated roles, and offline-capable examples.
+site: https://github.com/Axiki/apptwin
+tags:
+  - javascript
+  - typescript
+  - web
+  - developer-tools
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Axiki/apptwin/labels/good%20first%20issue

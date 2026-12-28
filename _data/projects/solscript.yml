@@ -1,0 +1,13 @@
+---
+name: SolScript
+desc: Compiler from a subset of Solidity to Solana Anchor programs, written in Rust, with a language server and VS Code extension. Pre-1.0.
+site: https://github.com/cryptuon/solscript
+tags:
+- rust
+- compiler
+- solidity
+- solana
+- language-server
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cryptuon/solscript/labels/good%20first%20issue

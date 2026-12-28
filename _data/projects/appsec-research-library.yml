@@ -1,0 +1,13 @@
+name: AppSec Research Library
+desc: A searchable bibliography of application security research with BibTeX and JSON downloads.
+site: https://github.com/cyberazy/appsec-research-library
+tags:
+  - accessibility
+  - documentation
+  - javascript
+  - css
+  - python
+  - security
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cyberazy/appsec-research-library/labels/good%20first%20issue

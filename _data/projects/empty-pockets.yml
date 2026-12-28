@@ -1,0 +1,16 @@
+---
+name: Empty Pockets
+desc: >-
+  See the hidden data in your photos and documents, such as GPS positions, names and comments, and save a
+  clean copy. Runs only on your computer. Go, single binary, Windows and Linux.
+site: https://github.com/The-Pulse-Engine/Empty-Pockets
+tags:
+- go
+- privacy
+- security
+- cli
+- windows
+- linux
+upforgrabs:
+  name: good first issue
+  link: https://github.com/The-Pulse-Engine/Empty-Pockets/labels/good%20first%20issue

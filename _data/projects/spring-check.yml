@@ -1,0 +1,14 @@
+name: spring-check
+desc: Finds common beginner mistakes in Spring Boot projects (hardcoded secrets, open CORS, field injection, private @Transactional and more). Plain Java, no dependencies, runs as a GitHub Action. Each good first issue is one small rule with examples of what to find and what not to find.
+site: https://github.com/Siddardha-CH/spring-check
+tags:
+  - java
+  - spring-boot
+  - spring
+  - static-analysis
+  - linter
+  - security
+  - github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Siddardha-CH/spring-check/labels/good%20first%20issue

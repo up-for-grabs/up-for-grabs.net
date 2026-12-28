@@ -1,0 +1,16 @@
+---
+name: DM Trigger
+desc: >-
+  A self-hosted alternative to ManyChat. Someone comments a code word under an
+  Instagram post and gets your link in a direct message. It also works with
+  Telegram, Messenger, WhatsApp and a website chat.
+site: https://github.com/arcticloud/dmtrigger
+tags:
+- python
+- reactjs
+- chatbot
+- self-hosted
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/arcticloud/dmtrigger/labels/good%20first%20issue

@@ -1,0 +1,18 @@
+---
+name: DOMScrub
+desc: >-
+  Zero-dependency offline DOM PII and secret redactor, mathematical national-ID checksum validators,
+  lossless HAR and EXIF GPS metadata scrubber, smart-pagination PDF engine, and MV3 browser extension.
+site: https://domscrub.com
+tags:
+- javascript
+- typescript
+- privacy
+- security
+- browser-extension
+- playwright
+- github-actions
+- node.js
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gurseetsinghahuja/domscrub/labels/good%20first%20issue

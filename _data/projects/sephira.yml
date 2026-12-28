@@ -1,0 +1,15 @@
+name: Sephira
+desc: Local-first memory server for coding agents, with scopes, boundaries, and a hash-chained audit log.
+site: https://github.com/Allan-Ngugi-Nganga/sephira
+tags:
+- go
+- mcp
+- ai
+- memory
+- sqlite
+- local-first
+- agents
+- open-source
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Allan-Ngugi-Nganga/sephira/labels/good%20first%20issue

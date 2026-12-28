@@ -1,0 +1,11 @@
+name: Meridian
+desc: Receipts for deployed Solana programs, binding program ID, ELF hash and upgrade authority; a receipt goes stale on upgrade.
+site: https://github.com/meridian-network-33/meridian
+tags:
+  - solana
+  - rust
+  - python
+  - formal-verification
+upforgrabs:
+  name: up for grabs
+  link: https://github.com/meridian-network-33/meridian/labels/up%20for%20grabs

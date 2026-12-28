@@ -1,0 +1,15 @@
+---
+name: Blyx Programming Language
+desc: Open-source compiled programming language for numerical computing, machine learning, and native applications with a self-hosted x86-64 compiler, bytecode VM, and WebAssembly playground.
+site: https://www.blyx-lang.space/
+tags:
+  - blyx
+  - rust
+  - compilers
+  - programming-language
+  - webassembly
+  - machine-learning
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Rahulchaube1/blyxxxx/labels/good%20first%20issue

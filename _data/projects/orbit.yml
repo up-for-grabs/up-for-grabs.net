@@ -1,0 +1,13 @@
+name: Orbit
+desc: An open-source Windows productivity toolkit bringing everyday file utilities together, including file conversion, file information inspection, and EXIF metadata removal.
+site: https://tryorbitnow.vercel.app/
+tags:
+  - windows
+  - c#
+  - .net
+  - wpf
+  - productivity
+  - utilities
+upforgrabs:
+  name: up for grabs
+  link: https://github.com/bettercallsoham/orbit/labels/up%20for%20grabs

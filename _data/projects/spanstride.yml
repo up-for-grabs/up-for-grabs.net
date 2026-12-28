@@ -1,0 +1,13 @@
+---
+name: Spanstride
+desc: "Analyze outages, intersect schedules and compute availability budgets over time intervals in Blood."
+site: https://github.com/Bloodstride-Labs/spanstride
+tags:
+- blood
+- webassembly
+- javascript
+- intervals
+- monitoring
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/spanstride/labels/good%20first%20issue

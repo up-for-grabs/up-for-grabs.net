@@ -3,7 +3,7 @@ desc: NASA Space Apps project that tracks satellites and space debris in the bro
 site: https://github.com/Hadikashif456/orbit-mafia
 tags:
   - javascript
-  - react
+  - reactjs
   - nasa-space-apps
   - satellite-tracking
   - space

@@ -1,11 +1,17 @@
+---
 name: Developer Compatibility DB
-desc: Check Python wheel coverage for pinned targets and inspect Git trees for cross-platform checkout collisions.
+desc: >-
+  Check Python wheel coverage for pinned targets and inspect Git trees for cross-platform checkout collisions.
 site: https://github.com/Foxy9795/developer-compatibility-db
 tags:
-  - python
-  - packaging
-  - testing
-  - command-line
+- python
+- packaging
+- testing
+- command-line
 upforgrabs:
   name: good first issue
   link: https://github.com/Foxy9795/developer-compatibility-db/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-17T19:35:36Z'
+  fork-count: 1

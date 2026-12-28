@@ -1,7 +1,6 @@
 ---
 name: drive2git
-desc: >-
-  Back up every Google AI Studio chat to a GitHub branch, automatically, from your own Google account.
+desc: Back up every Google AI Studio chat to a GitHub branch, automatically, from your own Google account.
 site: https://github.com/javadzareei/drive2git
 tags:
 - javascript
@@ -12,3 +11,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/javadzareei/drive2git/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-24T14:19:32Z'
+  fork-count: 11

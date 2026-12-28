@@ -1,15 +1,22 @@
+---
 name: Proxy Workbench
-desc: Desktop app, CLI and local API that collects free proxies from public lists, checks each one against the site you need and serves the working ones through a rotating local gateway.
+desc: >-
+  Desktop app, CLI and local API that collects free proxies from public lists, checks each one against
+  the site you need and serves the working ones through a rotating local gateway.
 site: https://github.com/DavidVoitenko/proxy-workbench
 tags:
-  - python
-  - javascript
-  - desktop
-  - proxy
-  - networking
-  - docker
-  - documentation
-  - translation
+- python
+- javascript
+- desktop
+- proxy
+- networking
+- docker
+- documentation
+- translation
 upforgrabs:
   name: good first issue
   link: https://github.com/DavidVoitenko/proxy-workbench/labels/good%20first%20issue
+stats:
+  issue-count: 18
+  last-updated: '2026-12-28T09:35:10Z'
+  fork-count: 30

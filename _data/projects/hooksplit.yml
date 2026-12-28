@@ -1,8 +1,8 @@
 ---
 name: HookSplit
 desc: >-
-  Self-hosted inbound webhook gateway backed by SQLite WAL with raw-byte signature verification
-  (8 providers), SSRF-safe retries and DLQ, live localhost WebSocket tap, Web Inspector UI, and MCP server.
+  Self-hosted inbound webhook gateway backed by SQLite WAL with raw-byte signature verification (8 providers),
+  SSRF-safe retries and DLQ, live localhost WebSocket tap, Web Inspector UI, and MCP server.
 site: https://github.com/hossainbuilds/hooksplit
 tags:
 - python
@@ -15,3 +15,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/hossainbuilds/hooksplit/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-24T17:41:33Z'
+  fork-count: 2

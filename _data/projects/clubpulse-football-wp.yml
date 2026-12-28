@@ -1,11 +1,18 @@
+---
 name: ClubPulse Football
-desc: Trilingual (AR RTL / FR / EN) WordPress football plugin for standings, fixtures and results, with MySQL cache and live fallback
+desc: >-
+  Trilingual (AR RTL / FR / EN) WordPress football plugin for standings, fixtures and results, with MySQL
+  cache and live fallback
 site: https://github.com/ABOURAYAN2019/clubpulse-football-wp
 tags:
-  - php
-  - wordpress
-  - javascript
-  - css
+- php
+- wordpress
+- javascript
+- css
 upforgrabs:
   name: good first issue
   link: https://github.com/ABOURAYAN2019/clubpulse-football-wp/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-26T21:51:55Z'
+  fork-count: 0

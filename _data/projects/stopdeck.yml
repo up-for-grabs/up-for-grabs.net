@@ -1,11 +1,16 @@
+---
 name: Stopdeck
 desc: Check text contrast over gradients and photos, preview overlays, and export CSS in a browser.
 site: https://github.com/tohar241/stopdeck
 tags:
-  - javascript
-  - css
-  - accessibility
-  - design
+- javascript
+- css
+- accessibility
+- design
 upforgrabs:
   name: good first issue
   link: https://github.com/tohar241/stopdeck/labels/good%20first%20issue
+stats:
+  issue-count: 16
+  last-updated: '2026-12-26T06:17:56Z'
+  fork-count: 10

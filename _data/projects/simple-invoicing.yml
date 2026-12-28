@@ -1,16 +1,22 @@
+---
 name: Simple Invoicing
-desc: Free, open-source GST billing and invoicing app for Indian small businesses (FastAPI, React, Postgres, Docker).
+desc: >-
+  Free, open-source GST billing and invoicing app for Indian small businesses (FastAPI, React, Postgres,
+  Docker).
 site: https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software
 tags:
-  - python
-  - fastapi
-  - reactjs
-  - typescript
-  - postgresql
-  - docker
-  - invoicing
-  - india
+- python
+- fastapi
+- reactjs
+- typescript
+- postgresql
+- docker
+- invoicing
+- india
 upforgrabs:
   name: good first issue
   link: https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/labels/good%20first%20issue
-
+stats:
+  issue-count: 8
+  last-updated: '2026-12-28T13:21:28Z'
+  fork-count: 224

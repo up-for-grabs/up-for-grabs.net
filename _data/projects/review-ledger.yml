@@ -1,8 +1,8 @@
 ---
 name: review-ledger
 desc: >-
-  Two LLMs review your code and one checks the other's findings; you read only the disagreements and
-  open questions. Reviews are stored in Git with SHA-256 hashes.
+  Two LLMs review your code and one checks the other's findings; you read only the disagreements and open
+  questions. Reviews are stored in Git with SHA-256 hashes.
 site: https://github.com/javadzareei/review-ledger
 tags:
 - python
@@ -13,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/javadzareei/review-ledger/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-21T21:13:39Z'
+  fork-count: 22

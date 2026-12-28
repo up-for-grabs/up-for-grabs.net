@@ -1,16 +1,19 @@
 ---
 name: RedactDiff
 desc: >-
-  Compare two PII detectors on labeled examples and see which cases a rule
-  change breaks. Try eight synthetic tickets in a browser, then contribute
-  Python tests or improve the JavaScript playground.
+  Compare two PII detectors on labeled examples and see which cases a rule change breaks. Try eight synthetic
+  tickets in a browser, then contribute Python tests or improve the JavaScript playground.
 site: https://github.com/hajw1215-sketch/pii-guardrail-evals
 tags:
-  - python
-  - javascript
-  - testing
-  - regex
-  - privacy
+- python
+- javascript
+- testing
+- regex
+- privacy
 upforgrabs:
   name: good first issue
   link: https://github.com/hajw1215-sketch/pii-guardrail-evals/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-17T02:01:33Z'
+  fork-count: 2

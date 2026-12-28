@@ -3,11 +3,15 @@ name: WinHarbor
 desc: Open Linux files in Windows apps with Wine and launch a set of documents from one desktop shortcut.
 site: https://github.com/AtsukiMC/WinHarbor
 tags:
-  - python
-  - gtk
-  - linux
-  - wine
-  - desktop
+- python
+- gtk
+- linux
+- wine
+- desktop
 upforgrabs:
   name: good first issue
   link: https://github.com/AtsukiMC/WinHarbor/labels/good%20first%20issue
+stats:
+  issue-count: 13
+  last-updated: '2026-12-28T02:30:10Z'
+  fork-count: 16

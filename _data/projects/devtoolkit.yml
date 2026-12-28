@@ -1,13 +1,18 @@
+---
 name: DevToolkit
 desc: A free, privacy-first collection of browser-based developer tools built with React and TypeScript.
 site: https://dev-toolkit-wine.vercel.app/
 tags:
-  - reactjs
-  - typescript
-  - javascript
-  - vite
-  - tailwindcss
-  - developer-tools
+- reactjs
+- typescript
+- javascript
+- vite
+- tailwindcss
+- developer-tools
 upforgrabs:
   name: good first issue
   link: https://github.com/faizan200991/dev-toolkit/labels/good%20first%20issue
+stats:
+  issue-count: 6
+  last-updated: '2026-12-21T04:34:30Z'
+  fork-count: 5

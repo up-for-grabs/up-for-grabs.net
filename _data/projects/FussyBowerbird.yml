@@ -1,5 +1,7 @@
+---
 name: FussyBowerbird
-desc: An agent skill and Rust command-line tool that renders blog covers and refuses cut-off text and repeats.
+desc: >-
+  An agent skill and Rust command-line tool that renders blog covers and refuses cut-off text and repeats.
 site: https://github.com/NDcompany/FussyBowerbird
 tags:
 - rust
@@ -10,3 +12,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/NDcompany/FussyBowerbird/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-27T01:22:31Z'
+  fork-count: 1

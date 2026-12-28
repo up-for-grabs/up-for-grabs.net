@@ -1,6 +1,8 @@
 ---
 name: XOS Core
-desc: A Python library for handing tasks between coding agents and checking test reports with an independent rerun.
+desc: >-
+  A Python library for handing tasks between coding agents and checking test reports with an independent
+  rerun.
 site: https://github.com/xxminz-x/xos-core
 tags:
 - python
@@ -11,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/xxminz-x/xos-core/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-15T15:07:40Z'
+  fork-count: 0

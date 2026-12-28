@@ -1,12 +1,19 @@
+---
 name: 4P3X PreFlight™
-desc: Compare release ZIPs, spot missing files and check offline readiness in a browser or from the command line.
+desc: >-
+  Compare release ZIPs, spot missing files and check offline readiness in a browser or from the command
+  line.
 site: https://github.com/kyzelkreates/4P3X-PreFlight
 tags:
-  - javascript
-  - node.js
-  - accessibility
-  - developer-tools
-  - testing
+- javascript
+- node.js
+- accessibility
+- developer-tools
+- testing
 upforgrabs:
   name: good first issue
   link: https://github.com/kyzelkreates/4P3X-PreFlight/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-21T00:46:37Z'
+  fork-count: 1

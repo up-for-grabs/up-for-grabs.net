@@ -1,15 +1,22 @@
+---
 name: sql-rewrite-scorecard
-desc: Lean 4-verified SQL three-valued logic (NULL) rewrite checker and schema gate for SQLite, PostgreSQL, and MySQL.
+desc: >-
+  Lean 4-verified SQL three-valued logic (NULL) rewrite checker and schema gate for SQLite, PostgreSQL,
+  and MySQL.
 site: https://github.com/zuhalsicim/sql-rewrite-scorecard
 tags:
-  - python
-  - sql
-  - postgresql
-  - sqlite
-  - mysql
-  - formal-verification
-  - static-analysis
-  - linter
+- python
+- sql
+- postgresql
+- sqlite
+- mysql
+- formal-verification
+- static-analysis
+- linter
 upforgrabs:
   name: good first issue
   link: https://github.com/zuhalsicim/sql-rewrite-scorecard/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-28T13:18:15Z'
+  fork-count: 33

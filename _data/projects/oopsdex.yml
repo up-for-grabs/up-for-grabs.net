@@ -1,13 +1,20 @@
+---
 name: Oopsdex
-desc: Paste an error, get the cause and the fix. A handbook of errors and security checks where each entry is one small text file.
+desc: >-
+  Paste an error, get the cause and the fix. A handbook of errors and security checks where each entry
+  is one small text file.
 site: https://github.com/ultradevx/oopsdex
 tags:
-  - go
-  - cli
-  - errors
-  - debugging
-  - security
-  - documentation
+- go
+- cli
+- errors
+- debugging
+- security
+- documentation
 upforgrabs:
   name: good first issue
   link: https://github.com/ultradevx/oopsdex/labels/good%20first%20issue
+stats:
+  issue-count: 287
+  last-updated: '2026-12-28T03:52:23Z'
+  fork-count: 23

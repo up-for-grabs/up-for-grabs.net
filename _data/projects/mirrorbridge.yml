@@ -1,6 +1,8 @@
 ---
 name: MirrorBridge
-desc: Lightweight (~4 MB) PC screen, headset audio & live caption bridge for Gemini Live, ChatGPT Voice, and mobile AI apps (Windows, macOS, Android & iOS).
+desc: >-
+  Lightweight (~4 MB) PC screen, headset audio & live caption bridge for Gemini Live, ChatGPT Voice, and
+  mobile AI apps (Windows, macOS, Android & iOS).
 site: https://github.com/Git-Aarya/MirrorBridge
 tags:
 - rust
@@ -16,3 +18,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/Git-Aarya/MirrorBridge/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-26T22:36:32Z'
+  fork-count: 1

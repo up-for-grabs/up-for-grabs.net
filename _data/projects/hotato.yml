@@ -1,7 +1,8 @@
+---
 name: Hotato
 desc: >-
-  Command-line tool that finds where a voice agent talks over the caller, or leaves dead air, in a call recording
-  and turns that moment into a regression test. Runs on your own computer.
+  Command-line tool that finds where a voice agent talks over the caller, or leaves dead air, in a call
+  recording and turns that moment into a regression test. Runs on your own computer.
 site: https://github.com/attenlabs/hotato
 tags:
 - python
@@ -14,3 +15,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/attenlabs/hotato/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-23T20:09:18Z'
+  fork-count: 209

@@ -1,6 +1,8 @@
 ---
 name: PolyBot
-desc: Open-source Python framework for AI-agent trading on prediction markets (Polymarket data, paper trading by default, a guarded MCP server). Alpha.
+desc: >-
+  Open-source Python framework for AI-agent trading on prediction markets (Polymarket data, paper trading
+  by default, a guarded MCP server). Alpha.
 site: https://github.com/cryptuon/polybot
 tags:
 - python
@@ -11,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/cryptuon/polybot/labels/good%20first%20issue
+stats:
+  issue-count: 15
+  last-updated: '2026-12-25T02:20:41Z'
+  fork-count: 29

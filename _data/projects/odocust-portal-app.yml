@@ -1,8 +1,8 @@
 ---
 name: ODOCUST Academic Portal Monitor
 desc: >-
-  Autonomous academic portal monitor, GPA and final-exam simulator, deadline reminder engine,
-  and FastAPI dashboard with 100% offline-testable Python modules.
+  Autonomous academic portal monitor, GPA and final-exam simulator, deadline reminder engine, and FastAPI
+  dashboard with 100% offline-testable Python modules.
 site: https://github.com/haseeb786-code/portal-app
 tags:
 - python
@@ -14,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/haseeb786-code/portal-app/labels/good%20first%20issue
+stats:
+  issue-count: 13
+  last-updated: '2026-12-27T04:29:46Z'
+  fork-count: 45

@@ -1,6 +1,8 @@
 ---
 name: Python Price Drop Alerts
-desc: Price-drop and back-in-stock email alerts in Python, run on a GitHub Actions schedule, with a local price-history dashboard
+desc: >-
+  Price-drop and back-in-stock email alerts in Python, run on a GitHub Actions schedule, with a local
+  price-history dashboard
 site: https://github.com/manishgupta412/python-price-drop-alerts
 tags:
 - python
@@ -10,3 +12,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/manishgupta412/python-price-drop-alerts/labels/good%20first%20issue
+stats:
+  issue-count: 9
+  last-updated: '2026-10-25T10:03:34Z'
+  fork-count: 0

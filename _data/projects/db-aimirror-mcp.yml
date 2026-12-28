@@ -1,6 +1,8 @@
 ---
 name: DB AI Mirror
-desc: Watch AI agents work in your database, live in 3D. An MCP server for PostgreSQL, MySQL, MariaDB and SQLite.
+desc: >-
+  Watch AI agents work in your database, live in 3D. An MCP server for PostgreSQL, MySQL, MariaDB and
+  SQLite.
 site: https://github.com/scalingwolf/db-aimirror-mcp
 tags:
 - javascript
@@ -12,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/scalingwolf/db-aimirror-mcp/labels/good%20first%20issue
+stats:
+  issue-count: 60
+  last-updated: '2026-12-27T07:59:42Z'
+  fork-count: 22

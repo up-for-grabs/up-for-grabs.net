@@ -1,12 +1,19 @@
+---
 name: Local Writing Studio
-desc: A Windows desktop app for drafting and reviewing chapters with local Ollama models and English and Spanish controls.
+desc: >-
+  A Windows desktop app for drafting and reviewing chapters with local Ollama models and English and Spanish
+  controls.
 site: https://github.com/FUNDSEARCHPRO/local-writing-studio
 tags:
-  - python
-  - tkinter
-  - ollama
-  - windows
-  - accessibility
+- python
+- tkinter
+- ollama
+- windows
+- accessibility
 upforgrabs:
   name: good first issue
   link: https://github.com/FUNDSEARCHPRO/local-writing-studio/labels/good%20first%20issue
+stats:
+  issue-count: 33
+  last-updated: '2026-12-27T20:08:52Z'
+  fork-count: 11

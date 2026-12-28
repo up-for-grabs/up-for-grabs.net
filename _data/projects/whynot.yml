@@ -1,14 +1,21 @@
+---
 name: whynot
-desc: A command-line tool that finds out why a command works in your terminal but fails in cron or CI, and proves it.
+desc: >-
+  A command-line tool that finds out why a command works in your terminal but fails in cron or CI, and
+  proves it.
 site: https://github.com/thecodeworm/whynot
 tags:
-  - go
-  - cli
-  - cron
-  - ci
-  - debugging
-  - github-actions
-  - developer-tools
+- go
+- cli
+- cron
+- ci
+- debugging
+- github-actions
+- developer-tools
 upforgrabs:
   name: good first issue
   link: https://github.com/thecodeworm/whynot/labels/good%20first%20issue
+stats:
+  issue-count: 7
+  last-updated: '2026-12-28T12:27:48Z'
+  fork-count: 13

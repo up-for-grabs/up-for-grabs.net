@@ -1,14 +1,21 @@
+---
 name: Predict-then-Compile
-desc: Auditable, explainable guardrails for AI agents. A deterministic policy compiler turns a predicted risk record and a versioned YAML policy into an intervention and the rules that fired.
+desc: >-
+  Auditable, explainable guardrails for AI agents. A deterministic policy compiler turns a predicted risk
+  record and a versioned YAML policy into an intervention and the rules that fired.
 site: https://github.com/sudheervallandas/predict-then-compile
 tags:
-  - python
-  - ai
-  - llm
-  - ai-agents
-  - mcp
-  - yaml
-  - cli
+- python
+- ai
+- llm
+- ai-agents
+- mcp
+- yaml
+- cli
 upforgrabs:
   name: good first issue
   link: https://github.com/sudheervallandas/predict-then-compile/labels/good%20first%20issue
+stats:
+  issue-count: 6
+  last-updated: '2026-12-28T02:02:25Z'
+  fork-count: 38

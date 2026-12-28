@@ -1,6 +1,6 @@
 ---
 name: Docstride
-desc: "Write editable Word documents with headings, tables and page breaks from plain text."
+desc: Write editable Word documents with headings, tables and page breaks from plain text.
 site: https://github.com/Bloodstride-Labs/docstride
 tags:
 - blood
@@ -12,3 +12,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/Bloodstride-Labs/docstride/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-28T09:46:19Z'
+  fork-count: 2

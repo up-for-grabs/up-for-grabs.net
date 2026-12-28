@@ -1,8 +1,8 @@
 ---
 name: Flisk Platform
 desc: >-
-  A web console where developers put an app online, then add analytics, AI and checks. A React app
-  and a Cloudflare Worker, written in TypeScript and JavaScript.
+  A web console where developers put an app online, then add analytics, AI and checks. A React app and
+  a Cloudflare Worker, written in TypeScript and JavaScript.
 site: https://github.com/flisk-sh/platform
 tags:
 - typescript
@@ -14,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/flisk-sh/platform/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-28T08:55:31Z'
+  fork-count: 1

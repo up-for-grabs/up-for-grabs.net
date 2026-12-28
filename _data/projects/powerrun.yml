@@ -1,10 +1,17 @@
+---
 name: PowerRun
-desc: How long will a portable power station run your device? A zero-dependency runtime engine with verified station and device data.
+desc: >-
+  How long will a portable power station run your device? A zero-dependency runtime engine with verified
+  station and device data.
 site: https://github.com/zazikhan/powerrun
 tags:
-  - javascript
-  - energy
-  - calculator
+- javascript
+- energy
+- calculator
 upforgrabs:
   name: good first issue
   link: https://github.com/zazikhan/powerrun/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-23T14:35:50Z'
+  fork-count: 4

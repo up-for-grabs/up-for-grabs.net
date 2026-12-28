@@ -1,8 +1,9 @@
 ---
 name: Vint
 desc: >-
-  Vint, the small language model of the tcpcat network scanner, is being rebuilt on answers written by people.
-  Each good first issue is one networking or security question: answer it in your own words, in English or French, from the browser.
+  Vint, the small language model of the tcpcat network scanner, is being rebuilt on answers written by
+  people. Each good first issue is one networking or security question: answer it in your own words, in
+  English or French, from the browser.
 site: https://github.com/NycolazSec/vint
 tags:
 - networking
@@ -13,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/NycolazSec/vint/labels/good%20first%20issue
+stats:
+  issue-count: 119
+  last-updated: '2026-12-28T08:28:56Z'
+  fork-count: 5

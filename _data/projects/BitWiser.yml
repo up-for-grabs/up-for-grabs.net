@@ -1,6 +1,7 @@
 ---
 name: BitWiser
-desc: Compress local GGUF and Ollama models with llama.cpp and compare their answers in a React playground.
+desc: >-
+  Compress local GGUF and Ollama models with llama.cpp and compare their answers in a React playground.
 site: https://github.com/modelpath-dev/Bitwiser-1q1
 tags:
 - python
@@ -11,3 +12,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/modelpath-dev/Bitwiser-1q1/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-26T08:54:16Z'
+  fork-count: 6

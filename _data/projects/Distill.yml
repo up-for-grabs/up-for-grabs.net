@@ -1,0 +1,12 @@
+name: Distill
+desc: Trains a small local model on the coding chores you keep sending to Claude or GPT
+site: https://github.com/modelpath-dev/Distill
+tags:
+  - python
+  - cli
+  - llm
+  - machine-learning
+  - fine-tuning
+upforgrabs:
+  name: good first issue
+  link: https://github.com/modelpath-dev/Distill/labels/good%20first%20issue

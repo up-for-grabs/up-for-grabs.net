@@ -1,0 +1,15 @@
+name: whatis.nvim
+desc: >-
+  Says what magic numbers, unix times, cron schedules, exit codes and error messages mean, in neovim, kubectl
+  and the terminal. Most of what it knows is in tables, so a first change can be a few lines of text.
+site: https://github.com/Cole-Godfrey/whatis.nvim
+tags:
+  - lua
+  - neovim
+  - vim
+  - kubernetes
+  - cli
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Cole-Godfrey/whatis.nvim/labels/good%20first%20issue

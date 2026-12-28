@@ -1,0 +1,17 @@
+---
+name: Heffy
+desc: >-
+  An open-source voice and screen assistant for Windows. You say what you want
+  and it clicks and types in your apps. Adding phrases in your language needs
+  no code.
+site: https://github.com/arcticloud/heffy
+tags:
+- python
+- rust
+- windows
+- accessibility
+- voice-assistant
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/arcticloud/heffy/labels/good%20first%20issue

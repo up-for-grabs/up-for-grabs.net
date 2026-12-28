@@ -1,0 +1,11 @@
+name: Guizo
+desc: Unofficial, experimental fork of Rattle, a Rust-like language with machine-checked proofs. Not audited, not affiliated with Anthropic. Some tasks are ordinary Rust programs that need no proof and can be written in a browser.
+site: https://guizo-lang.org
+tags:
+  - rust
+  - compiler
+  - formal-verification
+  - programming-language
+upforgrabs:
+  name: good first issue
+  link: https://github.com/cfigueiroa/guizo/labels/good%20first%20issue

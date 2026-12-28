@@ -1,0 +1,13 @@
+name: ShoutingToad
+desc: A free SEO spider, a desktop app and command-line crawler that checks websites for SEO and accessibility problems.
+site: https://ndcompany.in/open-source/shoutingtoad
+tags:
+- rust
+- seo
+- crawler
+- desktop
+- accessibility
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/NDcompany/ShoutingToad/labels/good%20first%20issue

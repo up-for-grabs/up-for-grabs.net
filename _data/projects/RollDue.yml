@@ -1,0 +1,12 @@
+---
+name: RollDue
+desc: Plan group photos around departure times and track who has each photo with an offline event checklist.
+site: https://github.com/ThamaraiselvanS2005/RollDue
+tags:
+  - javascript
+  - pwa
+  - offline-first
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ThamaraiselvanS2005/RollDue/labels/good%20first%20issue

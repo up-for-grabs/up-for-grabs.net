@@ -1,0 +1,13 @@
+name: FluxStats
+desc: Build SVG cards, badges and charts for GitHub READMEs. Try a first contribution with local sample data and no API token.
+site: https://github.com/zSnowww/FluxStats
+tags:
+  - typescript
+  - javascript
+  - svg
+  - accessibility
+  - bun
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/zSnowww/FluxStats/labels/good%20first%20issue

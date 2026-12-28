@@ -1,0 +1,13 @@
+---
+name: PDF2Study
+desc: Turn selectable PDF text into flashcards and quizzes locally in a browser. Review each card against its source page before export.
+site: https://github.com/uhfra/PDF2Study
+tags:
+- javascript
+- education
+- pdf
+- accessibility
+- flashcards
+upforgrabs:
+  name: good first issue
+  link: https://github.com/uhfra/PDF2Study/labels/good%20first%20issue

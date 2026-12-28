@@ -1,0 +1,13 @@
+name: Proven
+desc: An open-source API framework for coding agents, built on Rattle. People approve the rules, and an agent writes the handlers and proofs. Newcomers can help with documentation, examples and testing the guides.
+site: https://github.com/proven-api/Proven
+tags:
+- api
+- web-framework
+- formal-verification
+- ai
+- command-line
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/proven-api/Proven/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: Aikya
+desc: Run a company of AI agents in your own 3D office
+site: https://github.com/ronitrai27/Company_Of_AI
+tags:
+  - typescript
+  - react
+  - threejs
+  - python
+  - rust
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ronitrai27/Company_Of_AI/labels/good%20first%20issue

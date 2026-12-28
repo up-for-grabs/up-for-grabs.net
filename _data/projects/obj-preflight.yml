@@ -1,0 +1,12 @@
+name: OBJ Preflight
+desc: Check Wavefront OBJ files and folders for broken faces and triangle budgets with a local Python CLI and JSON reports.
+site: https://github.com/maisamakife1-ai/obj-preflight
+tags:
+  - python
+  - blender
+  - 3d
+  - game-development
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/maisamakife1-ai/obj-preflight/labels/good%20first%20issue

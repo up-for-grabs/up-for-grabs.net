@@ -1,7 +1,8 @@
 ---
 name: AgentShield
 desc: >-
-  Enterprise runtime security firewall and governance layer for autonomous AI agents, LLMs, and MCP tools with real-time DLP, zero-trust gating, and audit logging.
+  Enterprise runtime security firewall and governance layer for autonomous AI agents, LLMs, and MCP tools
+  with real-time DLP, zero-trust gating, and audit logging.
 site: https://ritualdev.in/agentshield
 tags:
 - security
@@ -12,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/RitualDev-Lab/AgentShield/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-11-18T05:17:01Z'
+  fork-count: 6

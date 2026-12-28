@@ -1,0 +1,11 @@
+name: agent-toolbelt
+desc: Reusable skill files and project instructions for coding agents, with a Python validator.
+site: https://github.com/metraflaxtech-png/agent-toolbelt
+tags:
+  - python
+  - developer-tools
+  - markdown
+  - ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/metraflaxtech-png/agent-toolbelt/labels/good%20first%20issue

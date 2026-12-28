@@ -3,15 +3,19 @@ name: HEMA
 desc: Real-time open-source community blood donor finder built with React 19 and Vite 7.
 site: https://github.com/TheVicky1/Hema
 tags:
-  - reactjs
-  - javascript
-  - vite
-  - css
-  - frontend
-  - accessibility
-  - web
-  - beginner-friendly
-  - good-first-issue
+- reactjs
+- javascript
+- vite
+- css
+- frontend
+- accessibility
+- web
+- beginner-friendly
+- good-first-issue
 upforgrabs:
   name: good first issue
   link: https://github.com/TheVicky1/Hema/labels/good%20first%20issue
+stats:
+  issue-count: 19
+  last-updated: '2026-12-20T17:34:17Z'
+  fork-count: 36

@@ -1,0 +1,12 @@
+name: CrabbyFiles
+desc: A suite of 19 desktop apps (file explorer, browser, mail, PDF, terminal, and more) in pure Rust with its own UI engine, no webview and no telemetry. AI-assisted development is disclosed, and LLM-assisted contributors are explicitly welcome and credited.
+site: https://crabbyfiles.com
+tags:
+  - rust
+  - desktop
+  - file-manager
+  - cross-platform
+  - gui
+upforgrabs:
+  name: good first issue
+  link: https://github.com/crabbyfiles/crabbyfiles/labels/good%20first%20issue

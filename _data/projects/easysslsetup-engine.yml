@@ -1,5 +1,8 @@
+---
 name: EasySSLSetup-Engine
-desc: Experimental open-source PHP engine for free Let's Encrypt SSL automation on cPanel-style shared hosting — unfinished, seeking developers to continue it
+desc: >-
+  Experimental open-source PHP engine for free Let's Encrypt SSL automation on cPanel-style shared hosting
+  — unfinished, seeking developers to continue it
 site: https://github.com/mrosenthal9127-glitch/EasySSLSetup-Engine
 tags:
 - php
@@ -10,3 +13,7 @@ tags:
 upforgrabs:
   name: help wanted
   link: https://github.com/mrosenthal9127-glitch/EasySSLSetup-Engine/labels/help%20wanted
+stats:
+  issue-count: 1
+  last-updated: '2026-11-21T23:54:22Z'
+  fork-count: 0

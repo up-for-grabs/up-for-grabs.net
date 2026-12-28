@@ -1,0 +1,15 @@
+---
+name: pump.fun Sniper Alerts
+desc: >-
+  pump.fun sniper alerts: get pinged the second a dev with a winning record launches a new coin (past graduations, graduation rate, dev buy). Alerts only, you decide what to buy. memecoinapi.com
+site: https://github.com/blixtrade/pumpfun-sniper-alerts
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-sniper-alerts/labels/good%20first%20issue

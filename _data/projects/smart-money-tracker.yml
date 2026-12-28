@@ -1,0 +1,15 @@
+---
+name: Smart Money Tracker
+desc: >-
+  Smart money tracker for Solana memecoins: follow any wallets and see every pump.fun and memecoin buy and sell they make, live in your terminal. Copy-trading signals without a browser. memecoinapi.com
+site: https://github.com/blixtrade/smart-money-tracker
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/smart-money-tracker/labels/good%20first%20issue

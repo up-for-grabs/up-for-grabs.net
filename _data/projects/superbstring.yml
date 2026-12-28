@@ -1,0 +1,13 @@
+name: superbstring
+desc: Zero-dependency TypeScript library that prepares text for AI and search, with token-aware chunking, HTML and Markdown cleanup, and JSON extraction.
+site: https://github.com/sharjeelfaiq/superbstring
+tags:
+  - javascript
+  - typescript
+  - node.js
+  - ai
+  - llm
+  - text-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sharjeelfaiq/superbstring/labels/good%20first%20issue

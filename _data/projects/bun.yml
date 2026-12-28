@@ -1,0 +1,16 @@
+---
+name: Bun
+desc: >-
+  An all-in-one JavaScript and TypeScript runtime, bundler, test runner, and package manager built
+  with Zig and JavaScriptCore.
+site: https://bun.com
+tags:
+- javascript
+- typescript
+- runtime
+- bundler
+- zig
+- package-manager
+upforgrabs:
+  name: good first issue
+  link: https://github.com/oven-sh/bun/labels/good%20first%20issue

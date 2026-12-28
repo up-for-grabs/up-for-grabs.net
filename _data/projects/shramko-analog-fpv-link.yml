@@ -1,0 +1,19 @@
+---
+name: Shramko Analog FPV Link
+desc: >-
+  Open research and software for viewing analog 5.8 GHz FPV video on DJI Goggles 3, built in the open with
+  AI coding agents. Newcomer tasks include translating the pilot pages, checking links, native-speaker
+  reviews and reporting your goggles' firmware and analog gear.
+site: https://github.com/AndriiShramko/shramko-analog-fpv-link
+tags:
+- c
+- python
+- fpv
+- drones
+- dji
+- analog-video
+- documentation
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/AndriiShramko/shramko-analog-fpv-link/labels/good%20first%20issue

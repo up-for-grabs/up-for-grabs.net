@@ -1,0 +1,19 @@
+---
+name: Hyperliquid MCP Server
+desc: >-
+  Zero-dependency, zero-API-key Hyperliquid CLI & MCP server for Claude, Cursor, and Windsurf: live perp markets, funding APR scanner, L2 order book depth, whale positions, PnL, fills & spot balances.
+site: https://github.com/blixtrade/hyperliquid-mcp
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+- mcp
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/hyperliquid-mcp/labels/good%20first%20issue

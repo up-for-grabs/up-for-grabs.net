@@ -1,0 +1,16 @@
+---
+name: pump.fun Discord Alerts
+desc: >-
+  pump.fun Discord alerts: post every new launch or graduation (bonding curve completed, now on PumpSwap) to a Discord channel through a webhook, with filters. Zero dependencies. memecoinapi.com
+site: https://github.com/blixtrade/pumpfun-discord-alerts
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+- discord
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-discord-alerts/labels/good%20first%20issue

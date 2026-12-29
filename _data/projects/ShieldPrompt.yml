@@ -1,0 +1,17 @@
+---
+name: ShieldPrompt
+desc: Masks personal data in LLM prompts and restores it in the reply
+site: https://github.com/modelpath-dev/ShieldPrompt
+tags:
+- python
+- cli
+- llm
+- privacy
+- security
+upforgrabs:
+  name: good first issue
+  link: https://github.com/modelpath-dev/ShieldPrompt/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-26T21:01:01Z'
+  fork-count: 10

@@ -1,0 +1,17 @@
+---
+name: textdistance-rs
+desc: Rust port of textdistance with 43 string similarity algorithms and a CLI.
+site: https://github.com/hemv-857/textdistance-rs
+tags:
+- rust
+- string-similarity
+- algorithm
+- cli
+- textdistance
+upforgrabs:
+  name: good first issue
+  link: https://github.com/hemv-857/textdistance-rs/labels/good%20first%20issue
+stats:
+  issue-count: 13
+  last-updated: '2026-12-28T09:02:23Z'
+  fork-count: 2

@@ -1,7 +1,7 @@
 ---
 name: test.io
 desc: Socket.io online test tool
-site: http://io-tester.herokuapp.com/
+site: https://github.com/yavrumian/test.io
 tags:
 - socket.io
 - test
@@ -12,4 +12,4 @@ upforgrabs:
 stats:
   issue-count: 1
   last-updated: '2025-10-10T07:26:49Z'
-  fork-count: 4
+  fork-count: 3

@@ -24,6 +24,6 @@ upforgrabs:
   name: help wanted
   link: https://github.com/open-telemetry/opentelemetry-collector-contrib/labels/help%20wanted
 stats:
-  issue-count: 80
-  last-updated: '2026-03-01T17:34:45Z'
-  fork-count: 3389
+  issue-count: 31
+  last-updated: '2026-12-28T05:17:49Z'
+  fork-count: 4285

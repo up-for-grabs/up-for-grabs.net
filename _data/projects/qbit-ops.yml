@@ -1,0 +1,21 @@
+---
+name: qbit-ops
+desc: >-
+  A qBittorrent CLI and TUI that previews every bulk change before applying it: inspect, diagnose and
+  automate a large library safely.
+site: https://github.com/LECOQQ/qbit-ops
+tags:
+- python
+- cli
+- tui
+- textual
+- qbittorrent
+- bittorrent
+- self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/LECOQQ/qbit-ops/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-24T01:04:51Z'
+  fork-count: 6

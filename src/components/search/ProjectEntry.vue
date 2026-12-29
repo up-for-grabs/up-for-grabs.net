@@ -87,6 +87,19 @@ const issueLabelLink = getIssueLabelLink(project.upforgrabs.link);
   padding: 0.3em;
 }
 
+[data-theme-preference='dark'] .project {
+  background: var(--databox-bg);
+}
+
+[data-theme-preference='dark'] .project .title a {
+  color: var(--heading-color);
+}
+
+[data-theme-preference='dark'] .project .tags li {
+  background: var(--abs);
+  border-color: var(--container-border-alt);
+}
+
 .label {
   color: rgb(255, 255, 255);
   background: #4c6c73;
@@ -125,9 +138,9 @@ const issueLabelLink = getIssueLabelLink(project.upforgrabs.link);
       </div>
     </div>
 
-    <div class="description" x-if="project.desc">{{ project.desc }}</div>
+    <div class="description" v-if="project.desc">{{ project.desc }}</div>
 
-    <ul class="tags" x-if="project.tags" aria-label="project tags">
+    <ul class="tags" v-if="project.tags" aria-label="project tags">
       <li v-for="tag in project.tags" v-bind:key="tag">{{ tag }}</li>
     </ul>
   </div>

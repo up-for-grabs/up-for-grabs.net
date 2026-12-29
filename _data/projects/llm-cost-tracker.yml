@@ -1,0 +1,12 @@
+name: llm-cost-tracker
+desc: Know what your AI app really costs. Track LLM calls, see budget left, and predict the month bill.
+site: https://github.com/Hadikashif456/llm-cost-tracker
+tags:
+  - python
+  - llm
+  - openai
+  - anthropic
+  - cost-tracking
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Hadikashif456/llm-cost-tracker/labels/good%20first%20issue

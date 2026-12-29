@@ -1,113 +1,94 @@
-import { isBefore } from 'date-fns';
+import { isBefore, subDays } from 'date-fns';
 
 import { parseProject, type WebsiteProject } from './schema';
 
-// we are adding some default fields to search results,
-// so we can type them a bit better
-
-export type CollectionSearchResult = WebsiteProject;
-
-export interface InitMessage {
-  type: 'init';
-  base_uri: string;
-}
-
-export interface SearchQueryMessage {
-  type: 'search';
-  query: string;
-}
-
-export type WorkerMessage = InitMessage | SearchQueryMessage;
-
-export interface ErrorMessage {
-  type: 'search-error';
-  message?: string;
-}
-
-export interface SearchResultsMessage {
-  type: 'search-results';
-  list: Readonly<CollectionSearchResult[]>;
-}
-
-export type ResponseMessage = ErrorMessage | SearchResultsMessage;
-
-let loaded = false;
-let allProjects: ReadonlyArray<WebsiteProject>;
-
-/**
- * split init into a separate method so we can call it directly
- */
-export const Init = async (lastUpdated: Date) => {
-  if (!loaded) {
-    const dataUrl = `${import.meta.env.BASE_URL}/data.json`;
-    const response = await fetch(dataUrl);
-    if (response.ok) {
-      const rawProjects = await response.json();
-      if (Array.isArray(rawProjects)) {
-        allProjects = rawProjects.map(parseProject);
-        loaded = true;
-
-        return allProjects.filter((project) => {
-          if (
-            project.stats.lastUpdated &&
-            isBefore(project.stats.lastUpdated, lastUpdated)
-          ) {
-            return false;
-          }
-
-          return true;
-        });
-      }
-    }
-    return new Error('oops');
+export function parseLastUpdated(key: string | number): Date | null | Error {
+  // The select emits a string, while a saved URL restores a number.
+  if (key === '-1' || key === -1) {
+    return null;
   }
+
+  if (typeof key === 'number') {
+    return subDays(new Date(), key);
+  }
+
+  if (typeof key === 'string') {
+    const intValue = parseInt(key, 10);
+
+    if (isNaN(intValue)) {
+      return new Date(2000, 0, 1);
+    }
+
+    return subDays(new Date(), intValue);
+  }
+
+  return new Error(`lastUpdated query token could not be parsed: ${key}`);
+}
+
+export function filterProject(
+  project: WebsiteProject,
+  searchText: string,
+  lastUpdated: Date | null
+): boolean {
+  const normalizedSearchText = searchText.toLowerCase();
+
+  if (
+    lastUpdated !== null &&
+    project.stats.lastUpdated &&
+    isBefore(project.stats.lastUpdated, lastUpdated)
+  ) {
+    return false;
+  }
+
+  if (project.name.toLowerCase().indexOf(normalizedSearchText) > -1) {
+    return true;
+  }
+
+  if (project.desc.toLowerCase().indexOf(normalizedSearchText) > -1) {
+    return true;
+  }
+
+  return false;
+}
+
+let allProjects: Promise<WebsiteProject[]> | null = null;
+
+function getDataUrl(): string {
+  const baseDir = import.meta.env.BASE_URL;
+
+  if (baseDir === '' || baseDir === '/') {
+    return '/data.json';
+  }
+
+  return `${import.meta.env.BASE_URL}/data.json`;
+}
+
+const fetchAllProjects = async (): Promise<WebsiteProject[]> => {
+  const url = getDataUrl();
+  const response = await fetch(url);
+  if (response.ok) {
+    const rawProjects = await response.json();
+    return rawProjects.map(parseProject);
+  }
+  return Promise.reject(Error('Failed to load project data'));
 };
 
-export const SearchProjects = async (
+export const fetchProjects = async (
   text: string,
-  lastUpdated: Date
-): Promise<ResponseMessage> => {
-  if (!loaded) {
-    await Init(lastUpdated);
+  lastUpdated: Date | null
+): Promise<WebsiteProject[]> => {
+  if (allProjects == null) {
+    // Searches can overlap while the first request is still in flight.
+    allProjects = fetchAllProjects().catch((error: unknown) => {
+      allProjects = null;
+      throw error;
+    });
   }
 
-  if (!loaded) {
-    const response: ErrorMessage = {
-      type: 'search-error',
-      message: 'failed to load results',
-    };
-    return response;
-  }
-
-  const searchText = text.toLowerCase();
-
-  const list = allProjects
-    .filter((project) => {
-      if (
-        project.stats.lastUpdated &&
-        isBefore(project.stats.lastUpdated, lastUpdated)
-      ) {
-        return false;
-      }
-
-      if (project.name.toLowerCase().indexOf(searchText) > -1) {
-        return true;
-      }
-
-      if (project.desc.toLowerCase().indexOf(searchText) > -1) {
-        return true;
-      }
-
-      return false;
-    })
+  const projects = await allProjects;
+  return projects
+    .filter((project) => filterProject(project, text, lastUpdated))
     .sort((left, right) => {
       return left.name.localeCompare(right.name);
     });
-
-  const response: SearchResultsMessage = {
-    type: 'search-results',
-    list,
-  };
-
-  return response;
 };

@@ -1,0 +1,19 @@
+---
+name: Freedive
+desc: >-
+  An experimental DSH NEXT desktop assistant for macOS and Windows with per-action approval and result
+  verification.
+site: https://github.com/Yuzu482/freedive
+tags:
+- typescript
+- desktop
+- accessibility
+- macos
+- windows
+upforgrabs:
+  name: help wanted
+  link: https://github.com/Yuzu482/freedive/labels/help%20wanted
+stats:
+  issue-count: 4
+  last-updated: '2026-12-25T17:15:32Z'
+  fork-count: 0

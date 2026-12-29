@@ -1,0 +1,21 @@
+---
+name: Pocket Jarvis
+desc: >-
+  Lightweight real-time voice J.A.R.V.I.S. assistant (~80 MB RAM, 0 GPU) powered by the Gemini Live API
+  with 27 built-in tools, adaptive VAD, speaker echo gate, and offline pytest suite requiring no microphone
+  or API key to contribute.
+site: https://github.com/monchorox/pocket-jarvis
+tags:
+- python
+- ai
+- voice-assistant
+- gemini
+- cli
+- automation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/monchorox/pocket-jarvis/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-17T21:32:21Z'
+  fork-count: 4

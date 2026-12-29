@@ -1,0 +1,19 @@
+---
+name: UFeel
+desc: >-
+  C++ library that gives games eye, hand and body tracking, facial emotion recognition, offline speech
+  recognition and heart rate as inputs
+site: https://github.com/UFeel-dev/ufeel
+tags:
+- c++
+- c#
+- computer-vision
+- game-development
+- eye-tracking
+upforgrabs:
+  name: good first issue
+  link: https://github.com/UFeel-dev/ufeel/labels/good%20first%20issue
+stats:
+  issue-count: 4
+  last-updated: '2026-12-26T16:44:07Z'
+  fork-count: 4

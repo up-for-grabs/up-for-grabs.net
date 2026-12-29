@@ -1,0 +1,16 @@
+---
+name: Display Match
+desc: Compare Windows displays with matching test patterns and reversible brightness previews.
+site: https://github.com/Foxy9795/display-match
+tags:
+- windows
+- python
+- desktop-app
+- display
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Foxy9795/display-match/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-12T07:16:27Z'
+  fork-count: 1

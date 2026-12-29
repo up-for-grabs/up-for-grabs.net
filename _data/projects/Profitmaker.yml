@@ -1,0 +1,19 @@
+---
+name: Profitmaker
+desc: >-
+  Crypto trading terminal in the browser for 100+ exchanges, with your own widgets and modules, an HTTP
+  API, a CLI and an MCP server.
+site: https://github.com/suenot/profitmaker
+tags:
+- typescript
+- solidjs
+- bun
+- trading
+- cryptocurrency
+- dashboard
+upforgrabs:
+  name: good first issue
+  link: https://github.com/suenot/profitmaker/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 101

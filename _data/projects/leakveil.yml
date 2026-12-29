@@ -1,0 +1,15 @@
+---
+name: leakveil
+desc: >-
+  Zero-dependency secret scanner and deterministic token redactor for .env files, application logs, and AI
+  prompts. Modular single-file detectors make first contributions conflict-free.
+site: https://github.com/ZohaibAhmedOG/leakveil
+tags:
+- javascript
+- node.js
+- security
+- cli
+- llm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ZohaibAhmedOG/leakveil/labels/good%20first%20issue

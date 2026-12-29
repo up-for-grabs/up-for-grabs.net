@@ -1,0 +1,20 @@
+---
+name: deckrail
+desc: >-
+  A Slack-style terminal sidebar for running many Claude Code sessions in one window. Python standard
+  library and tmux, for macOS and Linux.
+site: https://github.com/neuropathogens/deckrail
+tags:
+- python
+- tmux
+- tui
+- terminal
+- cli
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/neuropathogens/deckrail/labels/good%20first%20issue
+stats:
+  issue-count: 6
+  last-updated: '2026-12-28T12:31:26Z'
+  fork-count: 8

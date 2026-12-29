@@ -1,0 +1,17 @@
+---
+name: Meat Map
+desc: Turn linked Markdown into an offline HTML map. Follow a decision back to the reports behind it.
+site: https://github.com/insearcher/meatmap
+tags:
+- markdown
+- documentation
+- javascript
+- python
+- visualization
+upforgrabs:
+  name: good first issue
+  link: https://github.com/insearcher/meatmap/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-26T23:09:17Z'
+  fork-count: 0

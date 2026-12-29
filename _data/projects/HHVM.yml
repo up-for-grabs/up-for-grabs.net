@@ -1,7 +1,7 @@
 ---
 name: HipHopVM
 desc: Compiler and Runtime for PHP and Hack languages
-site: http://hhvm.com
+site: https://hhvm.com
 tags:
 - c++
 - php
@@ -11,8 +11,8 @@ tags:
 - language
 upforgrabs:
   name: probably easy
-  link: https://github.com/facebook/hhvm/labels/probably%20easy
+  link: https://github.com/meta/hhvm/labels/probably%20easy
 stats:
   issue-count: 50
   last-updated: '2025-07-03T20:45:49Z'
-  fork-count: 3077
+  fork-count: 3062

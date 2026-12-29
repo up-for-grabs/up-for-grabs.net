@@ -1,0 +1,17 @@
+---
+name: Regexsheet
+desc: A simple Regex Cheat Sheet site with pdf download option.
+site: https://regexsheet.com
+tags:
+- astro
+- tailwind
+- cloudflare
+- typst
+- regex
+upforgrabs:
+  name: help wanted
+  link: https://github.com/pritam1813/regexsheet/labels/help%20wanted
+stats:
+  issue-count: 4
+  last-updated: '2026-12-22T08:07:13Z'
+  fork-count: 2

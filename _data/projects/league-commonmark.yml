@@ -10,6 +10,5 @@ upforgrabs:
   name: up-for-grabs
   link: https://github.com/thephpleague/commonmark/labels/up-for-grabs
 stats:
-  issue-count: 2
-  last-updated: '2024-04-02T19:49:52Z'
-  fork-count: 207
+  issue-count: 0
+  fork-count: 248

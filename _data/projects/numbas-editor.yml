@@ -4,7 +4,7 @@ desc: >-
   An editor for Numbas, an e-assessment system aimed at mathematical disciplines. The editor is written
   in Django, with knockout.js for the frontend. There's plenty for someone with a good knowledge of maths,
   or an interest in UX, to work on.
-site: http://www.numbas.org.uk/contributing-to-numbas/
+site: https://www.numbas.org.uk/contributing-to-numbas/
 tags:
 - python
 - javascript
@@ -25,4 +25,4 @@ upforgrabs:
 stats:
   issue-count: 8
   last-updated: '2024-09-27T08:46:34Z'
-  fork-count: 62
+  fork-count: 64

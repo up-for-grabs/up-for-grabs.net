@@ -1,0 +1,16 @@
+---
+name: Omnix App
+desc: Mobile and desktop workspace for engineering documents, decisions and tasks
+site: https://github.com/Omnix-hq/Omnix-App
+tags:
+- android
+- java
+- rust
+- accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Omnix-hq/Omnix-App/labels/good%20first%20issue
+stats:
+  issue-count: 11
+  last-updated: '2026-12-28T11:49:56Z'
+  fork-count: 13

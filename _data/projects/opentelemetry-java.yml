@@ -24,6 +24,6 @@ upforgrabs:
   name: help wanted
   link: https://github.com/open-telemetry/opentelemetry-java/labels/help%20wanted
 stats:
-  issue-count: 12
-  last-updated: '2026-02-21T10:34:23Z'
-  fork-count: 946
+  issue-count: 4
+  last-updated: '2026-12-24T13:24:58Z'
+  fork-count: 1087

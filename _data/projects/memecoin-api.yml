@@ -1,0 +1,20 @@
+---
+name: Memecoin API JS SDK
+desc: >-
+  Memecoin API SDK for JavaScript: 88 endpoints for pump.fun and every launchpad. New tokens, bonding
+  curves, holders, bundles, snipers, dev history, rug checks, wallet PnL, trending, live WebSocket. memecoinapi.com
+site: https://github.com/blixtrade/memecoin-api
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-api/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-19T01:05:15Z'
+  fork-count: 4

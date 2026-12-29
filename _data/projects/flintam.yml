@@ -1,0 +1,19 @@
+---
+name: FlintAM
+desc: >-
+  Learns the rules of a web API or a small game by experimenting on it. Written in Python. Starter tasks
+  cover guides, small games and Python fixes.
+site: https://github.com/spanflux/flintam
+tags:
+- python
+- testing
+- api
+- ai
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/spanflux/flintam/labels/good%20first%20issue
+stats:
+  issue-count: 14
+  last-updated: '2026-12-26T15:26:45Z'
+  fork-count: 2

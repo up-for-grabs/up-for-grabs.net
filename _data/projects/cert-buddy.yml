@@ -1,0 +1,11 @@
+name: Cert Buddy
+desc: A Chrome extension that groups missed certification practice questions by topic and keeps study data in the browser.
+site: https://github.com/melshae2/cert-buddy
+tags:
+  - javascript
+  - chrome-extension
+  - education
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/melshae2/cert-buddy/labels/good%20first%20issue

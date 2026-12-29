@@ -3,7 +3,7 @@ desc: Offline readiness checks for Node.js projects, with actionable reports for
 site: https://github.com/Marto69123/devstarter-check
 tags:
   - javascript
-  - nodejs
+  - node.js
   - cli
   - developer-tools
   - github-actions

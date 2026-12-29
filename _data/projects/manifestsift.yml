@@ -1,0 +1,10 @@
+name: manifestsift
+desc: Offline security scanner for MCP configs and Agent Skills.
+site: https://github.com/Ajayprakashk7/manifestsift
+tags:
+  - security
+  - mcp
+  - typescript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Ajayprakashk7/manifestsift/labels/good%20first%20issue

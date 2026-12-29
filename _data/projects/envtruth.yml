@@ -1,0 +1,17 @@
+---
+name: envtruth
+desc: >-
+  Checks that .env.example lists every environment variable your code reads. Works across many languages,
+  with no dependencies, as a command line tool and a GitHub Action.
+site: https://github.com/felhome2020-oss/envtruth
+tags:
+- javascript
+- node.js
+- cli
+- developer-tools
+- linter
+- github-actions
+- dotenv
+upforgrabs:
+  name: good first issue
+  link: https://github.com/felhome2020-oss/envtruth/labels/good%20first%20issue

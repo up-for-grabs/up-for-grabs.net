@@ -1,0 +1,15 @@
+name: Skydive Linux
+desc: Native Rust, local-voice desktop assistant for Linux (KDE Plasma, GNOME, Xfce, Cinnamon, MATE, Openbox, i3, Sway, labwc) with AT-SPI clicking, Vulkan Whisper, and MCP server support.
+site: https://github.com/omerdeb/skydive-linux
+tags:
+  - rust
+  - linux
+  - wayland
+  - x11
+  - accessibility
+  - mcp
+  - voice-assistant
+  - desktop
+upforgrabs:
+  name: good first issue
+  link: https://github.com/omerdeb/skydive-linux/labels/good%20first%20issue

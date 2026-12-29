@@ -1,0 +1,13 @@
+name: planetwright
+desc: Builds plausible Earth-like planets from a seed, with plates, continents and sea floor
+site: https://github.com/shantanu2209/planetwright
+tags:
+  - python
+  - numpy
+  - scipy
+  - procedural-generation
+  - worldbuilding
+  - maps
+upforgrabs:
+  name: good first issue
+  link: https://github.com/shantanu2209/planetwright/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+name: Informatica Facile
+desc: A free website in Italian with 150+ browser games to play alone or with friends
+site: https://github.com/chri52/informatica-facile
+tags:
+  - javascript
+  - node.js
+  - socket.io
+  - game
+  - multiplayer
+  - quiz
+  - italian
+upforgrabs:
+  name: good first issue
+  link: https://github.com/chri52/informatica-facile/labels/good%20first%20issue

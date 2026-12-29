@@ -1,0 +1,12 @@
+name: Rkhshak
+desc: Collection of 22 AI agent skills for security audit and fix, minimal code, design and shipping workflows, with a skill validator in CI.
+site: https://github.com/r1shabhsharma05/Rkhshak
+tags:
+  - ai
+  - agents
+  - skills
+  - security
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/r1shabhsharma05/Rkhshak/labels/good%20first%20issue

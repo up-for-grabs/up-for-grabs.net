@@ -1,0 +1,12 @@
+name: Visum
+desc: Single-binary local SQLite memory and a code-enforced send gate for AI agents across mail, Teams, calendar and messaging (declarative approval by default, code-verified opt-in)
+site: https://github.com/human-in-command/visum
+tags:
+  - go
+  - cli
+  - sqlite
+  - ai
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/human-in-command/visum/labels/good%20first%20issue

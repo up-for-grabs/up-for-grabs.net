@@ -58,6 +58,19 @@ const linkTitle = `View open issues for ${project.name}`;
   padding: 0.3em;
 }
 
+[data-theme-preference='dark'] .project {
+  background: var(--databox-bg);
+}
+
+[data-theme-preference='dark'] .project .title a {
+  color: var(--heading-color);
+}
+
+[data-theme-preference='dark'] .project .tags li {
+  background: var(--abs);
+  border-color: var(--container-border-alt);
+}
+
 .label {
   color: rgb(255, 255, 255);
   background: #4c6c73;

@@ -1,0 +1,11 @@
+name: Genset Trace
+desc: Estimate backup generator runtime and energy from load, solar, battery and grid readings in Python or Home Assistant.
+site: https://github.com/michelzissa/genset-trace
+tags:
+  - python
+  - energy
+  - solar
+  - home-assistant
+upforgrabs:
+  name: good first issue
+  link: https://github.com/michelzissa/genset-trace/labels/good%20first%20issue

@@ -1,0 +1,12 @@
+name: HackJury
+desc: Self-hosted app for hackathon submissions, judging and a live leaderboard, with correction for strict judges
+site: https://b5x0.github.io/hackjury/
+tags:
+  - javascript
+  - node.js
+  - sqlite
+  - hackathon
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/b5x0/hackjury/labels/good%20first%20issue

@@ -1,5 +1,6 @@
 ---
 import '../../../stylesheets/astro.css';
+import '../../../stylesheets/stylesheet.css';
 ---
 
 <head>
@@ -52,4 +53,10 @@ import '../../../stylesheets/astro.css';
   />
 
   <title>Up For Grabs</title>
+
+  <script>
+    import { initializeTheme } from './theme';
+
+    initializeTheme();
+  </script>
 </head>

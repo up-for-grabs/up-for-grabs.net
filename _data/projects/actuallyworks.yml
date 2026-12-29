@@ -1,0 +1,12 @@
+name: actuallyworks
+desc: Runs open-source tools for everyday jobs on the same files, scores them with scripts and publishes every raw output.
+site: https://github.com/Divij-Bhoj/actuallyworks
+tags:
+  - python
+  - benchmark
+  - comparison
+  - developer-tools
+  - github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Divij-Bhoj/actuallyworks/labels/good%20first%20issue

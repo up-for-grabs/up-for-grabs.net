@@ -1,0 +1,20 @@
+---
+name: Gleam
+desc: >-
+  A friendly, statically typed functional programming language for building type-safe, scalable systems
+  that compile to Erlang and JavaScript.
+site: https://gleam.run
+tags:
+- gleam
+- erlang
+- rust
+- javascript
+- compiler
+- functional
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gleam-lang/gleam/labels/good%20first%20issue
+stats:
+  issue-count: 20
+  last-updated: '2026-12-11T10:38:06Z'
+  fork-count: 1052

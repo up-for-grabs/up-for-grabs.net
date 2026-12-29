@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { filterProject } from './search';
+import { filterProject, parseLastUpdated } from './search';
 import type { WebsiteProject } from './schema';
 
 const projectWithoutStats: WebsiteProject = {
@@ -38,4 +38,30 @@ test('filterProject does match when search text is in description', () => {
 
 test('filterProject does NOT match when search text is missing from name and description', () => {
   expect(filterProject(projectWithoutStats, 'NOTHING', new Date())).toBeFalsy();
+});
+
+test('forever keeps dated projects for both the select and the URL', () => {
+  const project = {
+    ...projectWithoutStats,
+    stats: { lastUpdated: new Date('2020-01-01') },
+  };
+
+  for (const key of ['-1', -1]) {
+    const cutoff = parseLastUpdated(key);
+    if (cutoff instanceof Error) throw cutoff;
+
+    expect(filterProject(project, 'title', cutoff)).toBe(true);
+    expect(filterProject(project, 'missing', cutoff)).toBe(false);
+  }
+});
+
+test('a limited activity window still excludes older projects', () => {
+  const project = {
+    ...projectWithoutStats,
+    stats: { lastUpdated: new Date('2020-01-01') },
+  };
+  const cutoff = parseLastUpdated('7');
+  if (cutoff instanceof Error) throw cutoff;
+
+  expect(filterProject(project, '', cutoff)).toBe(false);
 });

@@ -1,0 +1,18 @@
+---
+name: Maskstride
+desc: >-
+  Segment images and video, trace contours and compare masks with a Blood library for Python and WebAssembly.
+site: https://github.com/Bloodstride-Labs/maskstride
+tags:
+- blood
+- python
+- computer-vision
+- image-processing
+- webassembly
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/maskstride/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-28T10:31:12Z'
+  fork-count: 6

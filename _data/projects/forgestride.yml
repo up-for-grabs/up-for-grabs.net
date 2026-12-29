@@ -1,0 +1,19 @@
+---
+name: Forgestride
+desc: Access the GitHub REST API with Python and typed JavaScript clients sharing a Blood core.
+site: https://github.com/Bloodstride-Labs/forgestride
+tags:
+- blood
+- webassembly
+- javascript
+- github-api
+- rest-api
+- python
+- typescript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/forgestride/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-28T09:45:30Z'
+  fork-count: 2

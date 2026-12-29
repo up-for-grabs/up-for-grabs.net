@@ -1,0 +1,17 @@
+---
+name: Navi Mumbai Price Predictor
+desc: Predicts Navi Mumbai house prices with XGBoost, FastAPI and Next.js
+site: https://github.com/aaryankasaudhan91-dev/Price-predictor
+tags:
+- python
+- machine-learning
+- fastapi
+- typescript
+- next.js
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aaryankasaudhan91-dev/Price-predictor/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-27T11:55:37Z'
+  fork-count: 0

@@ -1,0 +1,17 @@
+---
+name: HeritageWeave
+desc: Finds and corrects cultural bias in generative AI output
+site: https://github.com/aaryankasaudhan91-dev/HeritageWave
+tags:
+- javascript
+- reactjs
+- node.js
+- ai
+- culture
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aaryankasaudhan91-dev/HeritageWave/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-27T11:55:49Z'
+  fork-count: 1

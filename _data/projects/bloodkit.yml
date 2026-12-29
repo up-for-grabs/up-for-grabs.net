@@ -1,0 +1,19 @@
+---
+name: BloodKit
+desc: >-
+  CLI and GitHub Action that packages Blood code as WebAssembly npm modules with generated JS/TS bindings,
+  ABI compatibility checks, and CI release validation.
+site: https://github.com/z99wE/BloodKit
+tags:
+- cli
+- wasm
+- typescript
+- developer-tools
+- github-action
+upforgrabs:
+  name: good first issue
+  link: https://github.com/z99wE/BloodKit/labels/good%20first%20issue
+stats:
+  issue-count: 1
+  last-updated: '2026-12-28T07:06:38Z'
+  fork-count: 1

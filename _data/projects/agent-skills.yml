@@ -1,0 +1,19 @@
+---
+name: agent-skills
+desc: >-
+  Small tools and skills that make AI coding agents work better. Python standard library, small starter
+  issues, and you can add a skill you already use.
+site: https://github.com/ReeceHarding/agent-skills
+tags:
+- python
+- ai-agents
+- agent-skills
+- claude-code
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ReeceHarding/agent-skills/labels/good%20first%20issue
+stats:
+  issue-count: 17
+  last-updated: '2026-12-28T08:34:06Z'
+  fork-count: 17

@@ -1,0 +1,15 @@
+---
+name: Memecoin Launchpad Tracker
+desc: >-
+  New coins from every Solana launchpad in one feed: pump.fun, LetsBonk, Bags, Believe, Moonshot, Meteora, Jup Studio and more, or just one. CLI and Node library. Powered by memecoinapi.com.
+site: https://github.com/blixtrade/memecoin-launchpad-tracker
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-launchpad-tracker/labels/good%20first%20issue

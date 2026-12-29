@@ -12,6 +12,5 @@ upforgrabs:
   name: up-for-grabs
   link: https://github.com/davide710/change_detection/labels/up-for-grabs
 stats:
-  issue-count: 1
-  last-updated: '2025-08-17T13:58:58Z'
-  fork-count: 0
+  issue-count: 0
+  fork-count: 1

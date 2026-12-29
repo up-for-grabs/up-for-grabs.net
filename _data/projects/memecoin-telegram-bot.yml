@@ -1,0 +1,22 @@
+---
+name: Memecoin Telegram Bot
+desc: >-
+  Memecoin Telegram bot you can run in a minute: /price, /safety, /holders, /dev and /new for any Solana
+  or pump.fun coin, right in your group chat. Zero dependencies. memecoinapi.com
+site: https://github.com/blixtrade/memecoin-telegram-bot
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+- telegram
+- bot
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-telegram-bot/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-16T19:15:27Z'
+  fork-count: 2

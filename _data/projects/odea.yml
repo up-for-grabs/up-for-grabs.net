@@ -1,0 +1,13 @@
+name: Odea
+desc: A self-hosted workspace where people and AI agents work as a team in shared threads
+site: https://github.com/human-in-command/odea
+tags:
+  - go
+  - javascript
+  - typescript
+  - docker
+  - ai
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/human-in-command/odea/labels/good%20first%20issue

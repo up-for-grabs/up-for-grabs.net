@@ -1,0 +1,19 @@
+---
+name: Keynod
+desc: >-
+  Open-source macOS Keychain vault and approval gate for AI coding agents. Small provider-detection and
+  documentation tasks are available for new contributors.
+site: https://github.com/OnurrUgur/keynod
+tags:
+- swift
+- macos
+- security
+- ai
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/OnurrUgur/keynod/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-22T21:46:45Z'
+  fork-count: 3

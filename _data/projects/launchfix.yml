@@ -1,0 +1,19 @@
+---
+name: launchfix
+desc: >-
+  Community-tested Steam launch options for Linux, one small YAML file per game, plus a CLI that applies
+  them.
+site: https://github.com/gab496218-ui/launchfix
+tags:
+- python
+- linux
+- steam
+- gaming
+- yaml
+upforgrabs:
+  name: good first issue
+  link: https://github.com/gab496218-ui/launchfix/labels/good%20first%20issue
+stats:
+  issue-count: 22
+  last-updated: '2026-12-15T14:28:14Z'
+  fork-count: 1

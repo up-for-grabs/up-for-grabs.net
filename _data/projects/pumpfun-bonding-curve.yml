@@ -1,0 +1,15 @@
+---
+name: pump.fun Bonding Curve CLI
+desc: >-
+  Check how far any pump.fun coin is along its bonding curve, how much SOL is left to graduate, and whether it already migrated. CLI and Node library. Powered by memecoinapi.com.
+site: https://github.com/blixtrade/pumpfun-bonding-curve
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-bonding-curve/labels/good%20first%20issue

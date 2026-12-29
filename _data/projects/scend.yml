@@ -1,0 +1,23 @@
+---
+name: Scend
+desc: >-
+  Control Windows apps by voice or text. Windows only for now, Linux on hold. Scend was open-sourced recently
+  and is looking for its first contributors. The starter issues are small and cover built-in commands,
+  docs and translations, and every pull request gets a review within a few days.
+site: https://github.com/singhh-piyush/scend
+tags:
+- javascript
+- electron
+- desktop
+- windows
+- voice
+- automation
+- documentation
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/singhh-piyush/scend/labels/good%20first%20issue
+stats:
+  issue-count: 8
+  last-updated: '2026-12-22T11:08:26Z'
+  fork-count: 0

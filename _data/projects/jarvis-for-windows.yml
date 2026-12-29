@@ -1,0 +1,11 @@
+name: JARVIS for Windows
+desc: A Python desktop assistant for reminders and local voice commands. Test the command parser on any OS without a microphone or API key.
+site: https://github.com/Starzi2/JARVIS
+tags:
+  - python
+  - windows
+  - speech-recognition
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Starzi2/JARVIS/labels/good%20first%20issue

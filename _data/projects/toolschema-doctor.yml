@@ -1,0 +1,14 @@
+---
+name: toolschema-doctor
+desc: Detect breaking AI tool contract changes across OpenAI, Claude, Gemini, and MCP with direction-aware JSON Schema comparisons.
+site: https://github.com/anjalisrgi/toolschema-doctor
+tags:
+  - python
+  - cli
+  - ai
+  - mcp
+  - json-schema
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/anjalisrgi/toolschema-doctor/labels/good%20first%20issue

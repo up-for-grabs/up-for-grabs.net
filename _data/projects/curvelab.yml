@@ -1,0 +1,15 @@
+---
+name: CurveLab
+desc: Rust CLI that recovers editable tone curves from DNG photos and reference JPEGs.
+site: https://github.com/andorthehood/curvelab
+tags:
+- rust
+- cli
+- image-processing
+- photography
+- dng
+- film-scanning
+- color-management
+upforgrabs:
+  name: good first issue
+  link: https://github.com/andorthehood/curvelab/labels/good%20first%20issue

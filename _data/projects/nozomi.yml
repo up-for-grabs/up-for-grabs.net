@@ -1,0 +1,12 @@
+name: Nozomi
+desc: A companion language to Rust, as Kotlin is to Java. It keeps ownership and crates, and works out the lifetimes by itself.
+site: https://github.com/nozomi-lang/nozomi
+tags:
+  - rust
+  - compiler
+  - programming-language
+  - language-server
+  - systems-programming
+upforgrabs:
+  name: good first issue
+  link: https://github.com/nozomi-lang/nozomi/labels/good%20first%20issue

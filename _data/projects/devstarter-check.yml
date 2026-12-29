@@ -1,0 +1,12 @@
+name: DevStarter Check
+desc: Offline readiness checks for Node.js projects, with actionable reports for new contributors.
+site: https://github.com/Marto69123/devstarter-check
+tags:
+  - javascript
+  - nodejs
+  - cli
+  - developer-tools
+  - github-actions
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Marto69123/devstarter-check/labels/good%20first%20issue

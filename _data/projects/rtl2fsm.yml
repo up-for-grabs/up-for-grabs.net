@@ -1,0 +1,16 @@
+---
+name: rtl2fsm
+desc: Draws the state machines of a Verilog design as TikZ, Graphviz or Mermaid diagrams, using Yosys.
+site: https://github.com/GiuseppeDiGuglielmo/rtl2fsm
+tags:
+- python
+- verilog
+- systemverilog
+- fsm
+- latex
+- tikz
+- yosys
+- eda
+upforgrabs:
+  name: help wanted
+  link: https://github.com/GiuseppeDiGuglielmo/rtl2fsm/labels/help%20wanted

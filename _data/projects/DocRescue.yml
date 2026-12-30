@@ -1,0 +1,12 @@
+---
+name: DocRescue
+desc: Recover plain text from damaged Word, PowerPoint and OpenDocument files in the browser.
+site: https://github.com/kardoonIN/DocRescue
+tags:
+- javascript
+- web
+- docx
+- accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/kardoonIN/DocRescue/labels/good%20first%20issue

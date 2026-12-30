@@ -1,0 +1,12 @@
+name: Bilingual Invoice Evals
+desc: Test Arabic and English invoice extraction offline with fictional examples, Python and field-level reports.
+site: https://github.com/hassan-IG/bilingual-invoice-evals
+tags:
+  - python
+  - arabic
+  - nlp
+  - testing
+  - document-processing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/hassan-IG/bilingual-invoice-evals/labels/good%20first%20issue

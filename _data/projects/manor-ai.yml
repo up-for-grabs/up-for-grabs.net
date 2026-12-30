@@ -1,6 +1,7 @@
 ---
 name: Manor AI
-desc: Source-available, self-hosted AI agent workspace for small businesses and lean teams, with bring-your-own-key models, workflows, tools and human approvals.
+desc: >-
+  Self-hosted AI agent workspace for small businesses and lean teams, with workflows, tools and human approvals.
 site: https://github.com/manor-os/manor-ai
 tags:
 - ai
@@ -12,3 +13,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/manor-os/manor-ai/labels/good%20first%20issue
+stats:
+  issue-count: 9
+  last-updated: '2026-12-25T04:49:53Z'
+  fork-count: 52

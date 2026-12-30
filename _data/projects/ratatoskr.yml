@@ -1,0 +1,14 @@
+---
+name: Ratatoskr
+desc: Dual-plane Agentic AI Gateway written in Rust (Axum + Tokio) with MCP control plane, secret-redacting LLM proxy, capability-adaptive compiler, Thin Kanban, and bilingual console.
+site: https://github.com/UnknownObject777/ratatoskr
+tags:
+- rust
+- ai-agents
+- mcp
+- llm-gateway
+- proxy
+- svelte
+upforgrabs:
+  name: good first issue
+  link: https://github.com/UnknownObject777/ratatoskr/labels/good%20first%20issue

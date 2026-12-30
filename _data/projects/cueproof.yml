@@ -1,0 +1,12 @@
+name: CueProof
+desc: Offline subtitle checker for SRT and WebVTT timing, overlaps and readability in the browser or Node.js.
+site: https://github.com/ahmedporfoliodesign-beep/cueproof
+tags:
+  - javascript
+  - node.js
+  - accessibility
+  - subtitles
+  - webvtt
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ahmedporfoliodesign-beep/cueproof/labels/good%20first%20issue

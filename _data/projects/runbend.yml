@@ -1,0 +1,12 @@
+name: Runbend
+desc: Replay a GitHub Actions run in a browser or terminal to see which faster jobs or steps would actually shorten CI. Includes offline examples and browser tests.
+site: https://github.com/chidori31/runbend
+tags:
+  - typescript
+  - node.js
+  - github-actions
+  - cli
+  - devtools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/chidori31/runbend/labels/good%20first%20issue

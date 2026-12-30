@@ -1,0 +1,17 @@
+---
+name: BNB Chain Rug Checker
+desc: >-
+  Rug pull and honeypot scanner for BNB Smart Chain (BSC / BEP-20) and Four.meme tokens: simulated buy/sell tax, mint, proxy, blacklist, LP lock, with a 0-100 risk score.
+site: https://github.com/blixtrade/bnb-rug-checker
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/bnb-rug-checker/labels/good%20first%20issue

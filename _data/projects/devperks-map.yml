@@ -1,0 +1,14 @@
+name: devperks-map
+desc: Free plans, student offers and credits for developers, with the countries where they work. Many tasks need only a browser and one short text file.
+site: https://brishabkc24.github.io/devperks-map/
+tags:
+  - python
+  - javascript
+  - open-data
+  - ai
+  - education
+  - beginner-friendly
+  - no-code
+upforgrabs:
+  name: good first issue
+  link: https://github.com/brishabkc24/devperks-map/labels/good%20first%20issue

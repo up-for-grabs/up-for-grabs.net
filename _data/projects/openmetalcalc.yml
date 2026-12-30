@@ -1,0 +1,13 @@
+name: OpenMetalCalc
+desc: Offline browser-based engineering calculator for theoretical metal weights, dimensions, and bills of materials.
+site: https://github.com/jayeshpatl/OpenMetalCalc
+tags:
+  - javascript
+  - html
+  - css
+  - engineering
+  - calculator
+  - education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/jayeshpatl/OpenMetalCalc/issues?q=state%3Aopen%20label%3A%22good%20first%20issue%22

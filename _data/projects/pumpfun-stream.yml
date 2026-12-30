@@ -1,0 +1,15 @@
+---
+name: pump.fun Live Stream CLI
+desc: >-
+  Stream pump.fun launches, graduations and a coin's trades live over one WebSocket, the moment they land on chain. CLI and Node library, with an HTTP fallback. Powered by memecoinapi.com.
+site: https://github.com/blixtrade/pumpfun-stream
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/pumpfun-stream/labels/good%20first%20issue

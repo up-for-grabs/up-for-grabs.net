@@ -1,0 +1,13 @@
+---
+name: MergeForge
+desc: 'Interactive 3D Molecular Space & 99 starter project folders for student first-time PRs.'
+site: https://github.com/Akash-C17/projecthub
+tags:
+- typescript
+- nextjs
+- reactjs
+- tailwindcss
+- javascript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Akash-C17/projecthub/labels/good%20first%20issue

@@ -1,0 +1,15 @@
+---
+name: Memecoin Copycat Checker
+desc: >-
+  Find the original memecoin: list every coin using the same ticker or name, oldest first, with market cap and liquidity, so you buy the real one and not a copycat. Solana and pump.fun. memecoinapi.com
+site: https://github.com/blixtrade/memecoin-copycat-checker
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-copycat-checker/labels/good%20first%20issue

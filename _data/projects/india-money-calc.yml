@@ -1,0 +1,13 @@
+---
+name: india-money-calc
+desc: Indian personal finance calculators in TypeScript (income tax, EMI, SIP, PPF, EPF, NPS, HRA, gratuity and more) with tests and official sources for every rule. Small, clearly scoped issues, a claim bot (/take) and a review for every pull request.
+site: https://github.com/pkray2012/india-money-calc
+tags:
+- typescript
+- javascript
+- finance
+- calculator
+- beginner-friendly
+upforgrabs:
+  name: good first issue
+  link: https://github.com/pkray2012/india-money-calc/labels/good%20first%20issue

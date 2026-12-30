@@ -1,0 +1,18 @@
+---
+name: runx
+desc: A single static binary that runs any project with the exact runtime versions it declares, installing and verifying Node, Python, Bun, Go, Deno and Java on demand. No shell hook.
+site: https://github.com/aryankahar31/runx
+tags:
+- rust
+- cli
+- developer-tools
+- devtools
+- version-manager
+- nodejs
+- python
+- golang
+- deno
+- java
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aryankahar31/runx/labels/good%20first%20issue

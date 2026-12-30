@@ -1,0 +1,13 @@
+---
+name: cortexm (context-m)
+desc: Zero-LLM, deterministic, local-first memory & MCP server for AI agents. Mem0-compatible.
+site: https://github.com/ssmurfgg04-gif/context-m
+tags:
+- python
+- ai
+- mcp
+- memory
+- local-first
+upforgrabs:
+  name: good first issue
+  link: https://github.com/ssmurfgg04-gif/context-m/labels/good%20first%20issue

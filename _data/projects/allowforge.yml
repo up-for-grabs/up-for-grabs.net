@@ -1,0 +1,11 @@
+---
+name: allowforge
+desc: "Approval-policy compiler for coding agents — turn approval history into least-privilege permission rules, replay-proven."
+site: https://github.com/Ajayprakashk7/allowforge
+tags:
+  - claude-code
+  - security
+  - typescript
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Ajayprakashk7/allowforge/labels/good%20first%20issue

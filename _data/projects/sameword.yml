@@ -1,0 +1,13 @@
+---
+name: sameword
+desc: Search that finds a word however people type it, in 75 languages
+site: https://github.com/n3k4a-Edu/sameword
+tags:
+- javascript
+- search
+- i18n
+- unicode
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/n3k4a-Edu/sameword/labels/good%20first%20issue

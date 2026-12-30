@@ -1,0 +1,12 @@
+name: Launch
+desc: An agent skill that films a repository working for real, creates an editable launch video, and finds the commit when a sentence in the video stops being true. Node.js.
+site: https://github.com/leofdezzz/launch
+tags:
+  - javascript
+  - node.js
+  - claude-code
+  - developer-tools
+  - video
+upforgrabs:
+  name: good first issue
+  link: https://github.com/leofdezzz/launch/labels/good%20first%20issue

@@ -1,0 +1,7 @@
+name: Local Inbox
+desc: One inbox for everything. Give AI agents a way to search chats, read the conversation and draft replies for review. Try it offline with sample messages. Sending is disabled.
+site: https://github.com/Valexander7/local-inbox
+tags: [python, sqlite, javascript, matrix, mcp, messaging]
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Valexander7/local-inbox/labels/good%20first%20issue

@@ -1,0 +1,12 @@
+name: Verqod
+desc: Open-source native macOS app updates in Swift, with signed release verification, explicit user approval, and no third-party dependencies.
+site: https://github.com/OnurrUgur/verqod
+tags:
+  - swift
+  - macos
+  - security
+  - developer-tools
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/OnurrUgur/verqod/labels/good%20first%20issue

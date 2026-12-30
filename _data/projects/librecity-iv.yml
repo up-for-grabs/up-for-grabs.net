@@ -1,0 +1,12 @@
+name: LibreCity IV
+desc: Native GTA IV port for Android ARM64. Start with Python tests for graphics and mods without a copy of the game or an Android device.
+site: https://github.com/LibreCityIV/LibreCityIV
+tags:
+  - python
+  - android
+  - c++
+  - vulkan
+  - game
+upforgrabs:
+  name: good first issue
+  link: https://github.com/LibreCityIV/LibreCityIV/labels/good%20first%20issue

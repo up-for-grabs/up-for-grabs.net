@@ -1,0 +1,12 @@
+name: Claude Duo
+desc: Two Claude Code accounts working toward one objective, analyzing, debating, splitting the work and reviewing each other's code. Built with Rust.
+site: https://github.com/leofdezzz/claude-duo
+tags:
+  - rust
+  - cli
+  - claude-code
+  - ai-agents
+  - multi-agent
+upforgrabs:
+  name: good first issue
+  link: https://github.com/leofdezzz/claude-duo/labels/good%20first%20issue

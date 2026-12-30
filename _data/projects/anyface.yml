@@ -1,0 +1,13 @@
+---
+name: anyface
+desc: Turns a Python function into a command line, a web form, a REST API and an MCP tool.
+site: https://github.com/Tejo0507/anyface
+tags:
+- python
+- cli
+- web
+- api
+- mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Tejo0507/anyface/labels/good%20first%20issue

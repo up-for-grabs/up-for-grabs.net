@@ -6,11 +6,9 @@ tags:
 - rust
 - cli
 - developer-tools
-- devtools
-- version-manager
-- nodejs
+- node.js
 - python
-- golang
+- go
 - deno
 - java
 upforgrabs:

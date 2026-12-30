@@ -1,0 +1,11 @@
+name: Folio
+desc: Free offline writing editor for English that suggests edits you can review one by one
+site: https://github.com/laxdrip/folio-offline-paraphraser
+tags:
+  - javascript
+  - macos
+  - writing
+  - offline
+upforgrabs:
+  name: good first issue
+  link: https://github.com/laxdrip/folio-offline-paraphraser/labels/good%20first%20issue

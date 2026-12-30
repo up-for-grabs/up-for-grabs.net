@@ -1,0 +1,14 @@
+---
+name: Tabularis
+desc: A cross-platform SQL client for PostgreSQL, MySQL, MariaDB and SQLite, built with Rust, Tauri and React.
+site: https://tabularis.dev
+tags:
+- database
+- sql
+- rust
+- typescript
+- reactjs
+- tauri
+upforgrabs:
+  name: good first issue
+  link: https://github.com/TabularisDB/tabularis/labels/good%20first%20issue

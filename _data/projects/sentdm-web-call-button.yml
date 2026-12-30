@@ -6,7 +6,7 @@ desc: >-
 site: https://github.com/sentdm-examples/web-call-button
 tags:
 - typescript
-- react
+- reactjs
 - nextjs
 - webrtc
 - voip

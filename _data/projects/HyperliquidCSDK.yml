@@ -1,0 +1,13 @@
+---
+name: Hyperliquid C SDK
+desc: >-
+  C SDK for the Hyperliquid exchange. An early draft: contributors are needed to make it build, work and be tested.
+site: https://github.com/suenot/hyperliquid-c
+tags:
+- c
+- sdk
+- trading
+- cryptocurrency
+upforgrabs:
+  name: help wanted
+  link: https://github.com/suenot/hyperliquid-c/labels/help%20wanted

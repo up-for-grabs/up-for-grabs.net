@@ -1,7 +1,7 @@
 ---
 name: 8f4e
 desc: Experimental stack-oriented language and semi-visual live editor for music and generative art.
-site: https://github.com/andorthehood/8f4e
+site: https://github.com/8f4e/8f4e
 tags:
 - typescript
 - webassembly

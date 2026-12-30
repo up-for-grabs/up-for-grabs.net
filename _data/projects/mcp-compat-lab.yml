@@ -1,0 +1,12 @@
+name: MCP Compatibility Lab
+desc: An independent Python CLI for reproducible local MCP server discovery and compatibility checks in CI.
+site: https://github.com/tashudev/mcp-compat-lab
+tags:
+  - python
+  - mcp
+  - developer-tools
+  - testing
+  - ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/tashudev/mcp-compat-lab/labels/good%20first%20issue

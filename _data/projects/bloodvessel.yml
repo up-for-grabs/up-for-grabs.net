@@ -1,0 +1,14 @@
+---
+name: BloodVessel
+desc: Native container engine written in Blood — content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly. One 0.8 MB static binary, no daemon.
+site: https://github.com/z99wE/BloodVessel
+tags:
+- cli
+- oci
+- containers
+- sha256
+- blood-lang
+- developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/z99wE/BloodVessel/labels/good%20first%20issue

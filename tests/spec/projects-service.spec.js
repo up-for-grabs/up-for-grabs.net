@@ -178,5 +178,26 @@ describe('ProjectsService', () => {
         expect(projects.length).toBe(1);
       });
     });
+
+    describe('when get method is called with labels parameter as a string', () => {
+      it('does not split multi-digit label indices into single digits', () => {
+        const projects = projectsService.get(undefined, undefined, '10');
+        expect(projects).toHaveLength(0);
+      });
+
+      it('trims whitespace around comma-separated label indices', () => {
+        const projects = projectsService.get(undefined, undefined, ' 1 ');
+        expect(projects).toHaveLength(1);
+        expect(projects[0].name).toBe('LibGit2Sharp');
+
+        const both = projectsService.get(undefined, undefined, '0, 1');
+        expect(both).toHaveLength(2);
+      });
+
+      it('returns all projects when labels string is whitespace only', () => {
+        const projects = projectsService.get(undefined, undefined, '   ');
+        expect(projects).toHaveLength(2);
+      });
+    });
   });
 });

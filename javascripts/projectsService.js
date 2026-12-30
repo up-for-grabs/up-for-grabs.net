@@ -162,12 +162,12 @@ define(['underscore', 'tag-builder', 'project-ordering'], (
     }
 
     labelIndices = _.map(
-      labels,
+      labelIndices,
       (entry) => entry && entry.replace(/^\s+|\s+$/g, '')
     );
 
     // fallback if labels does not exist
-    if (!labelIndices || !labelIndices.length || labels[0] == '') {
+    if (!labelIndices || !labelIndices.length || labelIndices[0] == '') {
       return projects;
     }
 

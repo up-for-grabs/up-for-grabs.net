@@ -1,0 +1,11 @@
+---
+name: access-quarantine
+desc: Machine access kill switch that inventories access grants for AI agents, MCP servers, browser extensions, SSH, cloud and scheduled tasks, then reversibly quarantines them (dry-run by default).
+site: https://github.com/Ajayprakashk7/access-quarantine
+tags:
+  - javascript
+  - security
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Ajayprakashk7/access-quarantine/labels/good%20first%20issue

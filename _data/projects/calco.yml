@@ -1,5 +1,5 @@
 name: Calco
-desc: A browser app that traces the guitar sound of a song and finds the closest NAM amp, cab and settings. TypeScript and Preact.
+desc: A browser app that traces the guitar sound of a song and finds the closest amp, cab and settings. TypeScript and Preact.
 site: https://github.com/leofdezzz/calco
 tags:
   - typescript

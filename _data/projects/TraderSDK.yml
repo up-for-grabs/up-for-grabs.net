@@ -1,0 +1,13 @@
+---
+name: TraderSDK
+desc: >-
+  Rust SDK for crypto trading with one interface for many exchanges, with packages for Python, JavaScript, Go, C#, Java and C.
+site: https://github.com/suenot/tradersdk
+tags:
+- rust
+- sdk
+- trading
+- cryptocurrency
+upforgrabs:
+  name: good first issue
+  link: https://github.com/suenot/tradersdk/labels/good%20first%20issue

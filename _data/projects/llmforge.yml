@@ -1,0 +1,17 @@
+name: LLMForge
+desc: A deliberately vulnerable FastAPI application for testing real, locally-running LLMs (via Ollama) as part of OWASP VulnerableApp.
+site: https://github.com/SasanLabs/LLMForge
+tags:
+  - python
+  - fastapi
+  - llm
+  - ai
+  - security
+  - owasp
+  - docker
+upforgrabs:
+  name: good first issue
+  link: https://github.com/SasanLabs/LLMForge/labels/good%20first%20issue
+stats:
+  issue-count: 8
+  last-updated: '2026-12-30T00:00:00Z'

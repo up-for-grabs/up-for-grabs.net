@@ -1,0 +1,13 @@
+---
+name: First Sky
+desc: Star map poster editor that draws the real night sky of any date, time and place in the browser
+site: https://github.com/enso12/first-sky
+tags:
+- javascript
+- astronomy
+- svg
+- design
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/enso12/first-sky/labels/good%20first%20issue

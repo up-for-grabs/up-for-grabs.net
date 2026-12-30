@@ -1,9 +1,8 @@
 ---
 name: crapkit
 desc: >-
-  Scores every function with CRAP, complexity times uncovered risk, and gates the
-  commits and pull requests that push a function over its ceiling. CLI, GitHub
-  Action, and MCP server (12 tools, 15 languages).
+  Scores every function with CRAP, complexity times uncovered risk, and gates the commits and pull requests
+  that push a function over its ceiling. CLI, GitHub Action, and MCP server (12 tools, 15 languages).
 site: https://github.com/JeanFrancoisGagne/crapkit
 tags:
 - python

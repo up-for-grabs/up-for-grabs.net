@@ -1,0 +1,20 @@
+---
+name: OpenUHI
+desc: >-
+  Python library that maps surface urban heat islands from open satellite data (Landsat, Sentinel-2) and
+  OpenStreetMap. Tests run offline; no accounts or keys needed.
+site: https://github.com/Joaquincuevas/openuhi
+tags:
+- python
+- gis
+- remote-sensing
+- climate
+- openstreetmap
+- maps
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Joaquincuevas/openuhi/labels/good%20first%20issue
+stats:
+  issue-count: 17
+  last-updated: '2026-12-28T13:03:06Z'
+  fork-count: 22

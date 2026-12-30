@@ -1,0 +1,11 @@
+name: PromptParcel
+desc: An offline Python CLI that bundles selected source files or numbered excerpts into size-limited Markdown for code review.
+site: https://github.com/aashmitmishra6-stack/promptparcel
+tags:
+  - python
+  - cli
+  - markdown
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aashmitmishra6-stack/promptparcel/labels/good%20first%20issue

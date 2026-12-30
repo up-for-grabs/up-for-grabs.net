@@ -1,0 +1,24 @@
+---
+name: Radheya
+desc: >-
+  An open-source AI desktop assistant with voice control, 11 AI providers, 70+ computer actions, and local
+  LLM support.
+site: https://github.com/Owskar/Radheya
+tags:
+- python
+- ai
+- llm
+- ollama
+- automation
+- voice-assistant
+- desktop
+- fastapi
+- docker
+- sqlite
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Owskar/Radheya/labels/good%20first%20issue
+stats:
+  issue-count: 5
+  last-updated: '2026-12-28T11:38:27Z'
+  fork-count: 3

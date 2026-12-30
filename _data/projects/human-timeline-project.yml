@@ -1,0 +1,19 @@
+---
+name: Human Timeline Project
+desc: >-
+  A true-size world map and timeline of human history. Add a people or check a source; many tasks need
+  no code.
+site: https://github.com/jsabutis/human-timeline-project
+tags:
+- typescript
+- history
+- maps
+- data
+- education
+upforgrabs:
+  name: good first issue
+  link: https://github.com/jsabutis/human-timeline-project/labels/good%20first%20issue
+stats:
+  issue-count: 12
+  last-updated: '2026-12-25T20:01:04Z'
+  fork-count: 0

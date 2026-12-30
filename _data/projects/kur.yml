@@ -1,0 +1,17 @@
+---
+name: Kur
+desc: Build local desktop apps from TOML with a Rust runtime, SQLite and an optional AI helper.
+site: https://github.com/Beka-sketch/kur
+tags:
+- rust
+- sqlite
+- javascript
+- accessibility
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Beka-sketch/kur/labels/good%20first%20issue
+stats:
+  issue-count: 2
+  last-updated: '2026-12-27T19:47:14Z'
+  fork-count: 0

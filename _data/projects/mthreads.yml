@@ -1,0 +1,14 @@
+name: mThreads
+desc: Free, open-source OSINT link analysis desktop app for Windows and Linux, written in Rust with egui. Beginner issues include new transforms, offline parser tests and small UI windows.
+site: https://github.com/dipanshwave/mThreads
+tags:
+- rust
+- osint
+- security
+- egui
+- gui
+- desktop
+- graph
+upforgrabs:
+  name: good first issue
+  link: https://github.com/dipanshwave/mThreads/labels/good%20first%20issue

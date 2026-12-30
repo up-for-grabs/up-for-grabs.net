@@ -1,0 +1,16 @@
+---
+name: ObbyPace
+desc: An open-source Roblox Studio plugin for estimating and tuning timed obstacle courses.
+site: https://github.com/rayantoch/ObbyPace
+tags:
+- lua
+- luau
+- roblox
+- game-development
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rayantoch/ObbyPace/labels/good%20first%20issue
+stats:
+  issue-count: 6
+  last-updated: '2026-12-28T03:59:02Z'
+  fork-count: 1

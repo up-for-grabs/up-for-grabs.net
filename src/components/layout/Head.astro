@@ -55,18 +55,8 @@ import '../../../stylesheets/stylesheet.css';
   <title>Up For Grabs</title>
 
   <script>
-    function setTheme(theme) {
-      document.documentElement.setAttribute('data-theme-preference', theme);
-      localStorage.setItem('theme-preference', theme);
-    }
+    import { initializeTheme } from './theme';
 
-    function getTheme() {
-      return localStorage.getItem('theme-preference') || 'light';
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      const savedTheme = getTheme();
-      setTheme(savedTheme);
-    });
+    initializeTheme();
   </script>
 </head>

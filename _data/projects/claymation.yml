@@ -1,0 +1,12 @@
+name: claymation
+desc: Draw something and it comes alive in clay. A stop-motion clay kit for three.js that runs in the browser.
+site: https://github.com/fournarin/claymation
+tags:
+  - javascript
+  - threejs
+  - webgl
+  - animation
+  - creative-coding
+upforgrabs:
+  name: good first issue
+  link: https://github.com/fournarin/claymation/labels/good%20first%20issue

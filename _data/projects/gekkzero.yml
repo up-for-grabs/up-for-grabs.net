@@ -1,0 +1,21 @@
+---
+name: GekkZero
+desc: Open-source Rust positioning engine for GNSS integrity, inertial navigation and sensor fusion.
+site: https://github.com/GekkGo/gekkzero
+tags:
+- rust
+- python
+- robotics
+- navigation
+- gps
+- gnss
+- embedded
+- webassembly
+- sensor-fusion
+upforgrabs:
+  name: good first issue
+  link: https://github.com/GekkGo/gekkzero/labels/good%20first%20issue
+stats:
+  issue-count: 21
+  last-updated: '2026-12-28T05:44:32Z'
+  fork-count: 5

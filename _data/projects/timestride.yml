@@ -1,0 +1,13 @@
+---
+name: Timestride
+desc: "Parse UTC timestamps, group event streams and import incident logs with a Blood and WebAssembly library."
+site: https://github.com/Bloodstride-Labs/timestride
+tags:
+- blood
+- webassembly
+- javascript
+- datetime
+- time-series
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bloodstride-Labs/timestride/labels/good%20first%20issue

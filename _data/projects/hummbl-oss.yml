@@ -1,13 +1,19 @@
+---
 name: HUMMBL OSS
-desc: Governed agent-fleet infrastructure in one public Python monorepo - coordination bus, governance primitives (kill switches, circuit breakers, verifiable receipts), and 120 executable mental models (Base120).
+desc: >-
+  Governed agent-fleet infrastructure in one public Python monorepo - coordination bus, governance primitives
+  (kill switches, circuit breakers, verifiable receipts), and 120 executable mental models (Base120).
 site: https://github.com/hummbl-io/oss
 tags:
-  - python
-  - ai-agents
-  - mcp
-  - governance
-  - mental-models
-  - monorepo
+- python
+- ai-agents
+- mcp
+- governance
+- mental-models
+- monorepo
 upforgrabs:
   name: good first issue
   link: https://github.com/hummbl-io/oss/labels/good%20first%20issue
+stats:
+  issue-count: 0
+  fork-count: 1

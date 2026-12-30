@@ -1,0 +1,12 @@
+name: JudgeSense
+desc: Benchmark that tests whether LLM judges change their verdict when a prompt is reworded.
+site: https://github.com/rohithreddybc/judgeSense
+tags:
+  - python
+  - machine-learning
+  - llm
+  - evaluation
+  - benchmark
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rohithreddybc/judgeSense/labels/good%20first%20issue

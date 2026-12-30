@@ -1,7 +1,8 @@
 ---
 name: Memecoin Scanner
 desc: >-
-  Memecoin scanner for Solana: watches every new pump.fun launch and flags the risky ones (mint or freeze authority on, top holders own too much, serial dev with no graduations) in your terminal. memecoinapi.com
+  Memecoin scanner for Solana: watches every new pump.fun launch and flags the risky ones (mint or freeze
+  authority on, top holders own too much, serial dev with no graduations) in your terminal. memecoinapi.com
 site: https://github.com/blixtrade/memecoin-scanner
 tags:
 - solana
@@ -13,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/blixtrade/memecoin-scanner/labels/good%20first%20issue
+stats:
+  issue-count: 3
+  last-updated: '2026-12-16T23:15:26Z'
+  fork-count: 1

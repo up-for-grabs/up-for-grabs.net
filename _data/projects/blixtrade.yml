@@ -1,0 +1,17 @@
+---
+name: Blix Trade Unified Crypto CLI & MCP
+desc: >-
+  All-in-one zero-dependency crypto CLI & unified MCP server: 16-chain rug scanner, 10-chain EVM gas tracker, DEX screener, multi-chain wallet scanner, Hyperliquid perps & 45+ Blix Trade OSS tools.
+site: https://github.com/blixtrade/blixtrade
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/blixtrade/labels/good%20first%20issue

@@ -14,3 +14,7 @@ tags:
 upforgrabs:
   name: good first issue
   link: https://github.com/gleam-lang/gleam/labels/good%20first%20issue
+stats:
+  issue-count: 20
+  last-updated: '2026-12-11T10:38:06Z'
+  fork-count: 1052

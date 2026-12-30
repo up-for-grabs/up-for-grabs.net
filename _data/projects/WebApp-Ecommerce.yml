@@ -1,12 +1,17 @@
+---
 name: WebApp-Ecommerce
 desc: A Next.js and TypeScript storefront for designing custom T-shirts and shopping by size and color.
 site: https://github.com/Santosh0607/WebApp-Ecommerce
 tags:
-  - typescript
-  - reactjs
-  - nextjs
-  - accessibility
-  - ecommerce
+- typescript
+- reactjs
+- nextjs
+- accessibility
+- ecommerce
 upforgrabs:
   name: good first issue
   link: https://github.com/Santosh0607/WebApp-Ecommerce/labels/good%20first%20issue
+stats:
+  issue-count: 6
+  last-updated: '2026-12-24T01:12:06Z'
+  fork-count: 4

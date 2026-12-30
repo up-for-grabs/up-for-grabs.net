@@ -1,0 +1,20 @@
+---
+name: Touchdown
+desc: >-
+  An open-source coding agent for the terminal, written in Rust. It runs your project's tests before it
+  says it is done.
+site: https://github.com/deepvariance/touchdown
+tags:
+- rust
+- cli
+- terminal
+- tui
+- developer-tools
+- ai
+upforgrabs:
+  name: good first issue
+  link: https://github.com/deepvariance/touchdown/labels/good%20first%20issue
+stats:
+  issue-count: 11
+  last-updated: '2026-12-28T08:01:09Z'
+  fork-count: 2

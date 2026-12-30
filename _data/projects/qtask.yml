@@ -1,11 +1,11 @@
 name: qtask
-desc: A second screen for your tasks, your focus and your PC, for Linux, macOS and Windows. Written in Rust with Ratatui.
+desc: A second screen for your tasks, your focus and your PC, for Linux, macOS and Windows. Written in Rust.
 site: https://github.com/leofdezzz/qtask
 tags:
   - rust
   - cli
   - tui
-  - ratatui
+  - terminal
   - productivity
 upforgrabs:
   name: good first issue

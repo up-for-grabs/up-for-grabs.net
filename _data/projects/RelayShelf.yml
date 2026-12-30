@@ -1,0 +1,13 @@
+---
+name: RelayShelf
+desc: A native macOS app for comparing project updates, tracking decisions and preparing handoffs from local files.
+site: https://github.com/terrence1101-sudo/RelayShelf
+tags:
+  - macos
+  - swift
+  - swiftui
+  - accessibility
+  - productivity
+upforgrabs:
+  name: good first issue
+  link: https://github.com/terrence1101-sudo/RelayShelf/labels/good%20first%20issue

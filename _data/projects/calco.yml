@@ -1,0 +1,12 @@
+name: Calco
+desc: A browser app that traces the guitar sound of a song and finds the closest amp, cab and settings. TypeScript and Preact.
+site: https://github.com/leofdezzz/calco
+tags:
+  - typescript
+  - preact
+  - webaudio
+  - guitar
+  - music
+upforgrabs:
+  name: good first issue
+  link: https://github.com/leofdezzz/calco/labels/good%20first%20issue

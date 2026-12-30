@@ -1,5 +1,5 @@
 name: Fynn
-desc: Offline-first placement interview prep app for B.Tech students with 882 questions, 16 sections and 20 companies. Answers in simple English and Hinglish.
+desc: Offline-first Flutter placement interview prep app for B.Tech students with 892 questions, 16 sections and 20 companies. Answers in simple English and Hinglish.
 site: https://fynn.r1shabh.me
 tags:
   - flutter
@@ -7,6 +7,7 @@ tags:
   - android
   - education
   - interview
+  - placement
 upforgrabs:
   name: good first issue
   link: https://github.com/r1shabhsharma05/Fynn/labels/good%20first%20issue

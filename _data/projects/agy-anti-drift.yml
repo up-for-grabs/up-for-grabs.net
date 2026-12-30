@@ -1,0 +1,13 @@
+name: agy-anti-drift
+desc: Zero-dependency Python watchdog plugin, EOF-retry status line, and deterministic A/B replay benchmark that catches silent stalls and reasoning drift loops in Google Antigravity CLI.
+site: https://github.com/UnknownObject777/agy-anti-drift
+tags:
+  - python
+  - cli
+  - ai
+  - ai-agents
+  - developer-tools
+  - testing
+upforgrabs:
+  name: help wanted
+  link: https://github.com/UnknownObject777/agy-anti-drift/labels/help%20wanted

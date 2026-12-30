@@ -1,0 +1,17 @@
+---
+name: Robinhood Chain Rug Checker
+desc: >-
+  Rug pull and smart-contract scanner for Robinhood Chain (Arbitrum L2 — Mainnet 4663 & Testnet 46630): direct RPC bytecode scanning, EIP-1967 proxy detection, ownership, holders & DEX liquidity.
+site: https://github.com/blixtrade/robinhood-rug-checker
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/robinhood-rug-checker/labels/good%20first%20issue

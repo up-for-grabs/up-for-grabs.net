@@ -1,0 +1,17 @@
+---
+name: Ethereum Rug Checker
+desc: >-
+  Rug pull and honeypot scanner for Ethereum Mainnet (ERC-20) and Uniswap tokens: buy/sell tax simulation, mint, proxy, blacklist, LP lock & 0-100 risk score.
+site: https://github.com/blixtrade/eth-rug-checker
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/eth-rug-checker/labels/good%20first%20issue

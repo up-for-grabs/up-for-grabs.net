@@ -1,0 +1,17 @@
+---
+name: Base Rug Checker
+desc: >-
+  Rug pull and honeypot scanner for Base (Chain ID 8453) — Clanker, Virtuals, Aerodrome & Uniswap tokens: buy/sell simulation, taxes, proxy, LP lock & 0-100 risk score.
+site: https://github.com/blixtrade/base-rug-checker
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/base-rug-checker/labels/good%20first%20issue

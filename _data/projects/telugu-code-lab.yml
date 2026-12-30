@@ -1,0 +1,13 @@
+name: Telugu Code Lab
+desc: Bilingual (Telugu + English) auto-graded Python and SQL practice lab for beginners.
+site: https://github.com/badugusravani/telugu-code-lab
+tags:
+- python
+- sql
+- telugu
+- education
+- beginner-friendly
+- exercises
+upforgrabs:
+  name: good first issue
+  link: https://github.com/badugusravani/telugu-code-lab/labels/good%20first%20issue

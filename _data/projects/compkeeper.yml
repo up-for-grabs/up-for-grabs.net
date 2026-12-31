@@ -1,0 +1,12 @@
+name: compkeeper
+desc: A command-line tool and MCP server that guards Kaggle submissions, keeps leaderboard history and tracks notebook runs and GPU quota.
+site: https://github.com/James-Liebel/compkeeper
+tags:
+  - python
+  - cli
+  - kaggle
+  - machine-learning
+  - mcp
+upforgrabs:
+  name: good first issue
+  link: https://github.com/James-Liebel/compkeeper/labels/good%20first%20issue

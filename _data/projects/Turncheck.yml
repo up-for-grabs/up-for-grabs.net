@@ -1,0 +1,12 @@
+name: Turncheck
+desc: Debug Claude API tool calls and results with a browser-based inspector and a dependency-free Node.js CLI.
+site: https://github.com/fxstudiomumbai/turncheck
+tags:
+  - javascript
+  - node.js
+  - cli
+  - accessibility
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/fxstudiomumbai/turncheck/labels/good%20first%20issue

@@ -1,0 +1,13 @@
+name: LumeCam
+desc: Android viewer for local IP cameras with ONVIF discovery and RTSP playback. Starter tasks cover Kotlin testing and web accessibility.
+site: https://github.com/pedrommp88-design/central-cameras.
+tags:
+  - android
+  - kotlin
+  - javascript
+  - accessibility
+  - rtsp
+  - onvif
+upforgrabs:
+  name: good first issue
+  link: https://github.com/pedrommp88-design/central-cameras./labels/good%20first%20issue

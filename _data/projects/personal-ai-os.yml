@@ -1,0 +1,12 @@
+name: Personal AI OS
+desc: A local-first, voice-first personal AI workspace with persistent memory, goals, and owner-controlled agent proposals.
+site: https://github.com/kiranjoyalwaye-cpu/personal-ai-os
+tags:
+  - python
+  - javascript
+  - ai
+  - accessibility
+  - fastapi
+upforgrabs:
+  name: good first issue
+  link: https://github.com/kiranjoyalwaye-cpu/personal-ai-os/labels/good%20first%20issue

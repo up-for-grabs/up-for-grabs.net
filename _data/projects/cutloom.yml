@@ -3,7 +3,7 @@ desc: Open-source, local-first browser video editor built with React, TypeScript
 site: https://github.com/yughcodesshi/cutloom
 tags:
   - typescript
-  - react
+  - reactjs
   - video
   - canvas
   - web-audio

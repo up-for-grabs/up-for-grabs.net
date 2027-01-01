@@ -1,0 +1,15 @@
+name: Fake News Detection System
+desc: Fact-checking and media-verification toolkit with claim-level evidence search, satire and clickbait signals, AI-text checks, provenance checks and an audit trail. Runs locally or in Docker with a CLI and API.
+site: https://github.com/rdxhemadri/Fake-News-Detection-System
+tags:
+  - python
+  - flask
+  - docker
+  - machine-learning
+  - fact-checking
+  - misinformation
+  - osint
+  - self-hosted
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rdxhemadri/Fake-News-Detection-System/labels/good%20first%20issue

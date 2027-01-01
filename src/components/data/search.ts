@@ -30,8 +30,6 @@ export function filterProject(
   searchText: string,
   lastUpdated: Date | null
 ): boolean {
-  const normalizedSearchText = searchText.toLowerCase();
-
   if (
     lastUpdated !== null &&
     project.stats.lastUpdated &&
@@ -40,15 +38,16 @@ export function filterProject(
     return false;
   }
 
-  if (project.name.toLowerCase().indexOf(normalizedSearchText) > -1) {
-    return true;
-  }
+  // Each word narrows the results, and can match a different field.
+  const terms = searchText
+    .toLowerCase()
+    .split(/\s+/)
+    .filter((term) => term.length > 0);
+  const fields = [project.name, project.desc, ...(project.tags ?? [])].map(
+    (field) => field.toLowerCase()
+  );
 
-  if (project.desc.toLowerCase().indexOf(normalizedSearchText) > -1) {
-    return true;
-  }
-
-  return false;
+  return terms.every((term) => fields.some((field) => field.includes(term)));
 }
 
 let allProjects: Promise<WebsiteProject[]> | null = null;

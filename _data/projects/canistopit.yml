@@ -1,0 +1,15 @@
+name: canistopit
+desc: Look up a process from Task Manager, Activity Monitor or top, and see whether you can stop it, what you lose, and how to turn it back on. Each entry is one small YAML file, so you can contribute without writing code.
+site: https://github.com/matrixlolz/canistopit
+tags:
+- javascript
+- node.js
+- cli
+- windows
+- linux
+- macos
+- yaml
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/matrixlolz/canistopit/labels/good%20first%20issue

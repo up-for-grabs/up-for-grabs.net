@@ -1,0 +1,13 @@
+name: Movepedia
+desc: A free, open encyclopedia of human movement with 2,000 exercises in 3D. Several tasks need no code.
+site: https://movepedia.sillageresearch.com/en/
+tags:
+  - typescript
+  - astro
+  - threejs
+  - fitness
+  - health
+  - translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HediBannour/movepedia/labels/good%20first%20issue

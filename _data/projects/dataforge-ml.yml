@@ -1,0 +1,15 @@
+name: DataForge ML
+desc: Open-source educational machine learning platform with reproducible benchmarks, interactive dashboards, REST inference, Python SDK and CLI.
+site: https://github.com/faizan200991/DataForge-ML
+tags:
+  - python
+  - machine-learning
+  - data-science
+  - fastapi
+  - scikit-learn
+  - javascript
+  - education
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/faizan200991/DataForge-ML/labels/good%20first%20issue

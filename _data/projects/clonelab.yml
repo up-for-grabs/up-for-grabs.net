@@ -3,7 +3,7 @@ desc: Studies an API recording, a page, an agent, a game or a sound, then writes
 site: https://clonelab.sillageresearch.com
 tags:
   - typescript
-  - nodejs
+  - node.js
   - cli
   - openapi
   - mcp

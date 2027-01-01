@@ -1,0 +1,13 @@
+name: TrapGuard
+desc: Practice incident response with fictional tabletop drills in English and German. Build exercises and print decision reports in the browser.
+site: https://github.com/yelgoo/TrapGuard
+tags:
+- javascript
+- html
+- css
+- security-education
+- accessibility
+- playwright
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yelgoo/TrapGuard/labels/good%20first%20issue

@@ -1,0 +1,11 @@
+name: Failure Capsule
+desc: Offline Python CLI for extracting compact, byte-budgeted CI failure reports.
+site: https://github.com/artemmyasnikov96-creator/failure-capsule
+tags:
+  - python
+  - cli
+  - devops
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/artemmyasnikov96-creator/failure-capsule/labels/good%20first%20issue

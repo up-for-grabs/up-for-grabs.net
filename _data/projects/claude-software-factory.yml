@@ -1,0 +1,14 @@
+name: claude-software-factory
+desc: A self-hosted software factory for Claude coding agents. A planner, parallel builders, a safety guard for shell commands, a test gate, and a web app where people review and approve plans.
+site: https://github.com/itguruhaseeb/software-factory
+tags:
+  - python
+  - ai
+  - agents
+  - claude
+  - developer-tools
+  - testing
+  - security
+upforgrabs:
+  name: good first issue
+  link: https://github.com/itguruhaseeb/software-factory/labels/good%20first%20issue

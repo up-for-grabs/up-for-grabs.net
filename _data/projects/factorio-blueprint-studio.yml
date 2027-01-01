@@ -1,0 +1,15 @@
+---
+name: Factorio Blueprint Studio
+desc: Browser-based generator of blueprints for the game Factorio, with a site in TypeScript and React and a search core in Rust
+site: https://github.com/Memedunth/factorio-blueprint-studio
+tags:
+- typescript
+- reactjs
+- rust
+- webassembly
+- game
+- factorio
+- translation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Memedunth/factorio-blueprint-studio/labels/good%20first%20issue

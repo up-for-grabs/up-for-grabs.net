@@ -1,0 +1,15 @@
+---
+name: Memecoin Trending CLI
+desc: >-
+  Trending memecoins, top gainers, losers, top volume and organic (real, not bot) volume on Solana and other chains, over 5m, 1h, 6h or 24h. CLI and Node library. Powered by memecoinapi.com.
+site: https://github.com/blixtrade/memecoin-trending
+tags:
+- solana
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/memecoin-trending/labels/good%20first%20issue

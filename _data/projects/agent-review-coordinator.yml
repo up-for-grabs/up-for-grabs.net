@@ -1,0 +1,12 @@
+name: Agent Coordinator
+desc: Coordinate Python document reviews, share overlapping calls and replay callback timelines locally.
+site: https://github.com/andreyborisovichbusiness-cmyk/agent-review-coordinator
+tags:
+  - python
+  - asyncio
+  - testing
+  - javascript
+  - document-review
+upforgrabs:
+  name: good first issue
+  link: https://github.com/andreyborisovichbusiness-cmyk/agent-review-coordinator/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+---
+name: kartuli
+desc: Small JavaScript tools for Georgian text - transliteration, search across alphabets, numbers in words. No dependencies, and many tasks need no Georgian.
+site: https://github.com/anipiro/kartuli
+tags:
+- javascript
+- node.js
+- i18n
+- nlp
+- georgian
+- transliteration
+upforgrabs:
+  name: good first issue
+  link: https://github.com/anipiro/kartuli/labels/good%20first%20issue

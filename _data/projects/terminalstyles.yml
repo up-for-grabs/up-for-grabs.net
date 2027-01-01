@@ -1,0 +1,14 @@
+---
+name: TerminalStyles
+desc: Preview and switch terminal themes live in the tab you're in, from PowerShell. Works in Windows Terminal, WezTerm and other terminals.
+site: https://github.com/fcreme/TerminalStyles
+tags:
+- powershell
+- terminal
+- themes
+- cli
+- windows-terminal
+- wezterm
+upforgrabs:
+  name: good first issue
+  link: https://github.com/fcreme/TerminalStyles/labels/good%20first%20issue

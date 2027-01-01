@@ -1,0 +1,13 @@
+---
+name: CloneCheck
+desc: Find filenames that can break Git checkouts on Windows using a browser, the CLI or GitHub Actions.
+site: https://github.com/chaucong0/CloneCheck
+tags:
+  - javascript
+  - node.js
+  - git
+  - windows
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/chaucong0/CloneCheck/labels/good%20first%20issue

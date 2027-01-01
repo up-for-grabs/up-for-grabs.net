@@ -1,0 +1,17 @@
+---
+name: ShotCache
+desc: >-
+  Local-first incremental build tool for video-as-code, animation and creative AI pipelines.
+  The first contributor task is a small, reproducible Manim integration example.
+site: https://github.com/42potatohead/shotcache
+tags:
+- python
+- cli
+- animation
+- video
+- creative-coding
+- build-system
+- documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/42potatohead/shotcache/labels/good%20first%20issue

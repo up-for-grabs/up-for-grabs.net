@@ -1,0 +1,15 @@
+---
+name: ZenLightbox
+desc: >-
+  An accessible lightbox for images and videos, built on the native dialog element. TypeScript, no runtime dependency.
+site: https://github.com/noruzzamans/zenlightbox
+tags:
+- typescript
+- javascript
+- lightbox
+- gallery
+- accessibility
+- dialog
+upforgrabs:
+  name: good first issue
+  link: https://github.com/noruzzamans/zenlightbox/labels/good%20first%20issue

@@ -1,0 +1,14 @@
+---
+name: 10dlc-onboarding
+desc: >-
+  US 10DLC registration wizard and status board on the Sent API: file a brand and a campaign, see where each one
+  stands, and fix what comes back. TypeScript and Next.js.
+site: https://github.com/sentdm-examples/10dlc-onboarding
+tags:
+- typescript
+- nextjs
+- reactjs
+- sms
+upforgrabs:
+  name: help wanted
+  link: https://github.com/sentdm-examples/10dlc-onboarding/labels/help%20wanted

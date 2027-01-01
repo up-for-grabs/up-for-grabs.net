@@ -1,0 +1,17 @@
+---
+name: Multi-Chain Wallet Tracker
+desc: >-
+  Zero-dependency, zero-API-key multi-chain wallet portfolio tracker & MCP server across 9 chains: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Smart Chain, Avalanche, Solana & TON.
+site: https://github.com/blixtrade/multichain-wallet-tracker
+tags:
+- ethereum
+- web3
+- security
+- blockchain
+- cryptocurrency
+- javascript
+- node.js
+- cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/blixtrade/multichain-wallet-tracker/labels/good%20first%20issue

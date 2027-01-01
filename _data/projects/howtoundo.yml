@@ -1,0 +1,16 @@
+name: howtoundo
+desc: Type the terminal command you regret and get the way back, for git, docker, kubectl, npm and more. Each command is one small YAML file, so you can contribute without writing code.
+site: https://github.com/matrixlolz/howtoundo
+tags:
+  - cli
+  - command-line
+  - git
+  - docker
+  - kubernetes
+  - javascript
+  - node.js
+  - yaml
+  - documentation
+upforgrabs:
+  name: good first issue
+  link: https://github.com/matrixlolz/howtoundo/labels/good%20first%20issue

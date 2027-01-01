@@ -1,0 +1,13 @@
+---
+name: Athena
+desc: Grab a window on your Linux laptop with your bare hand and drop it on your Android phone
+site: https://github.com/Lakshay-bleh/Athena
+tags:
+- python
+- java
+- android
+- linux
+- computer-vision
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Lakshay-bleh/Athena/labels/good%20first%20issue

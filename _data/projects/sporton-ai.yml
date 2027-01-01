@@ -1,0 +1,11 @@
+name: SportON AI
+desc: Evaluate football forecasts in Python, replay historical matches and score probabilities offline.
+site: https://github.com/Bankiebee360/sportpredict-ai
+tags:
+  - python
+  - sports-analytics
+  - forecasting
+  - football
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Bankiebee360/sportpredict-ai/labels/good%20first%20issue

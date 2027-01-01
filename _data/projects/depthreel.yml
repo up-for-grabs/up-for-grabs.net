@@ -1,0 +1,13 @@
+name: DepthReel
+desc: Turn any video into a grayscale depth-map video for AI video workflows. Local, CPU-only, no uploads or API keys.
+site: https://github.com/nababuddin/depthreel
+tags:
+  - python
+  - ai-video
+  - computer-vision
+  - ffmpeg
+  - onnx
+  - comfyui
+upforgrabs:
+  name: up for grabs
+  link: https://github.com/nababuddin/depthreel/labels/up%20for%20grabs

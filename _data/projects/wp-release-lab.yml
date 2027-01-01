@@ -1,0 +1,12 @@
+name: WP Release Lab
+desc: Generate reproducible WordPress plugin ZIP fixtures in Python and compare the results of release checks on clean and broken packages.
+site: https://github.com/HafizMohsinRaza/wp-release-lab
+tags:
+  - python
+  - wordpress
+  - testing
+  - test-fixtures
+  - cli
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HafizMohsinRaza/wp-release-lab/labels/good%20first%20issue

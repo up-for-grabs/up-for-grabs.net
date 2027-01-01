@@ -1,0 +1,11 @@
+name: system-contract-workspace
+desc: A contract-driven workspace for organizing AI-human software development across architecture, implementation, quality, infrastructure, and operations.
+site: https://github.com/dhuliya/system-contract-workspace
+tags:
+  - system-contract
+  - ai-driven-development
+  - code-verification
+  - agentic-development
+upforgrabs:
+  name: good first issue
+  link: https://github.com/dhuliya/system-contract-workspace/labels/good%20first%20issue

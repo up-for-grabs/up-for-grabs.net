@@ -1,0 +1,15 @@
+---
+name: AgentGuard MCP
+desc: Self-hosted MCP server providing 12 advisory guardrail tools (loop detection, persisted circuit breakers, SSRF-pinned probes, anomaly scoring, and tamper-evident audit logs).
+site: https://github.com/sreejith1357/agentguard-mcp
+tags:
+- typescript
+- python
+- node.js
+- mcp
+- security
+- ai-agents
+- testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sreejith1357/agentguard-mcp/labels/good%20first%20issue

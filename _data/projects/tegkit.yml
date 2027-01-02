@@ -1,0 +1,16 @@
+---
+name: tegkit
+desc: >-
+  A small, dependency-free Python toolkit for modelling thermoelectric generators and Peltier coolers.
+  Good for students who want to combine Python with physics or electronics.
+site: https://github.com/aysel-elsh/tegkit
+tags:
+- python
+- physics
+- engineering
+- simulation
+- electronics
+- energy
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aysel-elsh/tegkit/labels/good%20first%20issue

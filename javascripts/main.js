@@ -7,6 +7,7 @@ define([
   'projectLoader',
   'projectsService',
   'fetchIssueCount',
+  'fetchJiraIssueCount',
   'underscore',
   'sammy',
   // this will auto-run and apply the event listeners for dark mode checks
@@ -19,6 +20,7 @@ define([
   loadProjects,
   ProjectsService,
   fetchIssueCount,
+  fetchJiraIssueCount,
   _,
   sammy,
   setupDarkModeListener
@@ -372,9 +374,31 @@ define([
     }
 
     if (!gh) {
+      const href = a.attr('href');
+      const isJira =
+        /\/(?:issues|browse)\//.test(href) && /[?&](jql|filter)=/.test(href);
+
+      if (!isJira) {
+        count = $(
+          '<span class="count" title="Issue count is only available for projects on GitHub or JIRA.">?</span>'
+        ).appendTo(a);
+        return;
+      }
+
       count = $(
-        '<span class="count" title="Issue count is only available for projects on GitHub.">?</span>'
+        '<span class="count"><img src="images/octocat-spinner-32.gif" /></span>'
       ).appendTo(a);
+
+      fetchJiraIssueCount(href).then(
+        (resultCount) => {
+          count.html(resultCount);
+        },
+        (error) => {
+          const message = error.message ? error.message : error;
+          count.html('?!');
+          count.attr('title', message);
+        }
+      );
       return;
     }
 

@@ -1,0 +1,13 @@
+name: CloneLab
+desc: Studies an API recording, a page, an agent, a game or a sound, then writes original MIT code, runs it and scores it.
+site: https://clonelab.sillageresearch.com
+tags:
+  - typescript
+  - node.js
+  - cli
+  - openapi
+  - mcp
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HediBannour/clonelab/labels/good%20first%20issue

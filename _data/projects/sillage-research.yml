@@ -1,0 +1,13 @@
+name: Sillage Research
+desc: Free React components, shaders, charts and complete SaaS sites for Tailwind CSS, to copy as code.
+site: https://sillageresearch.com/en/
+tags:
+  - typescript
+  - reactjs
+  - css
+  - tailwindcss
+  - webgl
+  - accessibility
+upforgrabs:
+  name: good first issue
+  link: https://github.com/HediBannour/sillage-research/labels/good%20first%20issue

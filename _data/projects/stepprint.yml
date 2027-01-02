@@ -1,0 +1,13 @@
+name: StepPrint
+desc: A local-first flight recorder for AI coding agents (Codex CLI) that captures tool calls and per-file diffs in SQLite.
+site: https://github.com/aaryapatel9/StepPrint
+tags:
+  - go
+  - cli
+  - sqlite
+  - developer-tools
+  - ai
+  - testing
+upforgrabs:
+  name: good first issue
+  link: https://github.com/aaryapatel9/StepPrint/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22

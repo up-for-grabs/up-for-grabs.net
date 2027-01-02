@@ -1,0 +1,13 @@
+---
+name: open_job_feeds
+desc: A Python library that reads companies' open jobs from their official public job feeds.
+site: https://github.com/PALLATARUNTEJA/open_job_feeds
+tags:
+  - python
+  - jobs
+  - api
+  - json
+  - libraries
+upforgrabs:
+  name: good first issue
+  link: https://github.com/PALLATARUNTEJA/open_job_feeds/labels/good%20first%20issue

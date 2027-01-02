@@ -1,0 +1,14 @@
+name: QueueForge
+desc: Open-source PostgreSQL-backed distributed job queue and scheduling platform.
+site: https://github.com/Devesh-Yadav10/QueueForge
+tags:
+  - java
+  - spring-boot
+  - reactjs
+  - typescript
+  - postgresql
+  - docker
+  - distributed-systems
+upforgrabs:
+  name: good first issue
+  link: https://github.com/Devesh-Yadav10/QueueForge/labels/good%20first%20issue

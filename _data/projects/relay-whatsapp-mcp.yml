@@ -4,7 +4,7 @@ desc: Open-source WhatsApp bridge for AI assistants such as Claude, ChatGPT and 
 site: https://github.com/viaanshetty3-debug/relay-whatsapp-mcp
 tags:
 - javascript
-- nodejs
+- node.js
 - mcp
 - whatsapp
 - ai

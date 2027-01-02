@@ -1,0 +1,15 @@
+---
+name: OmitMeter
+desc: A read-only Git checker that catches missing staged Python, JavaScript and TypeScript dependencies before you commit.
+site: https://github.com/0xDemigod/OmitMeter
+tags:
+  - python
+  - javascript
+  - typescript
+  - git
+  - cli
+  - static-analysis
+  - developer-tools
+upforgrabs:
+  name: good first issue
+  link: https://github.com/0xDemigod/OmitMeter/labels/good%20first%20issue

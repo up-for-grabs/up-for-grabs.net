@@ -1,0 +1,13 @@
+name: CodeClimb
+desc: An offline-first LeetCode companion for spaced repetition, streaks, and calm focused practice.
+site: https://github.com/karthikeya1220/CodeClimb
+tags:
+  - react-native
+  - expo
+  - typescript
+  - mobile
+  - supabase
+  - spaced-repetition
+upforgrabs:
+  name: up-for-grabs
+  link: https://github.com/karthikeya1220/CodeClimb/labels/up-for-grabs

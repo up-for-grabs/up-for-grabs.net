@@ -1,0 +1,13 @@
+name: Cutloom
+desc: Open-source, local-first browser video editor built with React, TypeScript, Canvas 2D, and Web Audio.
+site: https://github.com/yughcodesshi/cutloom
+tags:
+  - typescript
+  - reactjs
+  - video
+  - canvas
+  - web-audio
+  - frontend
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yughcodesshi/cutloom/labels/good%20first%20issue

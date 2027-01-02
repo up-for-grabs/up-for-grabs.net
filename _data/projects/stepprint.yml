@@ -3,7 +3,6 @@ desc: A local-first flight recorder for AI coding agents (Codex CLI) that captur
 site: https://github.com/aaryapatel9/StepPrint
 tags:
   - go
-  - golang
   - cli
   - sqlite
   - developer-tools

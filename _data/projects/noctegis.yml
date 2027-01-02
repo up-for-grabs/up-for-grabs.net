@@ -1,0 +1,17 @@
+---
+name: Noctegis
+desc: >-
+  Open-source Sovereign Zero-Trust & Anti-Surveillance Security Mesh (Linux alpha).
+  Local egress firewall, per-app decoy machine identities, rootless agent sandbox,
+  and HMAC-chained audit log in Rust. Not independently audited.
+site: https://github.com/rdxhemadri/noctegis
+tags:
+- rust
+- security
+- privacy
+- anti-surveillance
+- zero-trust
+- linux
+upforgrabs:
+  name: good first issue
+  link: https://github.com/rdxhemadri/noctegis/labels/good%20first%20issue

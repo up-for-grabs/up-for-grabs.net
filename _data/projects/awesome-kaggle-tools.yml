@@ -1,0 +1,11 @@
+name: Awesome Kaggle Tools
+desc: A curated list of tools for Kaggle competitions, from the official CLI to MCP servers and agent skills. Adding an entry is a one-line change.
+site: https://github.com/James-Liebel/awesome-kaggle-tools
+tags:
+  - awesome-list
+  - documentation
+  - kaggle
+  - machine-learning
+upforgrabs:
+  name: good first issue
+  link: https://github.com/James-Liebel/awesome-kaggle-tools/labels/good%20first%20issue

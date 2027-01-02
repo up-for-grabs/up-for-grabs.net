@@ -1,0 +1,12 @@
+name: Roblox DevKit
+desc: Dependency-free Luau modules for server-side Roblox game systems, including inventory, cooldowns and rate limiting.
+site: https://github.com/trollfoxy19/roblox-devkit
+tags:
+  - lua
+  - luau
+  - roblox
+  - game-development
+  - testing
+upforgrabs:
+  name: help wanted
+  link: https://github.com/trollfoxy19/roblox-devkit/labels/help%20wanted

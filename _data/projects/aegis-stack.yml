@@ -1,0 +1,15 @@
+name: Aegis Stack
+desc: Generate full-stack Python apps you can hand to an agent and still understand. FastAPI, AI agents, and a built-in control plane.
+site: https://aegis-stack.io
+tags:
+- python
+- fastapi
+- cli
+- ai-agents
+- llm
+- htmx
+- self-hosted
+- template
+upforgrabs:
+  name: good first issue
+  link: https://github.com/lbedner/aegis-stack/labels/good%20first%20issue

@@ -1,0 +1,8 @@
+name: DataFlow CSV Check
+desc: A dependency-free Python CLI for validating CSV files against reusable JSON contracts.
+site: https://github.com/sssalty3412/dataflow-csv-check
+tags:
+  - python
+upforgrabs:
+  name: good first issue
+  link: https://github.com/sssalty3412/dataflow-csv-check/labels/good%20first%20issue

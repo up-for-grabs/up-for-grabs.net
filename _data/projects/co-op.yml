@@ -1,0 +1,14 @@
+name: co-op
+desc: Catch the merge conflict before your coding agent writes it. A plugin for teams on Claude Code, Codex and other coding agents that tries a git merge of every edit with the teammates' unfinished work. The easy tasks say where the code is and when they are done.
+site: https://github.com/LeoBernazzoli/co-op
+tags:
+- typescript
+- javascript
+- node.js
+- git
+- cli
+- developer-tools
+- ai-agents
+upforgrabs:
+  name: good first issue
+  link: https://github.com/LeoBernazzoli/co-op/labels/good%20first%20issue

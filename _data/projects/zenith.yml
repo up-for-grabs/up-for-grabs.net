@@ -1,0 +1,15 @@
+---
+name: ZENITH
+desc: An embeddable search library for AI agents and applications, over code and documents
+site: https://github.com/shramanb113/ZENITH
+tags:
+- go
+- search
+- ai
+- rag
+- mcp
+- python
+- node
+upforgrabs:
+  name: good first issue
+  link: https://github.com/shramanb113/ZENITH/labels/good%20first%20issue

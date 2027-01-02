@@ -1,0 +1,13 @@
+name: Helfy
+desc: Turn notes into a day plan, export calendar events and manage shopping lists in a bilingual browser app.
+site: https://github.com/yelgoo/Helfy
+tags:
+- javascript
+- html
+- css
+- productivity
+- accessibility
+- playwright
+upforgrabs:
+  name: good first issue
+  link: https://github.com/yelgoo/Helfy/labels/good%20first%20issue
